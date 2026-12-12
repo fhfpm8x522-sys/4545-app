@@ -36,6 +36,23 @@ for (const tr of html.split("<tr")) {
   }
 }
 assert.equal(Object.keys(games).length, 14);
+const league = Object.values(standings);
+assert.equal(league.length, 14);
+assert.equal(new Set(league.map((r) => r.position)).size, 14);
+assert.equal(
+  league.reduce((total, r) => total + r.goal_difference, 0),
+  0,
+);
+assert.equal(
+  league.reduce((total, r) => total + r.wins - r.losses, 0),
+  0,
+);
+for (const row of league)
+  assert.ok(
+    [row.goals_for, row.goals_against, row.played, row.wins, row.draws, row.losses].every(
+      (x) => Number.isInteger(x) && x >= 0,
+    ),
+  );
 const aliases = {
   "אדריאן אוגריסה": "53293754-f414-45f2-8c8f-c67aea3d374c",
   "אילון אלמוג": "8032b90e-9f8c-4c25-b134-5b1d8073a68f",

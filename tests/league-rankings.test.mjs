@@ -45,3 +45,16 @@ test("standings reconcile with matches played, goals and difference", () => {
     assert.equal(s.goals_for - s.goals_against, s.goal_difference);
   }
 });
+test("all 14 clubs reconcile across the league", () => {
+  const all = Object.values(data("league-rankings").standings);
+  assert.equal(all.length, 14);
+  assert.equal(new Set(all.map((row) => row.position)).size, 14);
+  assert.equal(
+    all.reduce((n, r) => n + r.goals_for - r.goals_against, 0),
+    0,
+  );
+  assert.equal(
+    all.reduce((n, r) => n + r.wins - r.losses, 0),
+    0,
+  );
+});

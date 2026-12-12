@@ -74,8 +74,8 @@ export function ClubPage({clubId}:{clubId?:string|undefined}={}) {
     {football.data?.stale&&<p className="mb-3 text-xs text-amber-400">מוצגים נתונים שמורים; מקור הנתונים מושהה או אינו זמין.</p>}
     {football.error && <p className="mb-3 text-xs text-muted-foreground">נתוני הספק אינם זמינים כרגע. נתונים קיימים נשמרים.</p>}
     {tab === "tables" && <CompetitionTables competitions={competitions} teamId={club.goal_team_id} />}
-    {tab === "overview" && <div className="space-y-3"><p className="text-xs text-muted-foreground">ליגת העל 2026/27 · {s?.played} משחקים {!useProvider && <>· {leagueDate}</>}</p>
-      <div className="grid grid-cols-3 gap-2">{[["מיקום", s?.position ?? "—"], ["נקודות", s?.points ?? "—"], ["הפרש", s?.goal_difference], ["ניצחונות", s?.wins], ["תיקו", s?.draws], ["הפסדים", s?.losses]].map(([l, v]) => <div key={String(l)} className="panel p-3 text-center"><div className="display-title text-2xl">{v??"—"}</div><div className="text-[11px] text-muted-foreground">{l}</div></div>)}</div>
+    {tab === "overview" && <div className="space-y-3"><p className="text-xs text-muted-foreground">ליגת העל 2026/27 {!useProvider && <>· {leagueDate}</>}</p>
+      <div className="grid grid-cols-3 gap-2">{[["מיקום", s?.position ?? "—"], ["נקודות", s?.points ?? "—"], ["הפרש שערים", s?.goal_difference == null ? "—" : <bdi dir="ltr">{s.goal_difference>0?"+":""}{s.goal_difference}</bdi>], ["ניצחונות", s?.wins], ["תיקו", s?.draws], ["הפסדים", s?.losses], ["שערי זכות", s?.goals_for], ["שערי חובה", s?.goals_against], ["משחקים", s?.played]].map(([l, v]) => <div key={String(l)} className="panel p-3 text-center"><div className="display-title text-2xl">{v??"—"}</div><div className="text-[11px] text-muted-foreground">{l}</div></div>)}</div>
       <section className="panel p-4 text-sm"><h3 className="font-bold">מובילי הקבוצה בליגה</h3>
       {(['goals','assists'] as const).map(metric=>{
         const leaders=leagueLeaders(club.id,metric)
