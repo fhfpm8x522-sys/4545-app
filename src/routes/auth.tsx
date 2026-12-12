@@ -190,8 +190,8 @@ function AuthPage() {
             <form onSubmit={register} className="panel space-y-4 p-5">
               <h2 className="text-lg font-bold">הרשמה</h2>
               <Field label="אימייל" value={email} onChange={setEmail} type="email" />
-              <Field label="סיסמה" value={password} onChange={setPassword} type="password" />
-              <Field label="אימות סיסמה" value={confirm} onChange={setConfirm} type="password" />
+              <Field label="סיסמה" value={password} onChange={setPassword} type="password" newPassword />
+              <Field label="אימות סיסמה" value={confirm} onChange={setConfirm} type="password" newPassword />
               <Button type="submit" variant="club" size="xl" disabled={busy}>
                 יצירת חשבון
               </Button>
@@ -263,11 +263,13 @@ function Field({
   value,
   onChange,
   type = "text",
+  newPassword = false,
 }: {
   label: string;
   value: string;
   onChange: (v: string) => void;
   type?: string;
+  newPassword?: boolean;
 }) {
   const id=useId();
   return (
@@ -276,7 +278,9 @@ function Field({
       <Input
         id={id}
         type={type}
-        autoComplete={type === "email" ? "email" : type === "password" ? "current-password" : "off"}
+        autoCapitalize={type === "email" ? "none" : undefined}
+        spellCheck={type === "email" ? false : undefined}
+        autoComplete={type === "email" ? "email" : type === "password" ? (newPassword ? "new-password" : "current-password") : "off"}
         value={value}
         onChange={(e) => onChange(e.target.value)}
         dir={type === "email" ? "ltr" : undefined}
