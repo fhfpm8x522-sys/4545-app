@@ -1,4 +1,5 @@
 import {MyPublicPhotos} from '@/components/my-public-photos';
+import {userError} from '@/lib/user-errors.mjs';
 import {enablePush,disablePush} from "@/lib/push";
 import { oneRelation, assertResults } from "@/lib/runtime-utils.mjs";
 import { createFileRoute, useNavigate, Link } from "@tanstack/react-router";
@@ -32,7 +33,7 @@ function MePage() {
   async function changeClub(clubId: string) {
     if (!user || !profile || clubId === profile.favorite_club_id) return;
     const { error } = await supabase.rpc("change_favorite_club", { new_club_id: clubId });
-    if (error) { toast.error(error.message.includes("COOLDOWN") ? "אפשר להחליף קבוצה פעם ב־30 יום" : error.message); return; }
+    if (error) { toast.error(userError(error,"הקבוצה לא הוחלפה כרגע. אפשר לנסות שוב.")); return; }
     toast.success("הקבוצה עודכנה"); setPicking(false); qc.invalidateQueries();
   }
   async function setNotification(key: string, value: boolean) {
@@ -40,7 +41,7 @@ function MePage() {
     try { if(key === 'push_enabled') { if(value) await enablePush(user.id); else await disablePush(); }
       const result=await supabase.rpc('set_notification_preferences',{p_patch:{[key]:value}}); if(result.error)throw result.error;
       await qc.invalidateQueries({queryKey:['profile',user.id]}); toast.success('העדפות ההתראות נשמרו');
-    } catch(error) { toast.error(error instanceof Error ? error.message : 'לא הצלחנו לשמור את ההתראות'); } finally { setSavingPrefs(false); }
+    } catch(error) { toast.error(userError(error,'העדפות ההתראות לא נשמרו כרגע. אפשר לנסות שוב.','push')); } finally { setSavingPrefs(false); }
   }
   async function signOut() { try { await disablePush(); } catch {} await qc.cancelQueries(); qc.clear(); await supabase.auth.signOut(); navigate({ to: "/auth", replace: true }); }
   if (!profile) return <AppShell />;

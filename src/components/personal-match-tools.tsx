@@ -1,3 +1,4 @@
+import {userError} from '@/lib/user-errors.mjs';
 import { useState } from 'react';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { Link } from '@tanstack/react-router';
@@ -39,17 +40,17 @@ export function PersonalMatchTools({ match, profile, userId }: { match: Match; p
   async function saveAlerts(patch: { enabled?: boolean; reminder_hour?: boolean }) {
     if (!userId || busy) return; setBusy(true);
     try { const r = await supabase.from('fan_match_alerts').upsert({ user_id: userId, match_id: match.id, enabled, reminder_hour: data?.alerts?.reminder_hour ?? false, ...patch, updated_at: new Date().toISOString() }); if (r.error) throw r.error; await qc.invalidateQueries({ queryKey: ['match-tools', match.id] }); toast.success('העדפות המשחק נשמרו'); }
-    catch { toast.error('לא הצלחנו לשמור את העדפות המשחק'); } finally { setBusy(false); }
+    catch(error){ toast.error(userError(error,"העדפות המשחק לא נשמרו והסיבה המדויקת אינה זמינה. נסה שוב; הבחירות הקודמות נשמרות עד אישור השינוי.")); } finally { setBusy(false); }
   }
   async function watched() {
     if (!userId || busy) return; setBusy(true);
     try { const r = await supabase.rpc('save_fan_diary', { p_match_id: match.id, p_patch: { watched_at: data?.diary?.watched_at ? null : new Date().toISOString() } }); if (r.error) throw r.error; await qc.invalidateQueries({ queryKey: ['match-tools', match.id] }); await qc.invalidateQueries({ queryKey: ['fan-diary', userId] }); }
-    catch { toast.error('לא הצלחנו לשמור את הסימון'); } finally { setBusy(false); }
+    catch(error){ toast.error(userError(error,"סימון הצפייה לא נשמר והסיבה המדויקת אינה זמינה. רענן את המשחק ונסה שוב.")); } finally { setBusy(false); }
   }
   return <section className="panel space-y-3 p-4"><div className="flex flex-wrap gap-2">
-    <Button variant="clubSoft" onClick={() => { try { downloadBlob(new Blob([matchCalendar(match)], { type: 'text/calendar;charset=utf-8' }), `4545-match-${match.id}.ics`); } catch { toast.error('פרטי המשחק אינם זמינים ליומן'); } }}>📅 הוסף ליומן הטלפון</Button>
-    <Button variant="clubSoft" onClick={() => shareMatchCard(match).catch(error => { if (error?.name !== 'AbortError') toast.error('לא הצלחנו ליצור תמונה לשיתוף'); })}>🎨 סיכום משחק לשיתוף</Button>
-    <Button variant="ghost" onClick={()=>shareMatchCard(match,true).catch(()=>toast.error('לא הצלחנו לשמור את התמונה'))}>💾 שמור תמונת משחק</Button>
+    <Button variant="clubSoft" onClick={() => { try { downloadBlob(new Blob([matchCalendar(match)], { type: 'text/calendar;charset=utf-8' }), `4545-match-${match.id}.ics`); } catch(error){ toast.error(userError(error,"קובץ היומן לא נוצר והסיבה המדויקת אינה זמינה. רענן את פרטי המשחק ונסה להוסיף אותו שוב.")); } }}>📅 הוסף ליומן הטלפון</Button>
+    <Button variant="clubSoft" onClick={() => shareMatchCard(match).catch(error => { if (error?.name !== 'AbortError') toast.error(userError(error,"תמונת השיתוף לא נוצרה והסיבה המדויקת אינה זמינה. נסה לשמור את התמונה למכשיר במקום שיתוף ישיר.")); })}>🎨 סיכום משחק לשיתוף</Button>
+    <Button variant="ghost" onClick={()=>shareMatchCard(match,true).catch(error=>toast.error(userError(error,"תמונת המשחק לא נשמרה והסיבה המדויקת אינה זמינה. אפשר לנסות שיתוף או הורדה שוב.")))}>💾 שמור תמונת משחק</Button>
     {userId && <Button variant={data?.diary?.watched_at ? 'club' : 'ghost'} disabled={busy || !!error || !['live', 'finished'].includes(match.status)} onClick={watched}>{data?.diary?.watched_at ? 'נצפה ✓ — ביטול הסימון' : 'סמן שצפיתי במשחק'}</Button>}
   </div>{userId && !error && <div className="grid gap-2 text-sm sm:grid-cols-2">
     <label className="flex items-center gap-2"><input type="checkbox" disabled={busy} checked={enabled} onChange={e => saveAlerts({ enabled: e.target.checked })} className="size-4 accent-[var(--club)]" />התראות למשחק הזה</label>

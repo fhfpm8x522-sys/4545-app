@@ -1,3 +1,4 @@
+import {uniquePlayers,playerKey} from './player-identity.mjs';
 export function providerRows(value) {
   if(Array.isArray(value)) return value;
   for(const key of ['data','standings','table','rows','items','results','statistics','news','commentary']) {
@@ -45,7 +46,10 @@ export function lineupsSides(raw) {
     const all=root.startingLineups;
     const players=Array.isArray(starters)&&starters.length?starters:Array.isArray(all)?all.filter(p=>String(p.teamSide??p.side??p.team??'').toLowerCase()===side):[];
     const substitutes=v.substitutes??v.bench??(Array.isArray(root.substitutes)?root.substitutes.filter(p=>String(p.teamSide??p.side??p.team??'').toLowerCase()===side):[]);
-    return {side,formation:v.formation??root[`${side}Formation`]??null,players,substitutes};
+    const startersOnly=uniquePlayers(players);
+    const playing=new Set(startersOnly.map(playerKey).filter(Boolean));
+    const bench=uniquePlayers(Array.isArray(substitutes)?substitutes:[]).filter(p=>!playing.has(playerKey(p)));
+    return {side,formation:v.formation??root[`${side}Formation`]??null,players:startersOnly,substitutes:bench};
   });
 }
 export function matchStats(raw) {

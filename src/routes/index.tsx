@@ -1,3 +1,4 @@
+import {userError} from '@/lib/user-errors.mjs';
 import { nextMatch } from "@/lib/runtime-utils.mjs";
 import { toast } from "sonner";
 import { assertResults } from "@/lib/runtime-utils.mjs";
@@ -94,7 +95,7 @@ function PollCard({ poll, userId }: { poll: { id: string; question: string; opti
   const total = votes?.length ?? 0;
   async function vote(index: number) {
     const {error} = await supabase.from("poll_votes").upsert({ poll_id: poll.id, user_id: userId, option_index: index }, { onConflict: "poll_id,user_id" });
-    if(error){ toast.error("לא הצלחנו לשמור את ההצבעה"); return; }
+    if(error){ toast.error(userError(error,"ההצבעה לא נשמרה והסיבה המדויקת אינה זמינה. רענן את הסקר ונסה שוב אם הוא עדיין פתוח.")); return; }
     qc.invalidateQueries({ queryKey: ["poll-votes", poll.id] });
   }
   return <section className="panel p-5"><p className="text-[11px] font-bold tracking-wide text-club">סקר</p><p className="mt-2 font-bold">{poll.question}</p><div className="mt-3 space-y-2">{options.map((o) => {

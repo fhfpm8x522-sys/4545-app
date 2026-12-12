@@ -1,4 +1,5 @@
 import {createFileRoute} from '@tanstack/react-router';
+import {userError} from '@/lib/user-errors.mjs';
 import {useQuery,useQueryClient} from '@tanstack/react-query';
 import {useState} from 'react';
 import {toast} from 'sonner';
@@ -12,7 +13,7 @@ type Account={id:string;email?:string|null;username?:string|null;display_name?:s
 const MESSAGES:Record<string,string>={OWNER_REQUIRED:'פעולה זו זמינה לבעל החשבון בלבד',PASSWORD_LENGTH:'הסיסמה צריכה להכיל 12–128 תווים',CLUB_CHANGE_FAILED:'החלפת הקבוצה לא הושלמה',AUDIT_UNAVAILABLE:'יומן הניהול אינו זמין; לא בוצע שינוי',AUTH_UPDATE_FAILED:'שינוי פרטי הכניסה נכשל'};
 async function request(body:Record<string,unknown>){
  const r=await supabase.functions.invoke('admin-users',{body});
- if(r.error){let code='REQUEST_FAILED';try{code=(await (r.error as any).context.json()).error??code;}catch{}throw Error(MESSAGES[code]??'הפעולה לא הושלמה. נסה שוב.');}
+ if(r.error){let code='REQUEST_FAILED';try{code=(await (r.error as any).context.json()).error??code;}catch{}throw Object.assign(Error(MESSAGES[code]??'הפעולה לא הושלמה. נסה שוב.'),{code});}
  return r.data;
 }
 function AdminUsers(){
@@ -38,7 +39,7 @@ function AdminUsers(){
      await qc.invalidateQueries({queryKey:['admin-users-directory']});
      await qc.invalidateQueries({queryKey:['profile']});
      toast.success(result.auditComplete===false?'השינוי נשמר; רישום הבקשה ביומן קיים, אך רישום ההשלמה נכשל':'העדכון נשמר');
-   }catch(e){toast.error(e instanceof Error?e.message:'העדכון נכשל');}finally{setBusy(false);}
+   }catch(e){toast.error(userError(e,'העדכון לא הושלם כרגע. הפרטים נשארו בטופס.'));}finally{setBusy(false);}
  }
  const visible:Account[]=(directory.data?.users??[]).filter((u:Account)=>[u.email,u.username,u.display_name].some(v=>String(v??'').toLowerCase().includes(search.toLowerCase())));
  return <div className="space-y-4">

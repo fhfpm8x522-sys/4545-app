@@ -2,6 +2,7 @@ import {createClient} from 'https://esm.sh/@supabase/supabase-js@2';
 import {clubSearches,relevantClubs,articleCandidate,normalTitle} from './model.mjs';
 import {officialFeeds,feedArticles,recentArticle} from './feeds.mjs';
 import {allowedArticleFetchUrl,extractArticleMetadata,sourcePreviewMetadata} from './content.mjs';
+import {resolvePublisherImage} from './image-preview.mjs';
 const url=Deno.env.get('SUPABASE_URL')!,db=createClient(url,Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!);
 async function digest(value:string){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value)))).map(n=>n.toString(16).padStart(2,'0')).join('');}
 Deno.serve(async req=>{
@@ -23,7 +24,10 @@ Deno.serve(async req=>{
     const articles=feedArticles(source.kind==='wordpress'?JSON.parse(text):text,source.kind).filter(a=>recentArticle(a));successfulSources++;return {source,articles};
    }catch{failures.push(source.kind+': '+(source.host??'GDELT')+' unavailable');return {source,articles:[]};}}));
   const metadataByUrl=new Map<string,any>();for(const {source,articles} of feeds)for(const a of articles){const canonical=articleCandidate(a);if(canonical && (!source.host || new URL(canonical.source_url).hostname===source.host) && (canonical.source_excerpt || canonical.image_candidate_url))metadataByUrl.set(canonicalArticleKey(canonical.source_url),a);}
-  const allowedHosts=['sports.walla.co.il','www.htafc.co.il','www.maccabi-tlv.co.il'],metadataRequests=new Map<string,Promise<any>>(),imageApplied=new Set<string>();
+  const allowedHosts=['sports.walla.co.il','www.htafc.co.il','www.maccabi-tlv.co.il'],metadataRequests=new Map<string,Promise<any>>(),previewRequests=new Map<string,Promise<any>>(),imageApplied=new Set<string>();
+  async function previewFor(metadata:any,sourceUrl:string){
+    const key=canonicalArticleKey(sourceUrl);if(!previewRequests.has(key))previewRequests.set(key,resolvePublisherImage(metadata,sourceUrl));return previewRequests.get(key);
+  }
   async function metadataFor(row:any){
     const sourceUrl=allowedArticleFetchUrl(row.source_url,allowedHosts);if(!sourceUrl)return null;
     const key=canonicalArticleKey(sourceUrl),cached=metadataByUrl.get(key);if(cached?.image_candidate_url && cached?.source_excerpt)return cached;
@@ -35,15 +39,16 @@ Deno.serve(async req=>{
     return metadataRequests.get(key);
   }
   async function applySourcePreview(row:any,metadata:any){
-    if(imageApplied.has(row.id))return;
-    const preview=sourcePreviewMetadata(metadata,row.source_url);if(!preview){imagesUnavailable++;return;}
+    const preview=await previewFor(metadata,row.source_url);if(imageApplied.has(row.id))return preview;
+    if(!preview){imagesUnavailable++;return null;}
     const applied=await db.rpc('apply_news_source_preview',{p_id:row.id,p_content:preview});
-    if(applied.error)throw Error('Source preview save failed');if(applied.data){imagesEnriched++;imageApplied.add(row.id);}else imagesUnavailable++;
+    if(applied.error)throw Error('Source preview save failed');if(applied.data){imagesEnriched++;imageApplied.add(row.id);}else imagesUnavailable++;return preview;
   }
   for(const {source,articles} of repairOnly?[]:feeds){
-    for(const a of articles){const candidate=articleCandidate(a);if(!candidate)continue;
+    for(const a of articles){let candidate=articleCandidate(a);if(!candidate)continue;
     if(source.host&&new URL(candidate.source_url).hostname!==source.host)continue;
     const matched=source.slug?clubs.filter(c=>c.slug===source.slug):relevantClubs(candidate.title,clubs);
+    if(matched.length){const preview=await previewFor(a,candidate.source_url);candidate={...candidate,image_candidate_url:preview?.image_candidate_url??null,image_attribution:preview?.image_attribution??null};}
     for(const c of matched){
       const linkHash=await digest(candidate.source_url),titleHash=await digest(normalTitle(candidate.title)+'|'+candidate.source_name);const identity=c.id+':'+linkHash;
       if(processed.has(identity)||(perClub.get(c.id)??0)>=8)continue;processed.add(identity);perClub.set(c.id,(perClub.get(c.id)??0)+1);found++;
@@ -53,8 +58,9 @@ Deno.serve(async req=>{
   const pending=await db.rpc('claim_news_enrichment',{p_limit:repairOnly?20:12});if(pending.error)throw Error('Content repair queue unavailable');
   const rows=pending.data??[];
   for(let start=0;start<rows.length;start+=4)await Promise.all(rows.slice(start,start+4).map(async row=>{
-   try{const metadata=await metadataFor(row);
-    if(metadata?.image_candidate_url)await applySourcePreview(row,metadata);
+   try{let metadata=await metadataFor(row);
+    const preview=await applySourcePreview(row,metadata);
+    if(metadata)metadata={...metadata,image_candidate_url:preview?.image_candidate_url??null,image_attribution:preview?.image_attribution??metadata.image_attribution};
     if(!metadata?.source_excerpt){unavailable++;return;}
     const saved=await db.rpc('repair_news_content',{p_id:row.id,p_content:metadata});if(saved.error)throw Error('Content save failed');if(saved.data)repaired++;else unavailable++;
    }catch{unavailable++;}

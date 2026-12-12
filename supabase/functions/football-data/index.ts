@@ -97,6 +97,10 @@ Deno.serve(async request=>{
  if(!/^20\d{2}-20\d{2}$/.test(selectedSeason)||Number(selectedSeason.slice(5))-Number(selectedSeason.slice(0,4))!==1)return Response.json({error:'Invalid season'},{status:400,headers});
  if(mode==='league-history'){
  const fixture=await db.from('matches').select('competition').eq('goal_league_id',id).limit(1).maybeSingle();
+ // A signed-in caller may read registered competitions, not use our provider
+ // credential to probe arbitrary league IDs and exhaust the shared quota.
+ if(fixture.error)return Response.json({error:'Competition lookup unavailable'},{status:503,headers});
+ if(!fixture.data)return Response.json({error:'Competition not registered'},{status:400,headers});
  const localName=String(fixture.data?.competition??'');
  if(/ליגת.*(העל|winner|ווינר)|israel.*premier|ligat/i.test(localName)){
  const external=await db.from('external_competition_tables').select('*').eq('league_key','israel-premier').eq('season',selectedSeason.replace('-','/')).in('provider',['IFA + TheSportsDB','TheSportsDB']).order('provider').limit(1).maybeSingle();

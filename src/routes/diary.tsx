@@ -1,3 +1,4 @@
+import {userError} from '@/lib/user-errors.mjs';
 import { createFileRoute } from '@tanstack/react-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useMemo, useState } from 'react';
@@ -50,9 +51,9 @@ function PrivateMatchEditor({ userId, match, entry, attended, supportedClubId }:
     try { const r = await supabase.rpc('save_fan_diary', { p_match_id: match.id, p_patch: { private_note: note, away_trip_note: trip } }); if (r.error) throw r.error;
       if (attended) { const supported = await supabase.rpc('set_attendance_side', { p_match_id: match.id, p_club_id: side || null }); if (supported.error) throw supported.error; }
       await qc.invalidateQueries({ queryKey: ['fan-diary', userId] }); toast.success('היומן הפרטי נשמר');
-    } catch { toast.error('לא הצלחנו לשמור את היומן'); } finally { setBusy(false); }
+    } catch(error){ toast.error(userError(error,"פרטי היומן לא נשמרו והסיבה המדויקת אינה זמינה. התוכן שהקלדת נשאר בטופס; נסה שוב.")); } finally { setBusy(false); }
   }
-  return <section className="panel space-y-4 p-5"><div className="flex flex-wrap justify-between gap-3"><h2 className="font-bold">{match.home_name} — {match.away_name}</h2><Button size="sm" variant="clubSoft" onClick={() => shareMatchCard(match).catch(e => { if (e?.name !== 'AbortError') toast.error('לא ניתן ליצור כרטיס כרגע'); })}>כרטיס זיכרון לשיתוף</Button></div>
+  return <section className="panel space-y-4 p-5"><div className="flex flex-wrap justify-between gap-3"><h2 className="font-bold">{match.home_name} — {match.away_name}</h2><Button size="sm" variant="clubSoft" onClick={() => shareMatchCard(match).catch(e => { if (e?.name !== 'AbortError') toast.error(userError(e,"כרטיס הזיכרון לא נוצר והסיבה המדויקת אינה זמינה. רענן את פרטי המשחק ונסה שוב.")); })}>כרטיס זיכרון לשיתוף</Button></div>
     {attended && <label className="block text-xs">הקבוצה שעודדתי במשחק<select value={side} onChange={e => setSide(e.target.value)} className="mt-2 w-full rounded-lg border border-border bg-background p-2"><option value="">צופה ניטרלי / לא מוגדר</option>{match.home_club_id && <option value={match.home_club_id}>{match.home_name}</option>}{match.away_club_id && <option value={match.away_club_id}>{match.away_name}</option>}</select></label>}
     <label className="block text-sm">הזיכרון הפרטי שלי<textarea maxLength={5000} value={note} onChange={e => setNote(e.target.value)} className="mt-2 min-h-28 w-full rounded-xl border border-border bg-background p-3" placeholder="מה ארצה לזכור מהמשחק הזה?" /></label>
     <label className="block text-sm">יומן נסיעת חוץ<textarea maxLength={2000} value={trip} onChange={e => setTrip(e.target.value)} className="mt-2 min-h-20 w-full rounded-xl border border-border bg-background p-3" placeholder="תכנון וזיכרונות מהנסיעה — רק בשבילי" /></label>

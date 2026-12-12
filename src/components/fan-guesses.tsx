@@ -1,3 +1,8 @@
+import {PlayerPhoto} from './player-photo';
+import {prepareRoster,rosterFilter} from '@/lib/roster';
+import {Formation} from './formation';
+import {QueryFeedback} from '@/components/query-feedback';
+import {userError} from '@/lib/user-errors.mjs';
 import {isRosterPlayer} from '@/lib/player-model.mjs';
 import { useEffect, useMemo, useState } from 'react';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
@@ -34,11 +39,11 @@ export function FanGuesses({ match, userId, favoriteClubId }: { match: Match; us
       supabase.from('fan_guesses').select('kind,choice,points,settled_at').eq('match_id', match.id).eq('user_id', userId!),
       supabase.from('fan_guess_facts').select('facts,checked_at').eq('match_id', match.id).maybeSingle(),
       supabase.from('fan_guesses').select('points').eq('user_id', userId!).not('points', 'is', null),
-      clubs.length ? supabase.from('players').select('*').in('club_id', clubs).eq('active', true).order('name') : Promise.resolve({ data: [], error: null }),
+      clubs.length ? supabase.from('players').select('*').or(rosterFilter(clubs)).eq('active', true).order('name') : Promise.resolve({ data: [], error: null }),
     ]);
     if (mine.error || facts.error || history.error || players.error) throw mine.error || facts.error || history.error || players.error;
     return { mine: (mine.data ?? []) as Guess[], facts: facts.data?.facts ?? {}, checkedAt: facts.data?.checked_at,
-      history: history.data ?? [], players: (players.data ?? []) as Player[] };
+      history: history.data ?? [], players: prepareRoster((players.data ?? []) as Player[],clubs) };
   } });
   // Refresh only canonical provider facts. Neither the browser nor another fan supplies outcomes or points.
   useQuery({ queryKey: ['fan-guess-refresh', match.id, userId], enabled: !!userId && !query.isError && (kickoff < now + 2 * 3600000), refetchInterval: 60000, retry: false, queryFn: async () => {
@@ -68,7 +73,7 @@ export function FanGuesses({ match, userId, favoriteClubId }: { match: Match; us
       if (r.error) throw r.error;
       toast.success('הניחוש נשמר. אפשר לעדכן עד מועד הסגירה.'); setPending(null); setActive(null);
       await Promise.all([qc.invalidateQueries({ queryKey: ['fan-guesses', match.id] }), qc.invalidateQueries({ queryKey: ['match', match.id] })]);
-    } catch { toast.error('הניחוש לא נשמר. ייתכן שמועד הסגירה עבר או שההרכב הרשמי כבר פורסם.'); }
+    } catch(error){ toast.error(userError(error,"הניחוש לא נשמר והסיבה המדויקת אינה זמינה. רענן את המשחק ובדוק שהניחושים עדיין פתוחים לפני ניסיון נוסף.")); }
     finally { setBusy(false); }
   }
   return <section className="panel overflow-hidden">
@@ -78,7 +83,7 @@ export function FanGuesses({ match, userId, favoriteClubId }: { match: Match; us
     </div>
     {!userId ? <p className="p-5 text-sm text-muted-foreground">התחבר כדי לשמור ניחושים ולראות את הדירוג שלך.</p> : <div className="p-4">
       <div className="mb-4 flex gap-2"><Button variant={tab === 'guesses' ? 'club' : 'ghost'} onClick={() => setTab('guesses')}>הניחושים שלי</Button><Button variant={tab === 'rank' ? 'club' : 'ghost'} onClick={() => setTab('rank')}>דירוג אוהדים</Button></div>
-      {query.isError ? <div className="text-sm text-muted-foreground">לא ניתן לטעון ניחושים כרגע. <button className="underline" onClick={() => query.refetch()}>נסה שוב</button></div> : query.isLoading ? <p className="text-sm">טוען ניחושים…</p> : tab === 'guesses' ? <>
+      {query.isError ? <QueryFeedback error={query.error} retry={query.refetch}/> : query.isLoading ? <p className="text-sm">טוען ניחושים…</p> : tab === 'guesses' ? <>
         <div className="grid gap-3 sm:grid-cols-2">{rules.map(([kind, title, points]) => {
           const guess = mine.get(kind);
           const lineupPublished = kind === 'lineup' && !!query.data?.facts?.[`lineup_${guess?.choice.side ?? 'home'}`];
@@ -94,7 +99,7 @@ export function FanGuesses({ match, userId, favoriteClubId }: { match: Match; us
       </> : <div>
         <div className="mb-3 flex gap-2"><Button size="sm" variant={!rankClub ? 'club' : 'ghost'} onClick={() => setRankClub(false)}>כל האוהדים</Button><Button size="sm" disabled={!favoriteClubId} variant={rankClub ? 'club' : 'ghost'} onClick={() => setRankClub(true)}>אוהדי הקבוצה שלי</Button></div>
         <p className="mb-3 text-xs text-muted-foreground">{match.goal_league_year ? `עונת ${match.goal_league_year}` : 'כל העונות'} · עד 100 אוהדים · שאלות שנוקדו בלבד</p>
-        {ranks.isError ? <p className="text-sm">הדירוג אינו זמין כרגע.</p> : ranks.isLoading ? <p>טוען דירוג…</p> : !ranks.data?.length ? <p className="text-sm text-muted-foreground">הדירוג יתחיל להופיע אחרי ניקוד המשחקים.</p> : ranks.data.map(r => <div key={r.user_id} className={`flex items-center gap-3 border-b border-border py-3 ${r.user_id === userId ? 'bg-club/10' : ''}`}><strong className="w-7 text-center">{r.rank}</strong>{r.avatar_url && <img src={r.avatar_url} alt="" className="size-8 rounded-full object-cover" />}<div className="min-w-0 flex-1"><p className="truncate text-sm font-bold">{r.display_name || r.username}{r.user_id === userId ? ' · אתה' : ''}</p><p className="text-[10px] text-muted-foreground">{r.correct_guesses} ניחושים עם ניקוד מתוך {r.graded_guesses}</p></div><strong className="text-club">{r.total_points} נק׳</strong></div>)}
+        {ranks.isError ? <QueryFeedback error={ranks.error} retry={ranks.refetch}/> : ranks.isLoading ? <p>טוען דירוג…</p> : !ranks.data?.length ? <p className="text-sm text-muted-foreground">הדירוג יתחיל להופיע אחרי ניקוד המשחקים.</p> : ranks.data.map(r => <div key={r.user_id} className={`flex items-center gap-3 border-b border-border py-3 ${r.user_id === userId ? 'bg-club/10' : ''}`}><strong className="w-7 text-center">{r.rank}</strong>{r.avatar_url && <img src={r.avatar_url} alt="" className="size-8 rounded-full object-cover" />}<div className="min-w-0 flex-1"><p className="truncate text-sm font-bold">{r.display_name || r.username}{r.user_id === userId ? ' · אתה' : ''}</p><p className="text-[10px] text-muted-foreground">{r.correct_guesses} ניחושים עם ניקוד מתוך {r.graded_guesses}</p></div><strong className="text-club">{r.total_points} נק׳</strong></div>)}
       </div>}
     </div>}
     <Dialog open={!!active} onOpenChange={v => { if (!v) setActive(null); }}><DialogContent className="max-h-[90vh] overflow-y-auto"><DialogHeader><DialogTitle>{rules.find(r => r[0] === active)?.[1]}</DialogTitle><DialogDescription>הבחירה תישמר רק לאחר האישור שלך. אפשר לשנות לפני הסגירה.</DialogDescription></DialogHeader>
@@ -105,19 +110,20 @@ export function FanGuesses({ match, userId, favoriteClubId }: { match: Match; us
 }
 
 function GuessPicker({ kind, match, players, initial, select }: { kind: string; match: Match; players: Player[]; initial?: Choice | undefined; select: (choice: Choice) => void }) {
-  const [side, setSide] = useState(initial?.side ?? 'home');
-  const [selected, setSelected] = useState<string[]>(initial?.players ?? []);
+  const [side, setSide] = useState(initial?.side ?? (match.home_club_id?'home':'away'));
+
   const [search, setSearch] = useState('');
   const [home, setHome] = useState(initial?.home?.toString() ?? ''); const [away, setAway] = useState(initial?.away?.toString() ?? '');
   const roster = players.filter(p => isRosterPlayer(p) && (kind !== 'lineup' || p.club_id === (side === 'home' ? match.home_club_id : match.away_club_id)) && displayPlayerName(p, p.name).toLowerCase().includes(search.toLowerCase()));
   if (kind === 'exact_score') return <><div dir="ltr" className="grid grid-cols-2 gap-3">{[[match.home_name, home, setHome], [match.away_name, away, setAway]].map(([name, value, setter], i) => <label key={i} className="text-center text-sm">{name as string}<Input aria-label={`שערים ${name}`} className="mt-2 text-center text-xl" inputMode="numeric" value={value as string} onChange={e => (setter as (v: string) => void)(e.target.value.replace(/\D/g, '').slice(0, 2))} /></label>)}</div><Button variant="club" disabled={home === '' || away === ''} onClick={() => select({ home: Number(home), away: Number(away) })}>אישור הבחירה</Button></>;
-  if (kind === 'lineup' || kind === 'first_scorer') return <>
-    {kind === 'lineup' && <><div className="flex gap-2">{[['home', match.home_name], ['away', match.away_name]].map(([value, name]) => <Button key={value} size="sm" variant={side === value ? 'club' : 'ghost'} onClick={() => { setSide(value!); setSelected([]); }}>{name}</Button>)}</div><p className="text-xs">בחרת {selected.length} מתוך 11 פותחים</p>{selected.length > 0 && <div className="grid grid-cols-3 gap-2 rounded-xl border-2 border-white/20 bg-green-900 p-3">{selected.map(id => { const p = players.find(p => p.id === id)!; return <button key={id} className="rounded-lg bg-black/20 p-2 text-[10px] text-white" onClick={() => setSelected(selected.filter(x => x !== id))}>{p.image_url && <img src={p.image_url} alt="" className="mx-auto mb-1 size-9 rounded-full object-cover" />}{displayPlayerName(p, p.name)} ×</button>; })}</div>}</>}
+  if(kind==='lineup')return <><div className="flex gap-2">{[['home',match.home_name,match.home_club_id],['away',match.away_name,match.away_club_id]].map(([value,name,id])=><Button key={value} disabled={!id} size="sm" variant={side===value?'club':'ghost'} onClick={()=>setSide(value!)}>{name}</Button>)}</div><Formation key={side} players={roster} initial={side===initial?.side?initial.players:undefined} confirm={players=>select({side,players})}/></>
+  if(kind==='first_scorer')return <>
+
     <Input aria-label="חיפוש שחקן" placeholder="חפש שחקן…" value={search} onChange={e => setSearch(e.target.value)} />
     {kind === 'first_scorer' && <Button variant="clubSoft" onClick={() => select({ value: 'none' })}>ללא כובש (0:0 או שערים עצמיים בלבד)</Button>}
     {!roster.length && <p className="text-xs text-muted-foreground">לא נמצאו שחקנים. סגלים זמינים לפי כיסוי הספק.</p>}
-    <div className="grid max-h-64 grid-cols-2 gap-2 overflow-y-auto">{roster.map(p => <button key={p.id} disabled={kind === 'lineup' && selected.length >= 11 && !selected.includes(p.id)} className={`flex items-center gap-2 rounded-lg border p-2 text-right text-xs ${selected.includes(p.id) ? 'border-club bg-club/10' : 'border-border'}`} onClick={() => kind === 'lineup' ? setSelected(selected.includes(p.id) ? selected.filter(id => id !== p.id) : [...selected, p.id]) : select({ value: p.id })}>{p.image_url && <img src={p.image_url} alt="" className="size-9 rounded-full object-cover" />}<span><strong>{displayPlayerName(p, p.name)}</strong><span className="block text-[10px] text-muted-foreground">{p.shirt_number ?? p.number ?? ''} · {p.position ?? ''} · {p.club_id === match.home_club_id ? match.home_name : match.away_name}</span></span></button>)}</div>
-    {kind === 'lineup' && <Button variant="club" disabled={selected.length !== 11} onClick={() => select({ side, players: selected })}>אישור 11 הפותחים</Button>}
+    <div className="grid max-h-64 grid-cols-2 gap-2 overflow-y-auto">{roster.map(p => <button key={p.id} className="flex items-center gap-2 rounded-lg border p-2 text-right text-xs" onClick={()=>select({value:p.id})}><PlayerPhoto id={p.id} src={p.image_url} className="size-9 rounded-full object-cover"/><span><strong>{displayPlayerName(p, p.name)}</strong><span className="block text-[10px] text-muted-foreground">{p.shirt_number ?? p.number ?? ''} · {p.position ?? ''} · {p.club_id === match.home_club_id ? match.home_name : match.away_name}</span></span></button>)}</div>
+
   </>;
   const choices = kind === 'goals' || kind === 'yellows' ? [['over', 'מעל'], ['under', 'מתחת']] : [['home', match.home_name], [kind === 'first_team' ? 'none' : 'draw', kind === 'first_team' ? 'ללא שער' : 'תיקו'], ['away', match.away_name]];
   return <div className="grid gap-3">{choices.map(([value, title]) => <Button key={value} variant={initial?.value === value ? 'club' : 'clubSoft'} onClick={() => select({ value: value! })}>{title}</Button>)}</div>;

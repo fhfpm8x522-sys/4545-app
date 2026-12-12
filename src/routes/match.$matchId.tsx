@@ -1,4 +1,6 @@
+import {blockedChat,chatWarning} from '@/lib/chat-policy.mjs';
 import {MatchStadiumLink} from '@/components/match-stadium-link';
+import {userError} from '@/lib/user-errors.mjs';
 import {finiteNumber} from '@/lib/football-model.mjs';
 import {MatchMotm} from '@/components/match-motm';
 import {publicMatchSnapshot,savePublicSnapshot,getPublicStorage} from '@/lib/public-offline.mjs';
@@ -41,7 +43,7 @@ function MatchCenter() {
     ]);
     assertResults(m, events, pred, att, chat);
     const profiles = await publicProfiles((chat.data ?? []).map((x) => x.author_id));
-    return { match: m.data as Match | null, events: events.data ?? [], prediction: pred.data, attended: !!att.data, chat: [...(chat.data ?? [])].reverse(), profiles };
+    return { match: m.data as Match | null, events: events.data ?? [], prediction: pred.data, attended: !!att.data, chat: [...(chat.data ?? [])].filter(m=>!blockedChat(m.body)).reverse(), profiles };
   }});
   const refreshProvider=data?.match?.status==='live'||(data?.match?.status==='scheduled'&&Math.abs(Date.parse(data.match.kickoff)-Date.now())<90*60000);
   const liveDetails=useFootballData("match",matchId,!!refreshProvider);
@@ -55,15 +57,20 @@ function MatchCenter() {
   async function toggleAttend() {
     if (!user || attendanceBusy) return;
     setAttendanceBusy(true);
+    try {
     const supported = profile?.favorite_club_id && [match.home_club_id,match.away_club_id].includes(profile.favorite_club_id) ? profile.favorite_club_id : null;
     const result = attended ? await supabase.from("match_attendance").delete().eq("match_id", matchId).eq("user_id", user.id) : await supabase.from("match_attendance").insert({ match_id: matchId, user_id: user.id, supported_club_id:supported });
-    if (result.error) toast.error(result.error.message); else { toast.success(attended ? "הסימון בוטל" : "סימנת שהיית במשחק"); qc.invalidateQueries({ queryKey: ["match", matchId] }); }
-    setAttendanceBusy(false);
+    if (result.error) throw result.error;
+    toast.success(attended ? "הסימון בוטל" : "סימנת שהיית במשחק"); qc.invalidateQueries({ queryKey: ["match", matchId] });
+    } catch(error) {toast.error(userError(error,"סימון הנוכחות לא נשמר כרגע. אפשר לנסות שוב."));}
+    finally {setAttendanceBusy(false);}
   }
   async function sendChat() {
     if (!user || !chatText.trim()) return;
-    const { error } = await supabase.from("chat_messages").insert({ match_id: matchId, club_id: null, author_id: user.id, body: chatText.trim() });
-    if (error) toast.error(error.message); else { setChatText(""); qc.invalidateQueries({ queryKey: ["match", matchId] }); }
+    if(blockedChat(chatText)){toast.error(chatWarning);return;}
+    try {const { error } = await supabase.from("chat_messages").insert({ match_id: matchId, club_id: null, author_id: user.id, body: chatText.trim() });
+    if(error?.message==="match_chat_language"){toast.error(chatWarning);return;}if(error)throw error;setChatText("");qc.invalidateQueries({queryKey:["match",matchId]});}
+    catch(error){toast.error(userError(error,"ההודעה לא נשלחה. הטקסט נשאר בתיבה ואפשר לנסות שוב."));}
   }
 
   return <AppShell title="Match Center"><div className="space-y-4">

@@ -1,4 +1,5 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import {userError} from "@/lib/user-errors.mjs";
 import { useState } from "react";
 import { toast } from "sonner";
 import { supabase } from "@/integrations/supabase/client";
@@ -27,22 +28,21 @@ function ResetPassword() {
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     if (password.length < 8) {
-      toast.error("הסיסמה חייבת להכיל לפחות 8 תווים");
+      toast.error("הסיסמה קצרה מדי. בחר סיסמה בת 8 תווים לפחות.");
       return;
     }
     if (password !== confirm) {
-      toast.error("הסיסמאות אינן תואמות");
+      toast.error("שתי הסיסמאות שהקלדת שונות. הקלד את אותה סיסמה בשני השדות.");
       return;
     }
     setBusy(true);
+    try {
     const { error } = await supabase.auth.updateUser({ password });
-    setBusy(false);
-    if (error) {
-      toast.error(error.message);
-      return;
-    }
+    if (error) throw error;
     toast.success("הסיסמה עודכנה");
     navigate({ to: "/" });
+    } catch(error) {toast.error(userError(error,"הסיסמה לא עודכנה כרגע. אפשר לנסות שוב.",'auth'));}
+    finally {setBusy(false);}
   }
 
   return (

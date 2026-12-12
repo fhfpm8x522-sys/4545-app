@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
+import {legacyAdminError} from '../public/admin-full/error-messages.mjs';
 
 const html=readFileSync(new URL('../public/admin-full/index.html',import.meta.url),'utf8');
 const start=html.indexOf('const legacyNewsItems=');
@@ -14,7 +15,7 @@ async function setup(permissions,status='pending',options={}){
  const calls=[],notifications=[],shown=[],navigation=[],writes=[],conditions=[];
  let actions='';
  const item={id,club_id:club,title:'כותרת עם גרש\' ותג <script>',status};
- const context={URL,Map,Set,Error,window:{},me:{user_id:'editor',permissions},clubs:[{id:club}],location:{href:'https://fhfpm8x522-sys.github.io/4545-app/admin-full/',assign:url=>navigation.push(url)},cf:()=>club,notify:(text,bad)=>notifications.push({text,bad}),show:async page=>shown.push(page),rows:async()=>[item],head:()=>'',esc:value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),clubName:()=>'',render:{},main:{innerHTML:''},table:(_rows,_cols,action)=>{actions=action(item);return actions;},db:{rpc:async(name,args)=>{calls.push({name,args:JSON.parse(JSON.stringify(args))});return options.rpc?await options.rpc(name,args):{data:{...item,status:'published'},error:null};},from:table=>{assert.equal(table,'news_items');const query={update:payload=>{writes.push(JSON.parse(JSON.stringify(payload)));return query;},eq:(key,value)=>{conditions.push([key,value]);return query;},select:()=>query,maybeSingle:async()=>({data:{...item,status:'approved'},error:null})};return query;}}};
+ const context={URL,Map,Set,Error,window:{},me:{user_id:'editor',permissions},clubs:[{id:club}],location:{href:'https://fhfpm8x522-sys.github.io/4545-app/admin-full/',assign:url=>navigation.push(url)},cf:()=>club,notify:(value,bad,operation)=>notifications.push({text:bad?legacyAdminError(value,operation):value,bad}),show:async page=>shown.push(page),rows:async()=>[item],head:()=>'',esc:value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),clubName:()=>'',render:{},main:{innerHTML:''},table:(_rows,_cols,action)=>{actions=action(item);return actions;},db:{rpc:async(name,args)=>{calls.push({name,args:JSON.parse(JSON.stringify(args))});return options.rpc?await options.rpc(name,args):{data:{...item,status:'published'},error:null};},from:table=>{assert.equal(table,'news_items');const query={update:payload=>{writes.push(JSON.parse(JSON.stringify(payload)));return query;},eq:(key,value)=>{conditions.push([key,value]);return query;},select:()=>query,maybeSingle:async()=>({data:{...item,status:'approved'},error:null})};return query;}}};
  vm.runInNewContext(source,context);
  await context.render.news();
  return {context,item,calls,notifications,shown,navigation,writes,conditions,actions};
@@ -54,11 +55,11 @@ test('publisher can publish an approved article but cannot approve a pending art
  assert.equal(pending.calls.length,0);
 });
 
-test('publication failure reports the server error and never announces a successful publication',async()=>{
+test('publication failure explains the reason and next action without announcing successful publication',async()=>{
  const s=await setup(['news.review','news.publish'],'pending',{rpc:async()=>({error:{message:'יש להשלים תוכן ותמונה'}})});
  await s.context.window.publishLegacyNews(id);
  assert.deepEqual(s.shown,[]);
- assert.deepEqual(s.notifications,[{text:'יש להשלים תוכן ותמונה',bad:true}]);
+ assert.equal(s.notifications[0].bad,true);assert.match(s.notifications[0].text,/פרסום הכתבה לא הושלם/);assert.match(s.notifications[0].text,/חסר תוכן/);assert.match(s.notifications[0].text,/פתח את עורך החדשות/);
  await s.context.window.publishLegacyNews(id);
  assert.equal(s.calls.length,2,'An error releases the local busy guard so it can be retried');
 });

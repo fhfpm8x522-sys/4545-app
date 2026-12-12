@@ -119,8 +119,9 @@ export function clubShortName(club: Club | null | undefined) {
   return club?.short_name_he || club?.name_he || "";
 }
 
+import {canonicalName} from './name-hebrew.mjs';
 export function displayPlayerName(player: Partial<Player> | null | undefined, fallback?: string | null) {
-  return player?.name_he || player?.name || player?.goal_name || fallback || "שחקן";
+  return canonicalName(player?.goal_name) || canonicalName(player?.name) || canonicalName(player?.name_he) || player?.name_he || player?.name || player?.goal_name || fallback || "שחקן";
 }
 
 export function normalizePosition(value?: string | null) {

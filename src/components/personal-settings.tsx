@@ -1,3 +1,4 @@
+import {userError} from '@/lib/user-errors.mjs';
 import { useState } from 'react';
 import { useQueryClient } from '@tanstack/react-query';
 import { toast } from 'sonner';
@@ -13,9 +14,9 @@ export function QuietHours({ userId, prefs }: { userId: string; prefs: Record<st
   const [selectedOnly, setSelectedOnly] = useState(prefs['selected_games_only'] === true);
   const [zone,setZone] = useState(typeof prefs['quiet_timezone'] === 'string' ? prefs['quiet_timezone'] : Intl.DateTimeFormat().resolvedOptions().timeZone);
   async function save() {
-    if (busy) return; if(enabled&&start===end){toast.error('בחר שעת סיום שונה משעת ההתחלה');return;} setBusy(true);
+    if (busy) return; if(enabled&&start===end){toast.error("לא ניתן לשמור טווח שקט ששעת ההתחלה והסיום שלו זהות. בחר שעת סיום אחרת.");return;} setBusy(true);
     try { const r = await supabase.rpc('set_notification_preferences', { p_patch: { quiet_enabled: enabled, quiet_start: Number(start), quiet_end: Number(end), quiet_timezone: zone, selected_games_only: selectedOnly } }); if (r.error) throw r.error; await qc.invalidateQueries({ queryKey: ['profile', userId] }); toast.success('מצב שקט ובחירת משחקים נשמרו'); }
-    catch { toast.error('לא הצלחנו לשמור את ההעדפות'); } finally { setBusy(false); }
+    catch(error){ toast.error(userError(error,"העדפות ההתראות לא נשמרו והסיבה המדויקת אינה זמינה. בדוק את הבחירות ונסה שוב.")); } finally { setBusy(false); }
   }
   return <section className="panel mt-4 space-y-3 p-5"><h2 className="font-bold">התראות בקצב שלך</h2>
     <label className="flex items-center justify-between text-sm">מצב שקט בלילה<input type="checkbox" checked={enabled} onChange={e => setEnabled(e.target.checked)} className="size-5 accent-[var(--club)]" /></label>
@@ -43,7 +44,7 @@ export function ExportPersonalData({ user }: { user: { id: string; email?: strin
       const snapshot = personalSnapshot(user, latest.data as Profile, records);
       downloadBlob(new Blob([JSON.stringify(snapshot, null, 2)], { type: 'application/json;charset=utf-8' }), `4545-my-data-${new Date().toISOString().slice(0, 10)}.json`);
       toast.success('עותק המידע וההעדפות שלך מוכן');
-    } catch { toast.error('הייצוא לא הושלם. לא הורד קובץ חלקי. נסה שוב.'); } finally { setBusy(false); }
+    } catch(error){ toast.error(userError(error,"הייצוא לא הושלם והסיבה המדויקת אינה זמינה. לא הורד קובץ חלקי; נסה שוב כשהחיבור זמין.")); } finally { setBusy(false); }
   }
   return <section className="panel mt-4 p-5"><h2 className="font-bold">המידע שלי</h2><p className="my-2 text-xs text-muted-foreground">עותק הפרופיל, ההעדפות, הניחושים, הסימניות והיומן שלך. האלבום מיוצא כרשימת תמונות וכיתובים; קובצי התמונות נשארים באלבום הפרטי.</p><Button variant="clubSoft" disabled={busy} onClick={exportData}>{busy ? 'מכין עותק…' : 'הורדת עותק המידע שלי'}</Button></section>;
 }

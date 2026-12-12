@@ -1,4 +1,5 @@
 import { appRedirectUrl } from "@/lib/runtime-utils.mjs";
+import {userError} from "@/lib/user-errors.mjs";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useEffect, useState, useId } from "react";
 import { toast } from "sonner";
@@ -40,14 +41,14 @@ function AuthPage() {
 
   async function oauth(provider: "google" | "apple") {
     setBusy(true);
+    try {
     const { error } = await supabase.auth.signInWithOAuth({
       provider,
       options: { redirectTo: appRedirectUrl(window.location.origin, import.meta.env.BASE_URL) },
     });
-    if (error) {
-      setBusy(false);
-      toast.error("ההתחברות נכשלה. נסה שוב.");
-    }
+    if (error) throw error;
+    } catch(error) {toast.error(userError(error,"לא ניתן להתחבר דרך הספק כרגע. אפשר להתחבר באימייל.",'auth'));}
+    finally {setBusy(false);}
   }
 
   function validEmail(v: string) {
@@ -57,45 +58,43 @@ function AuthPage() {
   async function register(e: React.FormEvent) {
     e.preventDefault();
     if (!validEmail(email)) {
-      toast.error("כתובת אימייל לא תקינה");
+      toast.error("לא ניתן להמשיך כי כתובת האימייל אינה תקינה. בדוק שיש שם משתמש, @ ושם דומיין.");
       return;
     }
     if (password.length < 8) {
-      toast.error("הסיסמה חייבת להכיל לפחות 8 תווים");
+      toast.error("הסיסמה קצרה מדי. בחר סיסמה בת 8 תווים לפחות.");
       return;
     }
     if (password !== confirm) {
-      toast.error("הסיסמאות אינן תואמות");
+      toast.error("שתי הסיסמאות שהקלדת שונות. הקלד את אותה סיסמה בשני השדות.");
       return;
     }
     setBusy(true);
+    try {
     const { data, error } = await supabase.auth.signUp({
       email,
       password,
       options: { emailRedirectTo: appRedirectUrl(window.location.origin, import.meta.env.BASE_URL) },
     });
-    setBusy(false);
-    if (error) {
-      toast.error(error.message);
-      return;
-    }
+    if (error) throw error;
     if (!data.session) {
       setSent("verify");
       return;
     }
     navigate({ to: "/onboarding" });
+    } catch(error) {toast.error(userError(error,"לא ניתן להשלים את ההרשמה כרגע. הפרטים נשארו בטופס.",'auth'));}
+    finally {setBusy(false);}
   }
 
   async function login(e: React.FormEvent) {
     e.preventDefault();
     setBusy(true);
+    try {
     const { error } = await supabase.auth.signInWithPassword({ email, password });
-    setBusy(false);
-    if (error) {
-      toast.error("אימייל או סיסמה שגויים");
-      return;
-    }
+    if (error) throw error;
     navigate({ to: "/" });
+    } catch(error) {toast.error(userError(error,"לא ניתן להתחבר כרגע. אפשר לנסות שוב או לאפס סיסמה.",'auth'));}
+    finally {setBusy(false);}
   }
 
   async function resendVerification() {
@@ -104,28 +103,27 @@ function AuthPage() {
       const { error } = await supabase.auth.resend({ type: 'signup', email, options: {
         emailRedirectTo: appRedirectUrl(window.location.origin, import.meta.env.BASE_URL),
       } });
-      if (error) toast.error('לא ניתן לשלוח כרגע. נסה שוב בעוד דקה.');
+      if (error) toast.error(userError(error,'לא ניתן לשלוח כרגע. נסה שוב בעוד דקה.','auth'));
       else toast.success('אם נדרש אימות לחשבון, קישור חדש יישלח לאימייל שלך.');
-    } catch { toast.error('השליחה נכשלה. בדוק את החיבור ונסה שוב.'); }
+    } catch(error) { toast.error(userError(error,'לא ניתן לשלוח את הקישור כרגע. אפשר לנסות שוב.','auth')); }
     finally { setBusy(false); }
   }
 
   async function forgot(e: React.FormEvent) {
     e.preventDefault();
     if (!validEmail(email)) {
-      toast.error("כתובת אימייל לא תקינה");
+      toast.error("לא ניתן להמשיך כי כתובת האימייל אינה תקינה. בדוק שיש שם משתמש, @ ושם דומיין.");
       return;
     }
     setBusy(true);
+    try {
     const { error } = await supabase.auth.resetPasswordForEmail(email, {
       redirectTo: appRedirectUrl(window.location.origin, import.meta.env.BASE_URL, "reset-password"),
     });
-    setBusy(false);
-    if (error) {
-      toast.error(error.message);
-      return;
-    }
+    if (error) throw error;
     setSent("reset");
+    } catch(error) {toast.error(userError(error,"לא ניתן לשלוח קישור כרגע. הכתובת נשארה בטופס.",'auth'));}
+    finally {setBusy(false);}
   }
 
   return (

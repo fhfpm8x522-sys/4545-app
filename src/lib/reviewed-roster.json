@@ -1,0 +1,477 @@
+[
+  {
+    "id": "213b569e-1e7c-4856-8c5f-62ed725fc6b3",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "אופק מליקה",
+    "shirt_number": "1",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_20260813073807a80d42f08be2bd9b256bb6f183b7105b-250x400.png",
+    "goal_position": "Goalkeepers",
+    "added": false
+  },
+  {
+    "id": "5c7941f0-112d-41fa-81a6-57bcf8f73cdc",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "עידן טראו",
+    "shirt_number": "50",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2025/08/MTA_2025082412191194d9ef3ce448440c6e2077e146d53af6-250x400.png",
+    "goal_position": "Goalkeepers",
+    "added": false
+  },
+  {
+    "id": "5e35cfdb-0d89-4a91-addd-a59be0d96b87",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "שליו סעדיה",
+    "shirt_number": "51",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2025/07/MTA_20250716010506daf061761a486dc2ed20eb1ae41915bf-250x400.png",
+    "goal_position": "Goalkeepers",
+    "added": false
+  },
+  {
+    "id": "36d837d1-070e-4de6-90fc-e8756e16b6c0",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "רועי משפתי",
+    "shirt_number": "90",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_202608130738107de2ce5805fef760a19cc88d14c3e09b-250x400.png",
+    "goal_position": "Goalkeepers",
+    "added": false
+  },
+  {
+    "id": "164b611f-c3f0-4ff5-b5b2-fe3eeb0c090f",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "ג׳יימס טברנייר",
+    "shirt_number": "2",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/09/MTA_20260914013331605b6bafc41a17df89566c183c4c71a3-250x400.png",
+    "goal_position": "Defenders",
+    "added": false
+  },
+  {
+    "id": "0d03ed73-0834-4b30-948a-372c0454789c",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "מוחמד עלי קמארה",
+    "shirt_number": "5",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_202608130738278baea04f5e6f2fa947c804a83d540de2-250x400.png",
+    "goal_position": "Defenders",
+    "added": false
+  },
+  {
+    "id": "9365fd2b-ed2f-4eee-a0ed-c8d2b9c268af",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "טייריס אסנטה",
+    "shirt_number": "6",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_20260813073734541cc68efea26aed43bfe395cef2330e-250x400.png",
+    "goal_position": "Defenders",
+    "added": false
+  },
+  {
+    "id": "933c7412-2597-44d7-980c-c36c1c9f18e2",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "שגיב יחזקאל",
+    "shirt_number": "11",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_202608130737253143e744e81b21dd408fc3b4c5ffc087-250x400.png",
+    "goal_position": "Defenders",
+    "added": false
+  },
+  {
+    "id": "912ddc98-7744-4de7-9a91-eb86a32c26a1",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "רז שלמה",
+    "shirt_number": "13",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_2026081307383340f6c2baa17a034fc64241dc4185548f-250x400.png",
+    "goal_position": "Defenders",
+    "added": false
+  },
+  {
+    "id": "5a134642-3e8e-4de4-b0df-e52077af5cc6",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "דני גרופר",
+    "shirt_number": "14",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_20260813073752bf3a65055703bc6ac8e32699c53e8c72-250x400.png",
+    "goal_position": "Defenders",
+    "added": true
+  },
+  {
+    "id": "d7ba7656-e311-4ec6-b254-4d0cb7057451",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "נועם בן הרוש",
+    "shirt_number": "22",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_202608130737403653d49a3d785e0e8d24e7c369f8c9d7-250x400.png",
+    "goal_position": "Defenders",
+    "added": false
+  },
+  {
+    "id": "9d1616a7-836e-4e18-b45a-cf3516245098",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "שחר רוזן",
+    "shirt_number": "25",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_202608130738309846fbac20c12848a69a56b6e0238bec-250x400.png",
+    "goal_position": "Defenders",
+    "added": false
+  },
+  {
+    "id": "dfd256f6-0cb4-411c-91c2-c57da07f09d2",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "איתי בן חמו",
+    "shirt_number": "41",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_2026081307374309c9dd5d277e32da302cdce5a531ff21-250x400.png",
+    "goal_position": "Defenders",
+    "added": false
+  },
+  {
+    "id": "bc4f82f9-883e-41d8-ad2d-859c87713fb1",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "נועם לוי",
+    "shirt_number": "45",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/10/MTA_2026101802504783d1e6e45ae2f40a846d4f6b1057c673-250x400.png",
+    "goal_position": "Defenders",
+    "added": true
+  },
+  {
+    "id": "19478f13-227c-401e-9d60-214d5440fba9",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "גבי קניקובסקי",
+    "shirt_number": "16",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/09/MTA_202609020834393d1630e6fe66fb04c6d43e4618cd8581-250x400.png",
+    "goal_position": "Midfielders",
+    "added": false
+  },
+  {
+    "id": "f3856082-d3f4-4d0c-a506-1bcf616b4a4d",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "כריסטיאן בליץ'",
+    "shirt_number": "17",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2025/08/MTA_20250810060224a2d991d58929f403a54b3fea703633e2-250x400.png",
+    "goal_position": "Midfielders",
+    "added": false
+  },
+  {
+    "id": "e2118177-6e06-471a-9b40-2300a23714e2",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "דן גלזר",
+    "shirt_number": "18",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_202608130737499466332b6b74911379bdc23f647e867f-250x400.png",
+    "goal_position": "Midfielders",
+    "added": false
+  },
+  {
+    "id": "f4c6be0c-004c-4551-8d96-50c5d5038c57",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "איסוף סיסוקו",
+    "shirt_number": "28",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_20260813073819a9476ceaa631145c908a36ac4e14449b-250x400.png",
+    "goal_position": "Midfielders",
+    "added": false
+  },
+  {
+    "id": "b4345ae3-46e5-41be-bbb8-a7877481f1bb",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "איתמר נוי",
+    "shirt_number": "30",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_202608130738135aaadbf27f624a1f92e50f6d0b12d76f-250x400.png",
+    "goal_position": "Midfielders",
+    "added": true
+  },
+  {
+    "id": "f8c18ca7-a4b7-4cf5-a106-9920c73bf775",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "עידו שחר",
+    "shirt_number": "36",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_20260813073710bd08f5a3b1d46f54108f845217aae12f-250x400.png",
+    "goal_position": "Midfielders",
+    "added": false
+  },
+  {
+    "id": "78cd37f8-7c62-49ba-9ff6-857662843611",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "דור פרץ",
+    "shirt_number": "42",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_20260813073824ac9b5cce518cde634666ee0882bcc91e-250x400.png",
+    "goal_position": "Midfielders",
+    "added": false
+  },
+  {
+    "id": "7e39ff89-0aa9-4077-bad3-858fcc5940e0",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "אסטר סוקלר",
+    "shirt_number": "9",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_202608130737374c0f1fb530beac3aef158ad1d90f8c16-250x400.png",
+    "goal_position": "Forwards",
+    "added": false
+  },
+  {
+    "id": "46fce940-ecfe-46ec-a519-91cb316bb9d1",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "אלעד מדמון",
+    "shirt_number": "19",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_2026081307380489669cf9e4cd272a24f601994013732a-250x400.png",
+    "goal_position": "Forwards",
+    "added": false
+  },
+  {
+    "id": "733b162d-fa56-4791-9e4d-42c2505c00ab",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "הליו וארלה",
+    "shirt_number": "29",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_20260813073758731982cc768628331d3574b601f53605-250x400.png",
+    "goal_position": "Forwards",
+    "added": false
+  },
+  {
+    "id": "e465435d-c05b-439d-b41e-47509c36d4df",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "הישאם לאיוס",
+    "shirt_number": "33",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_202608130738016440b06c4097885d1fae7a18fe70c009-250x400.png",
+    "goal_position": "Forwards",
+    "added": false
+  },
+  {
+    "id": "e8485c40-aae7-4fa5-96d3-a82b27667404",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "עילאי בן סימון",
+    "shirt_number": "60",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_20260813073746be9c7911c985faed1e3b6131214752db-250x400.png",
+    "goal_position": "Forwards",
+    "added": false
+  },
+  {
+    "id": "dd581935-1f81-4c63-97bb-6ff34240870a",
+    "club_id": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "name_he": "אושר דוידה",
+    "shirt_number": "77",
+    "image_url": "https://static.maccabi-tlv.co.il/wp-content/uploads/2026/08/MTA_20260813073755177fb5c360d48247f3c16b8e2cb49497-250x400.png",
+    "goal_position": "Forwards",
+    "added": false
+  },
+  {
+    "id": "5649db43-b108-4821-b6d1-141d58ab1b3c",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "נועם שחר",
+    "goal_position": "Defenders",
+    "shirt_number": null,
+    "added": true
+  },
+  {
+    "id": "53293754-f414-45f2-8c8f-c67aea3d374c",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "אדריאן אוגריזה",
+    "goal_position": "Forwards",
+    "shirt_number": "90",
+    "added": true
+  },
+  {
+    "id": "17090d9e-b148-4099-b688-70b07deab2ce",
+    "club_id": "465e85fe-46f9-42c8-97ff-352348525687",
+    "name_he": "ירדן שועה",
+    "shirt_number": "7",
+    "goal_position": "Forwards",
+    "added": false,
+    "source": "https://www.beitarfc.co.il/news/ys2911/"
+  },
+  {
+    "id": "26309342-cc45-445e-ad9c-5f644472f0be",
+    "club_id": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "name_he": "נועם שטיפמן",
+    "shirt_number": "35",
+    "goal_position": "Defenders",
+    "added": false,
+    "source": "https://www.365scores.com/he/football/team/maccabi-haifa-562/squad"
+  },
+  {
+    "id": "6003dd6f-3edb-44e4-8d5e-8dd2e72f40fb",
+    "club_id": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "name_he": "איתן אזולאי",
+    "shirt_number": "19",
+    "goal_position": "Midfielders",
+    "added": false,
+    "source": "https://www.365scores.com/he/football/team/maccabi-haifa-562/squad"
+  },
+  {
+    "id": "682aa346-27cf-4131-9193-1cb9c88c600b",
+    "club_id": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "name_he": "ירין לוי",
+    "shirt_number": "8",
+    "goal_position": "Midfielders",
+    "added": false,
+    "source": "https://www.365scores.com/he/football/team/maccabi-haifa-562/squad"
+  },
+  {
+    "id": "768af8ab-9d0f-44c4-b131-6035fac0624f",
+    "club_id": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "name_he": "עלי מוחמד",
+    "shirt_number": "4",
+    "goal_position": "Midfielders",
+    "added": false,
+    "source": "https://www.365scores.com/he/football/team/maccabi-haifa-562/squad"
+  },
+  {
+    "id": "a491858c-19fb-4bad-858a-09bb6f330083",
+    "club_id": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "name_he": "סתיו טוריאל",
+    "shirt_number": "11",
+    "goal_position": "Forwards",
+    "added": false,
+    "source": "https://www.365scores.com/he/football/team/hapoel-tel-aviv-567/squad"
+  },
+  {
+    "id": "b93d3313-cf18-4abb-9e1b-0d5db978583d",
+    "club_id": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "name_he": "עומרי גלזר",
+    "shirt_number": "55",
+    "goal_position": "Goalkeepers",
+    "added": false,
+    "source": "https://www.365scores.com/he/football/team/maccabi-haifa-562/squad"
+  },
+  {
+    "id": "cd7d4712-b8df-4c83-b30b-940d0619692b",
+    "club_id": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "name_he": "יאניק ללינדאל",
+    "shirt_number": "32",
+    "goal_position": "Defenders",
+    "added": false,
+    "source": "https://www.365scores.com/he/football/team/hapoel-tel-aviv-567/squad"
+  },
+  {
+    "id": "ff6cefd8-a61f-48dd-928a-a92ceb75fc85",
+    "club_id": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "name_he": "אסף צור",
+    "shirt_number": "22",
+    "goal_position": "Goalkeepers",
+    "added": false,
+    "source": "https://www.365scores.com/he/football/team/hapoel-tel-aviv-567/squad"
+  },
+  {
+    "id": "1682f701-a273-4b0b-9c8d-72e1046e5f1c",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "חמודי כנעאן",
+    "shirt_number": "8",
+    "goal_position": "Midfielders",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "19c23965-b19e-4b17-bc8f-809e56d8c7fe",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "מוחמד אבו רומי",
+    "shirt_number": "45",
+    "goal_position": "Forwards",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "246f6904-ac90-41d5-a071-868dfadee5ed",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "גיא מזרחי",
+    "shirt_number": "2",
+    "goal_position": "Defenders",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "426c9c4c-4274-4668-97df-7048c4209b4a",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "פורסון אמנקווה",
+    "shirt_number": "17",
+    "goal_position": "Midfielders",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "45ebc80d-1ee7-4ee3-a778-b0315858e136",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "פדרו אמאדור",
+    "shirt_number": "5",
+    "goal_position": "Defenders",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "73b09989-4d69-4137-a3e8-b37655157404",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "מרקו וולף",
+    "shirt_number": "34",
+    "goal_position": "Goalkeepers",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "782cc933-fcd6-4f8e-b7e0-d6b27634aafc",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "זאהי אחמד",
+    "shirt_number": "9",
+    "goal_position": "Forwards",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "8be10e37-5182-4cc0-a401-07383c7140b6",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "לוקאס ונטורה",
+    "shirt_number": "25",
+    "goal_position": "Midfielders",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "92c9940d-2fa0-4751-a3e3-aab2955ddbb0",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "גיבריל דיופ",
+    "shirt_number": "44",
+    "goal_position": "Defenders",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "99c44839-0e9c-4650-b3d5-34ff44e3b08d",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "ז׳ואאו ויקטור",
+    "shirt_number": "70",
+    "goal_position": "Forwards",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "a55f96b9-1a95-46da-a981-1acacc3c620a",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "איגור זלטאנוביץ׳",
+    "shirt_number": "66",
+    "goal_position": "Forwards",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "a788c9bd-f23c-4400-abed-3b064099accb",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "ג׳בון איסט",
+    "shirt_number": "20",
+    "goal_position": "Forwards",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "b8b95297-7a40-4bf9-b809-77c2565eea56",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "עמית אוחנה",
+    "shirt_number": "19",
+    "goal_position": "Forwards",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "c83b7158-2acb-4f15-ab09-9f81ac60cf7c",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "ניב יהושע",
+    "shirt_number": "28",
+    "goal_position": "Midfielders",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  },
+  {
+    "id": "ecc1f736-fa9f-4467-bed9-80aa4aa7119a",
+    "club_id": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "name_he": "יוני סטויאנוב",
+    "shirt_number": "27",
+    "goal_position": "Midfielders",
+    "source": "https://www.365scores.com/he/football/team/hapoel-beer-sheva-579/squad",
+    "added": false
+  }
+]

@@ -1,4 +1,5 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import {userError} from "@/lib/user-errors.mjs";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useMemo, useState } from "react";
 import { Check, Loader2, Search, X } from "lucide-react";
@@ -111,7 +112,7 @@ function Onboarding() {
     const { error } = await supabase.from("profiles").upsert(payload, { onConflict: "id" });
     if (error) {
       setBusy(false);
-      toast.error(error.code === "23505" ? "שם המשתמש כבר תפוס — בחר כינוי אחר" : error.message);
+      toast.error(error.code === "23505" ? "שם המשתמש כבר תפוס — בחר כינוי אחר" : userError(error,"הפרופיל לא נשמר כרגע. הפרטים שמילאת נשארו בטופס."));
       if (error.code === "23505") { setStep("profile"); await queryClient.invalidateQueries({ queryKey: ["username-check"] }); }
       return;
     }

@@ -9,6 +9,7 @@ import {toast} from "sonner";
 import {supabase} from "@/integrations/supabase/client";
 import {audit,useAdmin} from "@/lib/admin";
 import {meaningfulNewsText,safeNewsUrl,verifiedNewsImage} from "@/lib/news-display.mjs";
+import {userError} from "@/lib/user-errors.mjs";
 import {Button} from "@/components/ui/button";
 import {Input} from "@/components/ui/input";
 import {cn} from "@/lib/utils";
@@ -20,13 +21,13 @@ const emptyDraft=():Draft=>({title:"",summary:"",body:"",source_name:"",source_u
 
 function publicationIssues(item:Draft){
  const issues:string[]=[];
- if(meaningfulNewsText(item.title).length<8)issues.push("נדרשת כותרת ברורה של 8 תווים לפחות.");
+ if(meaningfulNewsText(item.title).length<8)issues.push("הכותרת חסרה או קצרה מדי. כתוב כותרת ברורה של 8 תווים לפחות.");
  const summary=meaningfulNewsText(item.summary),body=meaningfulNewsText(item.body);
  if((item.summary?.trim()&&!summary)||(item.body?.trim()&&!body))issues.push("יש להחליף את טקסט ההמתנה או הבקרה בתוכן הכתבה.");
- if(Math.max(summary.length,body.length)<40)issues.push("נדרש תקציר או תוכן משמעותי של 40 תווים לפחות.");
- if(item.source_url&&!safeNewsUrl(item.source_url))issues.push("קישור המקור חייב להיות כתובת HTTPS ציבורית.");
- if(item.content_kind==="source_excerpt"&&(!safeNewsUrl(item.source_url)||!item.source_name?.trim()))issues.push("קטע מהמקור דורש שם מקור וקישור לכתבה המקורית.");
- if(!verifiedNewsImage(item))issues.push("נדרשת תמונת מקור מקושרת או תמונה מורשית עם קרדיט.");
+ if(Math.max(summary.length,body.length)<40)issues.push("חסר תוכן משמעותי לקוראים. השלם תקציר או תוכן של 40 תווים לפחות.");
+ if(item.source_url&&!safeNewsUrl(item.source_url))issues.push("קישור המקור אינו כתובת HTTPS ציבורית תקינה. העתק את הקישור המלא של הכתבה מהדפדפן.");
+ if(item.content_kind==="source_excerpt"&&(!safeNewsUrl(item.source_url)||!item.source_name?.trim()))issues.push("לקטע המקור חסרים פרטי ייחוס. השלם את שם המקור ואת קישור הכתבה המקורית.");
+ if(!verifiedNewsImage(item))issues.push("לא הוגדרה תמונת כתבה תקינה. בחר תמונת מקור מקושרת או הוסף תמונה מורשית עם קרדיט.");
  return issues;
 }
 
@@ -44,7 +45,7 @@ function draftPayload(value:Draft){
 
 function draftUrlError(value:Draft){
  for(const [key,label] of [["source_url","קישור המקור"],["image_url","כתובת התמונה"],["image_source_url","מקור התמונה"],["image_license_url","קישור הרישיון"]] as const){
-  if(value[key]?.trim()&&!safeNewsUrl(value[key]))return label+" חייב להיות כתובת HTTPS ציבורית.";
+  if(value[key]?.trim()&&!safeNewsUrl(value[key]))return label+" אינו כתובת HTTPS ציבורית תקינה. העתק קישור מלא מהדפדפן ונסה שוב.";
  }
  return null;
 }
@@ -121,7 +122,9 @@ function AdminNews(){
  }
  async function approveAndPublish(item:Draft){
   if(saving||publishing.current)return false;
-  if(!item.id||!can("news.publish")||(item.status==="pending"&&!can("news.review"))||!["pending","approved"].includes(item.status??"")){toast.error("אין הרשאה לאשר ולפרסם את הידיעה במצבה הנוכחי");return false;}
+  if(!item.id){toast.error("הכתבה טרם נשמרה ולכן אינה מוכנה לפרסום. שמור טיוטה ואז פרסם אותה מתור האישור.");return false;}
+  if(!can("news.publish")||(item.status==="pending"&&!can("news.review"))){toast.error("הפרסום לא בוצע כי לחשבון חסרה הרשאת אישור או פרסום. התחבר לחשבון מורשה או בקש הרשאה מ־Owner.");return false;}
+  if(!["pending","approved"].includes(item.status??"")){toast.error("הכתבה אינה בתור שמותר לפרסם ממנו. רענן את הרשימה והחזר אותה לבדיקה לפני פרסום.");return false;}
   const issues=publicationIssues(item);if(issues.length){toast.error(issues[0]);return false;}
   publishing.current=true;setSaving(true);
   try{
@@ -131,12 +134,12 @@ function AdminNews(){
    const published=Array.isArray(data)?data[0]:data;
    if(!published||published.id!==item.id||published.status!=="published"){await invalidateNews(item.id);throw Error("לא התקבל אישור פרסום מהשרת. יש לרענן את הרשימה ולבדוק את מצב הכתבה");}
    await invalidateNews(item.id);toast.success("הכתבה אושרה ופורסמה באתר",{description:item.title});return true;
-  }catch(error:any){toast.error(error.message||"לא הצלחנו לפרסם את הכתבה");return false;}finally{publishing.current=false;setSaving(false);}
+  }catch(error){toast.error(userError(error,"הפרסום לא הושלם. הטיוטה נשמרה ואפשר לנסות שוב."));return false;}finally{publishing.current=false;setSaving(false);}
  }
  async function patch(item:Draft,next:Partial<Draft>){
   if(saving)return false;
   if(next.status==="published")return approveAndPublish(item);
-  if(!can("news.review")){toast.error("נדרשת הרשאת עריכת חדשות");return false;}
+  if(!can("news.review")){toast.error("העריכה לא נשמרה כי לחשבון חסרה הרשאת עריכת חדשות. בקש הרשאה מ־Owner.");return false;}
   if(next.status==="approved"){const issues=publicationIssues({...item,...next});if(issues.length){toast.error(issues[0]);return false;}}
   setSaving(true);
   try{
@@ -144,7 +147,7 @@ function AdminNews(){
    const {error}=await supabase.from("news_items").update(payload).eq("id",item.id);if(error)throw error;
    await audit({actorId:userId,action:"news."+(payload.status??"update"),entityType:"news_items",entityId:item.id??null,clubId:item.club_id??clubId,before:item,after:payload});
    await invalidateNews(item.id);toast.success(payload.status==="pending"?"הטיוטה נשמרה ונשלחה לבדיקה":payload.status==="approved"?"הכתבה אושרה, ועדיין אינה מפורסמת באתר":"הידיעה עודכנה");return true;
-  }catch(error:any){toast.error(error.message||"לא הצלחנו לשמור את הידיעה");return false;}finally{setSaving(false);}
+  }catch(error){toast.error(userError(error,"השינויים לא נשמרו כרגע. התוכן שהקלדת נשאר בטופס."));return false;}finally{setSaving(false);}
  }
  async function create(){
   if(saving||!can("news.review")||!clubId||!draft.title.trim())return;
@@ -155,12 +158,12 @@ function AdminNews(){
    const {data,error}=await supabase.from("news_items").insert({...payload,club_id:clubId,status:"pending",created_by:userId,approved_by:null}).select("id").single();if(error)throw error;
    await audit({actorId:userId,action:"news.create",entityType:"news_items",entityId:data.id,clubId,after:payload});
    setDraft(emptyDraft());await invalidateNews(data.id);toast.success("נוצרה טיוטה לבדיקה");
-  }catch(error:any){toast.error(error.message||"לא הצלחנו ליצור את הטיוטה");}finally{setSaving(false);}
+  }catch(error){toast.error(userError(error,"הטיוטה לא נשמרה כרגע. התוכן שהקלדת נשאר בטופס."));}finally{setSaving(false);}
  }
  async function saveEditing(){
   if(!editing)return;
   const invalid=draftUrlError(editing);if(invalid){toast.error(invalid);return;}
-  const original=items?.find((n:any)=>n.id===editing.id)??(linked.data?.id===editing.id?linked.data:null);if(!original){toast.error("הידיעה השתנתה. רענן את הרשימה ונסה שוב");return;}
+  const original=items?.find((n:any)=>n.id===editing.id)??(linked.data?.id===editing.id?linked.data:null);if(!original){toast.error("הכתבה אינה ברשימה הנוכחית ולכן העריכה לא נשמרה. רענן את הרשימה ופתח אותה שוב.");return;}
   if(await patch(original,{...draftPayload(editing),status:"pending",approved_by:null}))setEditing(null);
  }
  const previewImage=preview?verifiedNewsImage(preview):null;

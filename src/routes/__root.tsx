@@ -10,6 +10,7 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 import { Toaster } from "@/components/ui/sonner";
+import {userError} from '@/lib/user-errors.mjs';
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -61,7 +62,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
       <div className="max-w-md text-center">
         <h1 className="text-xl font-semibold tracking-tight">הדף לא נטען</h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          {staleVersion ? 'האתר התעדכן. טוענים את הגרסה העדכנית כדי להמשיך.' : 'משהו השתבש. אפשר לנסות שוב או לחזור לבית.'}
+          {staleVersion ? 'קובצי הגרסה הקודמת כבר אינם זמינים אחרי עדכון האתר. נטען את הגרסה העדכנית כדי להמשיך.' : userError(error,'הדף לא נטען כרגע. אפשר לנסות שוב או לחזור לבית.','load')}
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button

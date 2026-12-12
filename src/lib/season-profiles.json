@@ -1,0 +1,3662 @@
+[
+  {
+    "id": "02dc5463-9228-440c-bef2-8e962468d144",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjjvehaslb07gj1b1313",
+    "original": "אופיר דוידזאדה",
+    "label": "אופיר דוידזאדה",
+    "source": "https://www.sport5.co.il/Player/1639/2474/%D7%90%D7%95%D7%A4%D7%99%D7%A8-%D7%93%D7%95%D7%99%D7%93%D7%96%D7%90%D7%93%D7%94",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193443.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "091e09b9-36d5-478c-b42e-0377c8c36987",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cms1b5l3zam78kw06qxbl8zvz",
+    "original": "Shlomo Dahan",
+    "label": "שלמה דהן",
+    "source": "https://www.sport5.co.il/Player/1639/53293/%D7%A9%D7%9C%D7%9E%D7%94-%D7%93%D7%94%D7%9F",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "1169c8a1-5a63-4e93-aabb-5c9d77960051",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri0gu0qbu60lb072ciqle2z",
+    "original": "איתי רוטמן",
+    "label": "איתי רוטמן",
+    "source": "https://www.sport5.co.il/Player/1639/39656/%D7%90%D7%99%D7%AA%D7%99-%D7%A8%D7%95%D7%98%D7%9E%D7%9F",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193432.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "1682f701-a273-4b0b-9c8d-72e1046e5f1c",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjlnehbolb07prodwu8h",
+    "original": "Hamode Kanaan",
+    "label": "חמודי כנעאן",
+    "source": "https://www.sport5.co.il/Player/1639/32811/%D7%9E%D7%95%D7%97%D7%9E%D7%93-%D7%9B%D7%A0%D7%A2%D7%90%D7%9F",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193428.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "19c23965-b19e-4b17-bc8f-809e56d8c7fe",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjjqehaqlb07fpg1lc8j",
+    "original": "Mohamad Abu Rumi",
+    "label": "מוחמד אבו רומי",
+    "source": "https://www.sport5.co.il/Player/1639/45130/%D7%9E%D7%95%D7%97%D7%9E%D7%93-%D7%90%D7%91%D7%95-%D7%A8%D7%95%D7%9E%D7%99",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193438.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "1f609c77-d13e-4f77-81be-06e206687a39",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjlbehbclb07l5hxcukb",
+    "original": "דן ביטון",
+    "label": "דן ביטון",
+    "source": "https://www.sport5.co.il/Player/1639/11022/%D7%93%D7%9F-%D7%91%D7%99%D7%98%D7%95%D7%9F",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "22b4729f-d2d7-4514-9a7e-eafe2103fc06",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjjeehailb07z8d70psk",
+    "original": "מתן בלטקסה",
+    "label": "מתן בלטקסה",
+    "source": "https://www.sport5.co.il/Player/1639/11003/%D7%9E%D7%AA%D7%9F-%D7%91%D7%9C%D7%98%D7%A7%D7%A1%D7%94",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193437.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "246f6904-ac90-41d5-a071-868dfadee5ed",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri0gu2jbu6qlb07qvii36hr",
+    "original": "Guy Mizrahi",
+    "label": "גיא מזרחי",
+    "source": "https://www.sport5.co.il/Player/1639/40584/%D7%92%D7%99%D7%90-%D7%9E%D7%96%D7%A8%D7%97%D7%99",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193427.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "27feeec5-2426-4e20-9fca-67c2b07a7154",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjl5ehb8lb07rur78osk",
+    "original": "מיגל ויטור",
+    "label": "מיגל ויטור",
+    "source": "https://www.sport5.co.il/Player/1639/7024/%D7%9E%D7%99%D7%92%D7%9C-%D7%95%D7%99%D7%98%D7%95%D7%A8",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193439.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "2e0fe735-3bd4-45c8-acdf-62e2bdaf8aaa",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjivehaelb07me4v2at4",
+    "original": "אופיר מרציאנו",
+    "label": "אופיר מרציאנו",
+    "source": "https://www.sport5.co.il/Player/1639/1757/%D7%90%D7%95%D7%A4%D7%99%D7%A8-%D7%9E%D7%A8%D7%A6%D7%99%D7%90%D7%A0%D7%95",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193441.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "426c9c4c-4274-4668-97df-7048c4209b4a",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmr7huzr13u5zrx06n9zlxiuv",
+    "original": "פורסון",
+    "label": "פורסון אמנקווה",
+    "source": "https://www.sport5.co.il/Player/1639/46334/%D7%90%D7%9E%D7%A0%D7%A7%D7%95%D7%95%D7%94-%D7%A4%D7%95%D7%A8%D7%A1%D7%95%D7%9F",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "45ebc80d-1ee7-4ee3-a778-b0315858e136",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmr7skt2j888krx06zvi9qkf2",
+    "original": "Pedro Amador",
+    "label": "פדרו אמאדור",
+    "source": "https://www.sport5.co.il/Player/1639/53162/%D7%A4%D7%93%D7%A8%D7%95-%D7%90%D7%9E%D7%90%D7%93%D7%95%D7%A8",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193444.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "6259bd6a-79a7-477f-821c-3db75d46f1f2",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri0gu0jbu5wlb07l24hgs2d",
+    "original": "עידן נחמיאס",
+    "label": "עידן נחמיאס",
+    "source": "https://www.sport5.co.il/Player/1639/20911/%D7%A2%D7%99%D7%93%D7%9F-%D7%A0%D7%97%D7%9E%D7%99%D7%90%D7%A1",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/175107.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "73b09989-4d69-4137-a3e8-b37655157404",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zotseiuvlb077zkueoxu",
+    "original": "Marco Wolff",
+    "label": "מרקו וולף",
+    "source": "https://www.sport5.co.il/Player/1639/41513/%D7%9E%D7%A8%D7%A7%D7%95-%D7%95%D7%95%D7%9C%D7%A3",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193436.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "782cc933-fcd6-4f8e-b7e0-d6b27634aafc",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjjxehaulb07rb02wbws",
+    "original": "Zahi Ahmed",
+    "label": "זאהי אחמד",
+    "source": "https://www.sport5.co.il/Player/1639/40212/%D7%96%D7%90%D7%94%D7%99-%D7%90%D7%97%D7%9E%D7%93",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193448.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "820a7cac-ccbf-4ed9-8ec4-516a461e8256",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmr7fqmwp37kcrx06mhrh5uqh",
+    "original": "אמיר גנאח",
+    "label": "אמיר גנאח",
+    "source": "https://www.sport5.co.il/Player/1639/44660/%D7%90%D7%9E%D7%99%D7%A8-%D7%92%D7%A0%D7%90%D7%97",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193424.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "8be10e37-5182-4cc0-a401-07383c7140b6",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjimehablb07j9h686of",
+    "original": "Ventura Lucas",
+    "label": "לוקאס ונטורה",
+    "source": "https://www.sport5.co.il/Player/1639/48675/%D7%9C%D7%95%D7%A7%D7%90%D7%A1-%D7%95%D7%A0%D7%98%D7%95%D7%A8%D7%94",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193435.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "92c9940d-2fa0-4751-a3e3-aab2955ddbb0",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjk2ehawlb07fkh534cg",
+    "original": "Thialaw Diop Djibril",
+    "label": "גיבריל דיופ",
+    "source": "https://www.sport5.co.il/Player/1639/51571/%D7%92%27%D7%99%D7%91%D7%A8%D7%99%D7%9C-%D7%93%D7%99%D7%95%D7%A4",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193426.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "99c44839-0e9c-4650-b3d5-34ff44e3b08d",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zompeirjlb075ic5uqof",
+    "original": "Victor Joao",
+    "label": "ז׳ואאו ויקטור",
+    "source": "https://www.sport5.co.il/Player/1639/53015/%D7%96%27%D7%95%D7%90%D7%90%D7%95-%D7%95%D7%99%D7%A7%D7%98%D7%95%D7%A8",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193434.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "a55f96b9-1a95-46da-a981-1acacc3c620a",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjl9ehbalb071zkidzjf",
+    "original": "Igor Zlatanovic",
+    "label": "איגור זלטאנוביץ׳",
+    "source": "https://www.sport5.co.il/Player/1639/41398/%D7%90%D7%99%D7%92%D7%95%D7%A8-%D7%96%D7%9C%D7%98%D7%90%D7%A0%D7%95%D7%91%D7%99%D7%A5%27",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193429.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "a61cad8f-c4b0-402c-b43c-5b5e2f4326eb",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmtfaqlya5le1o8077odelmzt",
+    "original": "Yonatan Shani",
+    "label": "יונתן שני",
+    "source": "https://www.sport5.co.il/Player/1639/49948/%D7%99%D7%95%D7%A0%D7%AA%D7%9F-%D7%A9%D7%A0%D7%99",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193449.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "a788c9bd-f23c-4400-abed-3b064099accb",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjk5ehaylb07lhr0d3mm",
+    "original": "Javon East",
+    "label": "ג׳בון איסט",
+    "source": "https://www.sport5.co.il/Player/1639/49256/%D7%92%27%D7%91%D7%95%D7%9F-%D7%90%D7%99%D7%A1%D7%98",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193433.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "ac552bf2-8ada-47fc-88f3-c90785ccbeba",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjcseh9klb076mmaju5n",
+    "original": "יונס מלדה",
+    "label": "יונס מלדה",
+    "source": "https://www.sport5.co.il/Player/1639/25670/%D7%99%D7%95%D7%A0%D7%A1-%D7%9E%D7%9C%D7%93%D7%94",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "b3d5ba36-79b9-4832-896a-af530b2747d2",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmtyvhlkl2ycspf07huh2lrbf",
+    "original": "Lior Shugar",
+    "label": "ליאור שוגר",
+    "source": "https://www.sport5.co.il/Player/1639/47471/%D7%9C%D7%99%D7%90%D7%95%D7%A8-%D7%A9%D7%95%D7%92%D7%A8",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "b8b95297-7a40-4bf9-b809-77c2565eea56",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmsvbmj6pe97xpg071powp20h",
+    "original": "Amit Ohana",
+    "label": "עמית אוחנה",
+    "source": "https://www.sport5.co.il/Player/1639/52206/%D7%A2%D7%9E%D7%99%D7%AA-%D7%90%D7%95%D7%97%D7%A0%D7%94",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193425.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "c83b7158-2acb-4f15-ab09-9f81ac60cf7c",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmr7fqn0337m4rx06t005toq7",
+    "original": "Niv Yehoshua",
+    "label": "ניב יהושע",
+    "source": "https://www.sport5.co.il/Player/1639/47152/%D7%A0%D7%99%D7%91-%D7%99%D7%94%D7%95%D7%A9%D7%95%D7%A2",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193440.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "cd9a13e1-6796-4058-a0a9-281104048bf5",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri0gu0tbu62lb07gee8buyw",
+    "original": "אליאל פרץ",
+    "label": "אליאל פרץ",
+    "source": "https://www.sport5.co.il/Player/1639/17484/%D7%90%D7%9C%D7%99%D7%90%D7%9C-%D7%A4%D7%A8%D7%A5",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193442.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "ecc1f736-fa9f-4467-bed9-80aa4aa7119a",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmri8zjjkehamlb07hw37q97p",
+    "original": "Yoan Stoyanov",
+    "label": "יוני סטויאנוב",
+    "source": "https://www.sport5.co.il/Player/1639/39827/%D7%99%D7%95%D7%A0%D7%99-%D7%A1%D7%98%D7%95%D7%99%D7%90%D7%A0%D7%95%D7%91",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193447.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "039ec163-a67a-45d0-8a47-4b742ec95a66",
+    "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+    "provider": "cmtyvhtmd4oe6pf07fbjx0ijt",
+    "original": "Itay Hazut",
+    "label": "איתי חזות",
+    "source": "https://www.sport5.co.il/Player/1639/47316/%D7%90%D7%99%D7%AA%D7%99-%D7%97%D7%96%D7%95%D7%AA",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193431.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "08937b03-56dc-430c-965b-416574c1fdf4",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9xcc0hjlb07ysdmrz8w",
+    "original": "Roei Alkoukin",
+    "label": "רועי אלקוקין",
+    "source": "https://www.sport5.co.il/Player/164/45592/%D7%A8%D7%95%D7%A2%D7%99-%D7%90%D7%9C%D7%A7%D7%95%D7%A7%D7%99%D7%9F",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193494.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "0c231069-eace-4d8e-9c46-0ec60f13237c",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9vzc0grlb07nf5qb4wm",
+    "original": "Daniel Dappa",
+    "label": "דניאל דאפה",
+    "source": "https://www.sport5.co.il/Player/164/48665/%D7%93%D7%A0%D7%99%D7%90%D7%9C-%D7%93%D7%90%D7%A4%D7%94",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193481.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "0c6a2a0f-3fa9-4e1d-8857-88a23e37f61f",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0gy4nbwamlb07714rx8zo",
+    "original": "Andrian Kraev",
+    "label": "אנדריאן קרייב",
+    "source": "https://www.sport5.co.il/Player/164/50099/%D7%90%D7%A0%D7%93%D7%A8%D7%99%D7%90%D7%9F-%D7%A7%D7%A8%D7%99%D7%99%D7%91",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193477.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "13be3d35-7d57-451d-86af-e917d6ff3226",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9vwc0gplb070qcuvmqx",
+    "original": "Fernand Mayembo",
+    "label": "פרנן מאיימבו",
+    "source": "https://www.sport5.co.il/Player/164/46193/%D7%A4%D7%A8%D7%A0%D7%9F-%D7%9E%D7%90%D7%99%D7%99%D7%9E%D7%91%D7%95",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193486.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "1a83bc15-6b54-48b8-815e-a76ad997ea45",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9wec0gzlb070p12i7qs",
+    "original": "Roy Korine",
+    "label": "רוי קורין",
+    "source": "https://www.sport5.co.il/Player/164/44648/%D7%A8%D7%95%D7%99-%D7%A7%D7%95%D7%A8%D7%99%D7%9F",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193496.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "36e71845-5b10-4c37-bcfc-e250b37864e5",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9wuc0h9lb07uh2vh0z3",
+    "original": "Shahar Piven",
+    "label": "שחר פיבן",
+    "source": "https://www.sport5.co.il/Player/164/25576/%D7%A9%D7%97%D7%A8-%D7%A4%D7%99%D7%91%D7%9F",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193497.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "3a7484c7-2ca0-4fe4-94b7-5eda1a44d840",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmr7ob6846stgrx06w9guiven",
+    "original": "Marcus Coco",
+    "label": "מרקוס קוקו",
+    "source": "https://www.sport5.co.il/Player/164/52044/%D7%9E%D7%A8%D7%A7%D7%95%D7%A1-%D7%A7%D7%95%D7%A7%D7%95",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193489.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "4e38b7e9-3837-42a9-8e1b-18de0288d33d",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9vqc0gllb073ip4ab87",
+    "original": "Doron Leidner",
+    "label": "דורון ליידנר",
+    "source": "https://www.sport5.co.il/Player/164/37951/%D7%93%D7%95%D7%A8%D7%95%D7%9F-%D7%9C%D7%99%D7%99%D7%93%D7%A0%D7%A8",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193483.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "5cca45b9-5258-4469-bdb1-83a582ce6c47",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri8zn8deihnlb07uevn9l9p",
+    "original": "Roy Baranes",
+    "label": "רוי ברנס",
+    "source": "https://www.sport5.co.il/Player/164/30512/%D7%A8%D7%95%D7%99-%D7%91%D7%A8%D7%A0%D7%A1",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193495.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "7648cabc-3306-4987-8157-5884677b8f37",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9xwc0hvlb075zsl0o42",
+    "original": "Falcao",
+    "label": "לוקאס פלקאו",
+    "source": "https://www.sport5.co.il/Player/164/49951/%D7%9C%D7%95%D7%A7%D7%90%D7%A1-%D7%A4%D7%9C%D7%A7%D7%90%D7%95",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193488.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "85ef648e-ab66-40c5-ab0c-8c712b52006a",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9unc0g5lb07urjg6u2a",
+    "original": "Ofer Gelbard",
+    "label": "עופר גלברד",
+    "source": "https://www.sport5.co.il/Player/164/47552/%D7%A2%D7%95%D7%A4%D7%A8-%D7%92%D7%9C%D7%91%D7%A8%D7%93",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193491.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "88d56d1f-1881-47fd-8be9-0b13fe14173f",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9u9c0fxlb071ogephnc",
+    "original": "Chico",
+    "label": "צ׳יקו",
+    "source": "https://www.sport5.co.il/Player/164/51222/-%D7%A6%27%D7%99%D7%A7%D7%95",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193480.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "8cbd2ad0-3937-4371-b7d4-f99c391b45f6",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9xpc0hrlb07b59d60lk",
+    "original": "Tal Archel",
+    "label": "טל ארצ'ל",
+    "source": "https://www.sport5.co.il/Player/164/43060/%D7%98%D7%9C-%D7%90%D7%A8%D7%A6%27%D7%9C",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193499.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "8ff91829-d5c8-46d1-951d-e18fb303da0d",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9v3c0gflb07mjcxwrhf",
+    "original": "Emmanuel Boateng",
+    "label": "עמנואל בואטנג",
+    "source": "https://www.sport5.co.il/Player/164/52120/%D7%A2%D7%9E%D7%A0%D7%95%D7%90%D7%9C-%D7%91%D7%95%D7%90%D7%98%D7%A0%D7%92",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "a491858c-19fb-4bad-858a-09bb6f330083",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0gu2zbu70lb076dxdekys",
+    "original": "Stav Turiel",
+    "label": "סתיו טוריאל",
+    "source": "https://www.sport5.co.il/Player/164/38155/%D7%A1%D7%AA%D7%99%D7%95-%D7%98%D7%95%D7%A8%D7%99%D7%90%D7%9C",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193498.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "a72b8237-0552-4738-b3c8-5ead5e905566",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9uec0fzlb0793pybj58",
+    "original": "Anas Mahamid",
+    "label": "אנס מחמיד",
+    "source": "https://www.sport5.co.il/Player/164/12966/%D7%90%D7%A0%D7%A1-%D7%9E%D7%97%D7%9E%D7%99%D7%93",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193478.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "c047c17e-2c52-4cc0-84bf-1da073b502e1",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9u7c0fvlb07i27t4h5w",
+    "original": "Omri Altman",
+    "label": "עומרי אלטמן",
+    "source": "https://www.sport5.co.il/Player/164/9022/%D7%A2%D7%9E%D7%A8%D7%99-%D7%90%D7%9C%D7%98%D7%9E%D7%9F",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193492.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "c3c82778-21bb-46dd-9307-71da55ae7ade",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9tmc0fjlb070c37fg78",
+    "original": "Yam Kancepolsky El",
+    "label": "אל-ים קנצפולסקי",
+    "source": "https://www.sport5.co.il/Player/164/40285/%D7%90%D7%9C-%D7%99%D7%9D-%D7%A7%D7%A0%D7%A6%D7%A4%D7%95%D7%9C%D7%A1%D7%A7%D7%99",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193484.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "cd7d4712-b8df-4c83-b30b-940d0619692b",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmr7qexpz7561rx063k74syws",
+    "original": "Yannick Leliendal",
+    "label": "יאניק ללינדאל",
+    "source": "https://www.sport5.co.il/Player/164/53667/%D7%99%D7%90%D7%A0%D7%99%D7%A7-%D7%9C%D7%9C%D7%99%D7%A0%D7%93%D7%9C",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "d5b928a2-62ef-4653-8401-6ee0e6bab80c",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmsfl1ch87p9bny079zr2lyg3",
+    "original": "Yanal Bazdog",
+    "label": "ינאל בזדוג",
+    "source": "https://www.sport5.co.il/Player/164/53082/%D7%99%D7%A0%D7%90%D7%9C-%D7%91%D7%96%D7%93%D7%95%D7%92",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193501.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "d6c38466-1b7f-4fc8-a998-7c19d60faf59",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri8zjxnehhulb07frz7c76z",
+    "original": "Yonatan Ferber",
+    "label": "יונתן פרבר",
+    "source": "https://www.sport5.co.il/Player/164/48437/%D7%99%D7%95%D7%A0%D7%AA%D7%9F-%D7%A4%D7%A8%D7%91%D7%A8",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193502.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "de22092a-f5b6-4de7-9bba-0fd130569cb4",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9trc0fllb07odmgakkm",
+    "original": "Dor Benyamini",
+    "label": "דור בנימיני",
+    "source": "https://www.sport5.co.il/Player/164/47426/%D7%93%D7%95%D7%A8-%D7%91%D7%A0%D7%99%D7%9E%D7%99%D7%A0%D7%99",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193482.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "efbb42ca-6e46-4c83-9147-dccca8ecf3a1",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmrib6881fspglb070d2abjxr",
+    "original": "Douglas Owusu",
+    "label": "דגלאס אווסו",
+    "source": "https://www.sport5.co.il/Player/164/53233/%D7%93%D7%92%D7%9C%D7%90%D7%A1-%D7%90%D7%95%D7%95%D7%A1%D7%95",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "fa5c6e8f-4f02-4bb3-8397-14cf5474bc5c",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9u1c0frlb07l1ve0wjo",
+    "original": "Amit Lemkin",
+    "label": "עמית למקין",
+    "source": "https://www.sport5.co.il/Player/164/47556/%D7%A2%D7%9E%D7%99%D7%AA-%D7%9C%D7%9E%D7%A7%D7%99%D7%9F",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193476.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "fec3e509-39af-4218-a91c-43f6df1444db",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmr7fqmv937jorx065cywhctn",
+    "original": "Mor Buskila",
+    "label": "מור בוסקילה",
+    "source": "https://www.sport5.co.il/Player/164/49296/%D7%9E%D7%95%D7%A8-%D7%91%D7%95%D7%A1%D7%A7%D7%99%D7%9C%D7%94",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193490.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "ff6cefd8-a61f-48dd-928a-a92ceb75fc85",
+    "club": "1f4811a6-f927-4ffe-9bb7-d02b614d00b4",
+    "provider": "cmri0h9twc0fplb07s3xa0ffb",
+    "original": "Assaf Tzur",
+    "label": "אסף צור",
+    "source": "https://www.sport5.co.il/Player/164/17881/%D7%90%D7%A1%D7%A3-%D7%A6%D7%95%D7%A8",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193479.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "01e5cfae-a989-45db-8e87-529439df3c7c",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cms1b5p9uammqkw06rjho6pfg",
+    "original": "Sali Pahima Israel",
+    "label": "סאלי פחימה",
+    "source": "https://www.sport5.co.il/Player/1632/53091/%D7%A1%D7%90%D7%9C%D7%99-%D7%A4%D7%97%D7%99%D7%9E%D7%94",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "046f5cfa-3047-4a0c-8b80-a31ec963619c",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zju9ehg4lb07s4u78wal",
+    "original": "Alon Turgeman",
+    "label": "אלון תורג'מן",
+    "source": "https://www.sport5.co.il/Player/1632/4043/%D7%90%D7%9C%D7%95%D7%9F-%D7%AA%D7%95%D7%A8%D7%92%27%D7%9E%D7%9F",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193648.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "197f4401-444b-4a17-8524-775fd0f884ef",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zjuvehgglb07q08yy2p0",
+    "original": "Ivan Kricak",
+    "label": "איבן קריצ׳אק",
+    "source": "https://www.sport5.co.il/Player/1632/52046/%D7%90%D7%99%D7%91%D7%9F-%D7%A7%D7%A8%D7%99%D7%A6%27%D7%90%D7%A7",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193665.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "2c7dc044-c99b-42c5-801a-549bfa145493",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmsvbmiq3e94tpg07yn51bckr",
+    "original": "Saar Elkayam",
+    "label": "סער אלקיים",
+    "source": "https://www.sport5.co.il/Player/1632/49172/%D7%A1%D7%A2%D7%A8-%D7%90%D7%9C%D7%A7%D7%99%D7%99%D7%9D",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193672.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "309e241a-3912-495f-bba7-49d2abe4f374",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmsvbmitce95hpg07c3k61hkf",
+    "original": "Liam Nahum",
+    "label": "ליאם נחום",
+    "source": "https://www.sport5.co.il/Player/1632/46175/%D7%9C%D7%99%D7%90%D7%9D-%D7%A0%D7%97%D7%95%D7%9D",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "4544994c-3639-47ee-b2c8-72e9259cef1b",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zjlgehbglb07jgj8cb1j",
+    "original": "Shai Elias",
+    "label": "שי אליאס",
+    "source": "https://www.sport5.co.il/Player/1632/20542/%D7%A9%D7%99-%D7%90%D7%9C%D7%99%D7%90%D7%A1",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "4d984464-e8e6-41db-bf8c-a7fdbd5b3367",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zjvaehgqlb071cxkuuun",
+    "original": "Dor Malul",
+    "label": "דור מלול",
+    "source": "https://www.sport5.co.il/Player/1632/1696/%D7%93%D7%95%D7%A8-%D7%9E%D7%9C%D7%95%D7%9C",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193669.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "5b1c6dc2-ba72-4c07-bdf2-6b6bfb33145b",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cms1b5pdeamnikw06iusfpbyh",
+    "original": "Arial Mendy",
+    "label": "אריאל מנדי",
+    "source": "https://www.sport5.co.il/Player/1632/42196/%D7%90%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%A0%D7%93%D7%99",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193649.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "5cc1c407-fcaa-4cbd-8195-e9f8f9c1cc40",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cms1b5pe9amnskw067judciqy",
+    "original": "Itay Zafrani",
+    "label": "איתי זפרני",
+    "source": "https://www.sport5.co.il/Player/1632/52067/%D7%90%D7%99%D7%AA%D7%99-%D7%96%D7%A4%D7%A8%D7%A0%D7%99",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193664.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "65d20952-e996-40ab-b448-11fad17a24c7",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zjtpehfslb07i35ryj9l",
+    "original": "Naor Sabag",
+    "label": "נאור סבג",
+    "source": "https://www.sport5.co.il/Player/1632/36058/%D7%A0%D7%90%D7%95%D7%A8-%D7%A1%D7%91%D7%92",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "6c02ca11-1931-465b-a2d1-75c4dee3716a",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zjwyehhflb071m9kzaft",
+    "original": "Ofek Biton",
+    "label": "אופק ביטון",
+    "source": "https://www.sport5.co.il/Player/1632/36665/%D7%90%D7%95%D7%A4%D7%A7-%D7%91%D7%99%D7%98%D7%95%D7%9F",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "7ba9ab64-7767-4ff8-bebd-89c7dbb5c40f",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zk6xehmelb07rp1t1flx",
+    "original": "Waheb Habiballah",
+    "label": "והיב חביבאללה",
+    "source": "https://www.sport5.co.il/Player/1632/24483/%D7%95%D7%94%D7%99%D7%91-%D7%97%D7%91%D7%99%D7%91%D7%90%D7%9C%D7%9C%D7%94",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "83a78154-1a30-4d09-bbec-1d0ab1710fef",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zjuoehgclb07hfmpmivi",
+    "original": "George Diba",
+    "label": "ג'ורג' דיבה",
+    "source": "https://www.sport5.co.il/Player/1632/40213/%D7%92%27%D7%95%D7%A8%D7%92%27-%D7%93%D7%99%D7%91%D7%94",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193668.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "86d2241d-eb27-411c-8e17-ff15b659c3b1",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zju3ehg0lb07v790y7kj",
+    "original": "Liran Sardal",
+    "label": "לירן סרדל",
+    "source": "https://www.sport5.co.il/Player/1632/10296/%D7%9C%D7%99%D7%A8%D7%9F-%D7%A1%D7%A8%D7%93%D7%9C",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "91023df1-0409-49e1-afd5-15e4508cdaf3",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zju7ehg2lb07n6lnlba7",
+    "original": "Liran Rotman",
+    "label": "לירן רוטמן",
+    "source": "https://www.sport5.co.il/Player/1632/11497/%D7%9C%D7%99%D7%A8%D7%9F-%D7%A8%D7%95%D7%98%D7%9E%D7%9F",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "987b9446-b876-4293-9bc2-56c5980bab87",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmr7beggd0vasrx06hncs4p8v",
+    "original": "Cheickna Diakite",
+    "label": "שייקנה דיאקיטה",
+    "source": "https://www.sport5.co.il/Player/1632/53568/%D7%A9%D7%99%D7%99%D7%A7%D7%A0%D7%94-%D7%93%D7%99%D7%90%D7%A7%D7%99%D7%98%D7%94",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "a0b69628-61c0-4b05-bfc4-0734b6bff4d2",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmr7fqmwk37karx061hjf8erd",
+    "original": "Anis Porat Ayash",
+    "label": "אניס פורת עיאש",
+    "source": "https://www.sport5.co.il/Player/1632/46166/%D7%90%D7%A0%D7%99%D7%A1-%D7%A4%D7%95%D7%A8%D7%AA-%D7%A2%D7%99%D7%90%D7%A9",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "add912f1-66e4-4e3e-afb0-d77ff84e95fc",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmr7m580d5exprx06zo1ogk19",
+    "original": "William Agada",
+    "label": "ויליאם אגאדה",
+    "source": "https://www.sport5.co.il/Player/1632/37777/%D7%95%D7%95%D7%99%D7%9C%D7%99%D7%90%D7%9D-%D7%90%D7%92%D7%90%D7%93%D7%94",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "b3d9b1e7-cb46-461c-8b8f-0c3bd3bb1674",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cms1b5pcvamnfkw06r1wk6lmh",
+    "original": "Ahmad Hamam",
+    "label": "אחמד המאם",
+    "source": "https://www.sport5.co.il/Player/1632/46203/%D7%90%D7%97%D7%9E%D7%93-%D7%94%D7%9E%D7%90%D7%9D",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193647.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "b417d24e-da1a-41f9-9148-1a7365cec30c",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zju0ehfylb07yxqvtbd9",
+    "original": "Tamir Arbel",
+    "label": "תמיר ארבל",
+    "source": "https://www.sport5.co.il/Player/1632/42770/%D7%AA%D7%9E%D7%99%D7%A8-%D7%90%D7%A8%D7%91%D7%9C",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193653.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "bef1361d-f517-41f8-800c-b3849f65d488",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cms1b5p9iammmkw06kck8of23",
+    "original": "Tal Naim",
+    "label": "טל נעים",
+    "source": "https://www.sport5.co.il/Player/1632/47216/%D7%98%D7%9C-%D7%A0%D7%A2%D7%99%D7%9D",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "c79718a7-5090-4b33-b140-21534ff7ecb4",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zjwaehh2lb071k3n5avp",
+    "original": "Dario Zuparic",
+    "label": "דריו ז׳ופאריץ׳",
+    "source": "https://www.sport5.co.il/Player/1632/52127/%D7%93%D7%A8%D7%99%D7%95-%D7%96%27%D7%95%D7%A4%D7%90%D7%A8%D7%99%D7%A5%27",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193671.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "d4bdbbe4-c0ad-4abc-b672-bb58aaa308bc",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zjt9ehfilb07vhjkh7ao",
+    "original": "Yoav Gerafi",
+    "label": "יואב ג'ראפי",
+    "source": "https://www.sport5.co.il/Player/1632/11028/%D7%99%D7%95%D7%90%D7%91-%D7%92%27%D7%A8%D7%90%D7%A4%D7%99",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193652.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "dc09d070-41a5-481e-8721-b553fa60239f",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zjv3ehgmlb07opc77330",
+    "original": "Yaad Gonen",
+    "label": "יעד גונן",
+    "source": "https://www.sport5.co.il/Player/1632/49171/%D7%99%D7%A2%D7%93-%D7%92%D7%95%D7%A0%D7%9F",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "e716b42e-1f4c-479a-a950-14688c4660b6",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cms1b5pf1amo0kw064g1oyqbl",
+    "original": "Cheick Keita",
+    "label": "שיק קייטה",
+    "source": "https://www.sport5.co.il/Player/1632/53095/%D7%A9%D7%99%D7%A7-%D7%A7%D7%99%D7%99%D7%98%D7%94",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "e77fe383-0499-4880-820e-35a21d075e56",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmri8zkljehtwlb07h9ap90so",
+    "original": "Noam Cohen",
+    "label": "נעם כהן",
+    "source": "https://www.sport5.co.il/Player/1632/20856/%D7%A0%D7%95%D7%A2%D7%9D-%D7%9B%D7%94%D7%9F",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193660.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "ffceb425-2479-4182-a463-dc59fce0f523",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cms1b5pckamnckw06dqeds8ze",
+    "original": "Moetaz Hamad",
+    "label": "מועתז חאמד",
+    "source": "https://www.sport5.co.il/Player/1632/53097/%D7%9E%D7%95%D7%A2%D7%AA%D7%96-%D7%97%D7%90%D7%9E%D7%93",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193670.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "779e697e-2793-4a82-8df8-4d43c3df87ad",
+    "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
+    "provider": "cmtyvho8v3lz9pf076bfv6xfj",
+    "original": "Hazan Ilay",
+    "label": "עילאי חזן",
+    "source": "https://www.sport5.co.il/Player/1632/49135/%D7%A2%D7%99%D7%9C%D7%90%D7%99-%D7%97%D7%96%D7%9F",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "07c69b14-4658-4d93-b3d3-e33746be4116",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h8v6bzxplb07hxm4rkym",
+    "original": "Omer Atzili",
+    "label": "עומר אצילי",
+    "source": "https://www.sport5.co.il/Player/191/6194/%D7%A2%D7%95%D7%9E%D7%A8-%D7%90%D7%A6%D7%99%D7%9C%D7%99",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193452.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "0bb73986-b2fb-41c2-8fcb-f4274a30867c",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmr7fqmz437lkrx062u49619i",
+    "original": "Roey Elimelech",
+    "label": "רועי אלימלך",
+    "source": "https://www.sport5.co.il/Player/191/42689/%D7%A8%D7%95%D7%A2%D7%99-%D7%90%D7%9C%D7%99%D7%9E%D7%9C%D7%9A",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193456.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "10bbf7dd-eaf9-4cc4-8337-2d22dccc614a",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h8xwbzz1lb070dlbgz5m",
+    "original": "Gil Cohen",
+    "label": "גיל כהן",
+    "source": "https://www.sport5.co.il/Player/191/30477/%D7%92%D7%99%D7%9C-%D7%9B%D7%94%D7%9F",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193470.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "17090d9e-b148-4099-b688-70b07deab2ce",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0gu1sbu6klb07lx5ehzek",
+    "original": "Yarden Shua",
+    "label": "ירדן שועה",
+    "source": "https://www.sport5.co.il/Player/191/18339/%D7%99%D7%A8%D7%93%D7%9F-%D7%A9%D7%95%D7%A2%D7%94",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193462.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "1727c10a-0892-40c7-854d-3608a088fcf1",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h7dobz95lb070kuaanm4",
+    "original": "Tomer Yosefi",
+    "label": "תומר יוספי",
+    "source": "https://www.sport5.co.il/Player/191/34825/%D7%AA%D7%95%D7%9E%D7%A8-%D7%99%D7%95%D7%A1%D7%A4%D7%99",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193460.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "2198bd1c-99c4-42e3-a5c7-2433a0da8bd6",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h8whbzy7lb07v8o5zdsd",
+    "original": "Timothy Muzie",
+    "label": "טימו מוזי",
+    "source": "https://www.sport5.co.il/Player/191/36542/%D7%98%D7%99%D7%9E%D7%95-%D7%9E%D7%95%D7%96%D7%99",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193459.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "348e63e4-b162-47ab-b539-0d0c5399597a",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri8zk79ehmklb07hsycjei9",
+    "original": "Eugene Ansah",
+    "label": "יוג׳ין אנסה",
+    "source": "https://www.sport5.co.il/Player/191/22438/%D7%99%D7%95%D7%92%27%D7%99%D7%9F-%D7%90%D7%A0%D7%A1%D7%94",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "48e39020-6ea5-4aa4-919d-9c27e71eb01d",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h8x4bzyllb07pdhewl1r",
+    "original": "Yehonatan Ozer",
+    "label": "יהונתן עוזר",
+    "source": "https://www.sport5.co.il/Player/191/45297/%D7%99%D7%94%D7%95%D7%A0%D7%AA%D7%9F-%D7%A2%D7%95%D7%96%D7%A8",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "4f950907-24f4-4cee-a824-b5f3a5ac417c",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h8xpbzyxlb07qrxcjjcf",
+    "original": "Brayan Carabali",
+    "label": "בריאן קרבאלי",
+    "source": "https://www.sport5.co.il/Player/191/49950/%D7%91%D7%A8%D7%99%D7%90%D7%9F-%D7%A7%D7%A8%D7%91%D7%90%D7%9C%D7%99",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "51e33a33-fee6-40e5-bb52-c8beed3f1212",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h8wybzyhlb075gmap93j",
+    "original": "Silva Miguel",
+    "label": "מיגל סילבה",
+    "source": "https://www.sport5.co.il/Player/191/45386/%D7%9E%D7%99%D7%92%D7%9C-%D7%A1%D7%99%D7%9C%D7%91%D7%94",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "52037147-85b0-4e74-a3c6-5d09a04d6cc3",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmsfl1bnc7p6hny073knogru1",
+    "original": "Ravid Abergil",
+    "label": "רביד אברג׳יל",
+    "source": "https://www.sport5.co.il/Player/191/45608/%D7%A8%D7%91%D7%99%D7%93-%D7%90%D7%91%D7%A8%D7%92%27%D7%99%D7%9C",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "53493515-d00e-4640-a70a-4bd1083c018e",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h8vybzxxlb07156i6s7i",
+    "original": "Johnbosco Kalu",
+    "label": "ג׳ונבוסקו קאלו",
+    "source": "https://www.sport5.co.il/Player/191/49497/%D7%92%27%D7%95%D7%A0%D7%91%D7%95%D7%A1%D7%A7%D7%95-%D7%A7%D7%90%D7%9C%D7%95",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "5cf2843a-62ad-48e6-9f7a-a8544392ac5f",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h8xjbzyulb078eemw68m",
+    "original": "Nana Antwi",
+    "label": "נאנה אנטווי",
+    "source": "https://www.sport5.co.il/Player/191/47797/%D7%A0%D7%90%D7%A0%D7%94-%D7%90%D7%A0%D7%98%D7%95%D7%95%D7%99",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193451.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "656d066c-f40f-40c3-b34b-793084e09bb8",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri8zk57ehlilb077hvm5xz5",
+    "original": "Noam Muche",
+    "label": "נועם מוצ'ה",
+    "source": "https://www.sport5.co.il/Player/191/40605/%D7%A0%D7%95%D7%A2%D7%9D-%D7%9E%D7%95%D7%A6%27%D7%94",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193453.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "8a17cabc-48c1-427f-9cc7-131bb424ebda",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0gu2sbu6wlb072xgpab9w",
+    "original": "Yarden Cohen",
+    "label": "ירדן כהן",
+    "source": "https://www.sport5.co.il/Player/191/24501/%D7%99%D7%A8%D7%93%D7%9F-%D7%9B%D7%94%D7%9F",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193461.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "8a261d13-87c6-4ebf-a948-c86448e2ae50",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0gvcybusylb0795giv7wc",
+    "original": "Luka Gadrani",
+    "label": "לוקה גדראני",
+    "source": "https://www.sport5.co.il/Player/191/51265/%D7%9C%D7%95%D7%A7%D7%94-%D7%92%D7%93%D7%A8%D7%90%D7%A0%D7%99",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193463.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "8efd0cb6-7585-4f75-b7e8-af1e0eeaea90",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmr7hubcw3lgwrx069nwmstrm",
+    "original": "Shon Weissman",
+    "label": "שון וייסמן",
+    "source": "https://www.sport5.co.il/Player/191/10310/%D7%A9%D7%95%D7%9F-%D7%95%D7%99%D7%99%D7%A1%D7%9E%D7%9F",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "a2e7b3e9-acd8-4738-be24-c124a01e1ef5",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmr7fpuhq2x75rx062dxgskn0",
+    "original": "Adi Yona",
+    "label": "עדי יונה",
+    "source": "https://www.sport5.co.il/Player/191/42817/%D7%A2%D7%93%D7%99-%D7%99%D7%95%D7%A0%D7%94",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193467.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "c732cca4-8a11-4b73-bacd-34cc5f7e69d0",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h8u2bzx1lb071h6pq0sn",
+    "original": "Ziv Ben Shimol",
+    "label": "זיו בן שימול",
+    "source": "https://www.sport5.co.il/Player/191/45296/%D7%96%D7%99%D7%95-%D7%91%D7%9F-%D7%A9%D7%99%D7%9E%D7%95%D7%9C",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193468.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "cd931db3-897f-4352-97d6-0e4ced3c2937",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmtfaqn7g5lvko807gtv6wqb2",
+    "original": "Yan Shicot",
+    "label": "יאן שיקוט",
+    "source": "https://www.sport5.co.il/Player/191/52132/%D7%99%D7%90%D7%9F-%D7%A9%D7%99%D7%A7%D7%95%D7%98",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "ed2e72c8-b4d3-4894-9534-53e98ff6748c",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri8zjz0ehielb07shcfeezh",
+    "original": "Nevo Shedo",
+    "label": "נבו שדו",
+    "source": "https://www.sport5.co.il/Player/191/42946/%D7%A0%D7%91%D7%95-%D7%A9%D7%93%D7%95",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193454.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "ef5d586f-71aa-4b4f-a544-a03b83253c7f",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri8zk8wehnilb07th2i9qlm",
+    "original": "Liel Deri",
+    "label": "ליאל דרעי",
+    "source": "https://www.sport5.co.il/Player/191/46056/%D7%9C%D7%99%D7%90%D7%9C-%D7%93%D7%A8%D7%A2%D7%99",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193474.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "f36d47a2-bde9-49aa-bd3f-604431d0764e",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h8u6bzx3lb07ecfh64or",
+    "original": "Enow Boris",
+    "label": "בוריס אינו",
+    "source": "https://www.sport5.co.il/Player/191/41386/%D7%91%D7%95%D7%A8%D7%99%D7%A1-%D7%90%D7%99%D7%A0%D7%95",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193466.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "fc11d4ee-17c8-45f9-b06f-067712442c19",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmri0h8wcbzy5lb07wtvhj9qi",
+    "original": "Yan Shikut",
+    "label": "יאן שיקוט",
+    "source": "https://www.sport5.co.il/Player/191/52132/%D7%99%D7%90%D7%9F-%D7%A9%D7%99%D7%A7%D7%95%D7%98",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "fe4dd826-c235-456e-95e4-aaca7275d618",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cms1b5ozaamkgkw06lphdi84r",
+    "original": "Dvir Nir",
+    "label": "דביר ניר",
+    "source": "https://www.sport5.co.il/Player/191/53227/%D7%93%D7%91%D7%99%D7%A8-%D7%A0%D7%99%D7%A8",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "06b9e667-2e81-49ee-bbe6-b7929f664be9",
+    "club": "465e85fe-46f9-42c8-97ff-352348525687",
+    "provider": "cmtyvhdoj0u1ppf07ktf4ebzb",
+    "original": "Yuval Shalev",
+    "label": "יובל שלו",
+    "source": "https://www.sport5.co.il/Player/191/49441/%D7%99%D7%95%D7%91%D7%9C-%D7%A9%D7%9C%D7%95",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "0c2ca4c5-f1f9-4baa-8699-73a8d8ad559a",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmsba50oul3sfkw06ra129fs0",
+    "original": "Guy Sanker",
+    "label": "גיא סנקר",
+    "source": "https://www.sport5.co.il/Player/2973/39985/%D7%92%D7%99%D7%90-%D7%A1%D7%A0%D7%A7%D7%A8",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193584.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "106cef33-b2bf-45aa-a82c-fde33742a7d1",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zk2behk2lb072tk7fu7f",
+    "original": "Jones Abu Ganima",
+    "label": "ג׳ונס אבו גנימה",
+    "source": "https://www.sport5.co.il/Player/2973/47299/%D7%92%27%D7%95%D7%A0%D7%A1-%D7%90%D7%91%D7%95-%D7%92%D7%A0%D7%99%D7%9E%D7%94",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/184923.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "157e2aee-f04d-45bf-a54f-f11faf8cd907",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zk52ehlelb072wnydo2x",
+    "original": "Ron Unger",
+    "label": "רון אונגר",
+    "source": "https://www.sport5.co.il/Player/2973/37994/%D7%A8%D7%95%D7%9F-%D7%90%D7%95%D7%A0%D7%92%D7%A8",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193591.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "1af70363-e1b2-4c88-8cff-5a9a54120d24",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmsvbmmj5e9slpg0718vx17yu",
+    "original": "Roee Shahar",
+    "label": "רועי שחר",
+    "source": "https://www.sport5.co.il/Player/2973/47950/%D7%A8%D7%95%D7%A2%D7%99-%D7%A9%D7%97%D7%A8",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193592.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "1f105daf-faf5-40ff-a709-c71231d278f3",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zk3nehkslb073x0f3cqa",
+    "original": "Nehoray Chen",
+    "label": "נהוראי חן",
+    "source": "https://www.sport5.co.il/Player/2973/51413/%D7%A0%D7%94%D7%95%D7%A8%D7%90%D7%99-%D7%97%D7%9F",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193589.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "28dfb194-0a99-402c-b6d6-960716ed53c9",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmrikzxtkfmpws107gd7wepu8",
+    "original": "Bar Cohen",
+    "label": "בר כהן",
+    "source": "https://www.sport5.co.il/Player/2973/36050/%D7%91%D7%A8-%D7%9B%D7%94%D7%9F",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193580.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "471d1970-1f76-427e-944b-c4a497cf4baa",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri0h9tbc0fflb07vy2c574p",
+    "original": "Gad Amos",
+    "label": "גד עמוס",
+    "source": "https://www.sport5.co.il/Player/2973/2071/%D7%92%D7%93-%D7%A2%D7%9E%D7%95%D7%A1",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193582.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "507e1b0c-f63a-4ea7-8ecf-29206214c6b9",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zjkwehb2lb07mnrrsys5",
+    "original": "Samir Farhud",
+    "label": "סמיר פרהוד",
+    "source": "https://www.sport5.co.il/Player/2973/47394/%D7%A1%D7%9E%D7%99%D7%A8-%D7%A4%D7%A8%D7%94%D7%95%D7%93",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193593.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "5d473263-57d6-4a53-a92a-8020f9e17cc4",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zk05ehj0lb075twy9dis",
+    "original": "Eden Shamir",
+    "label": "עדן שמיר",
+    "source": "https://www.sport5.co.il/Player/2973/10302/%D7%A2%D7%93%D7%9F-%D7%A9%D7%9E%D7%99%D7%A8",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "65827c3b-ac41-4a10-8262-3ffce335c644",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmr7fqmva37jqrx0682v1n3r6",
+    "original": "Ido Sharon",
+    "label": "עידו שרון",
+    "source": "https://www.sport5.co.il/Player/2973/38318/%D7%A2%D7%99%D7%93%D7%95-%D7%A9%D7%A8%D7%95%D7%9F",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193586.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "6f23f19d-db2d-40b2-8600-62f70551a3af",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zn9deii7lb07wjtoedpy",
+    "original": "Mansour Badjie",
+    "label": "מנסור באדג׳י",
+    "source": "https://www.sport5.co.il/Player/2973/47952/%D7%9E%D7%A0%D7%A1%D7%95%D7%A8-%D7%91%D7%90%D7%93%D7%92%27%D7%99",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193588.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "78d4cc54-bfba-43c3-b4ca-3e3ca7e2b490",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmrjf0qy39418t5072senhpy9",
+    "original": "Nene Gbamble",
+    "label": "ננה גבמבלה",
+    "source": "https://www.sport5.co.il/Player/2973/53104/%D7%A0%D7%A0%D7%94-%D7%92%D7%91%D7%9E%D7%91%D7%9C%D7%94",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193585.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "7a3e6458-c722-43ec-a73c-954456bb6699",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmsvbmmile9shpg07fjqs7val",
+    "original": "Amit Sara",
+    "label": "עמית סארה",
+    "source": "https://www.sport5.co.il/Player/2973/53109/%D7%A2%D7%9E%D7%99%D7%AA-%D7%A1%D7%90%D7%A8%D7%94",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "7a7e1b8e-f80c-400a-a944-ee4da17be805",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmsba50q6l3srkw06asopfdpo",
+    "original": "Qays Ghanem",
+    "label": "קייס גאנם",
+    "source": "https://www.sport5.co.il/Player/2973/20592/%D7%A7%D7%99%D7%99%D7%A1-%D7%92%D7%90%D7%A0%D7%9D",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193596.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "831733c4-1eb8-4cb7-8442-f93229b7d96e",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zk4oehl6lb07w87ceujz",
+    "original": "Daniel Joulani",
+    "label": "דניאל גולאני",
+    "source": "https://www.sport5.co.il/Player/2973/37970/%D7%93%D7%A0%D7%99%D7%90%D7%9C-%D7%92%D7%95%D7%9C%D7%90%D7%A0%D7%99",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "84ecf372-a502-4519-96f5-2538029ce0e8",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zk65ehm4lb07u28ulqkk",
+    "original": "Agam Yehuda",
+    "label": "אגם יהודה",
+    "source": "https://www.sport5.co.il/Player/2973/49170/%D7%90%D7%92%D7%9D-%D7%99%D7%94%D7%95%D7%93%D7%94",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193578.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "94a6d4da-1c82-4956-be9c-19cd889f408a",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zk5tehlwlb07grc2kbs5",
+    "original": "Fares Abu Akel",
+    "label": "פראס אבו עקל",
+    "source": "https://www.sport5.co.il/Player/2973/36673/%D7%A4%D7%A8%D7%90%D7%A1-%D7%90%D7%91%D7%95-%D7%A2%D7%A7%D7%9C",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "b5c3ed48-f658-42eb-af45-9fa9ff691b3b",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zk69ehm6lb07nd8rs814",
+    "original": "Niv Gotlieb",
+    "label": "ניב גוטליב",
+    "source": "https://www.sport5.co.il/Player/2973/43419/%D7%A0%D7%99%D7%91-%D7%92%D7%95%D7%98%D7%9C%D7%99%D7%91",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "c08e794d-8691-4abf-8705-c942a649025a",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmtfaqnxk5m2jo807lxpad5eh",
+    "original": "Ziv Morgan",
+    "label": "זיו מורגן",
+    "source": "https://www.sport5.co.il/Player/2973/36663/%D7%96%D7%99%D7%95-%D7%9E%D7%95%D7%A8%D7%92%D7%9F",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "c10ac742-4856-484f-8ce4-1617d0bcf49e",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zk2zehkglb07181iyzal",
+    "original": "Ondrej Baco",
+    "label": "אונדז׳יי באצ׳ו",
+    "source": "https://www.sport5.co.il/Player/2973/41634/%D7%90%D7%95%D7%A0%D7%93%D7%96%27%D7%99%D7%99-%D7%91%D7%90%D7%A6%27%D7%95",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193590.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "c41f98e8-0c6d-47ac-857a-283b698c0368",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zoubeiv5lb07rcoek2z6",
+    "original": "Gal Maatuk",
+    "label": "גל מעתוק",
+    "source": "https://www.sport5.co.il/Player/2973/48032/%D7%92%D7%9C-%D7%9E%D7%A2%D7%AA%D7%95%D7%A7",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193598.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "cb3b0724-8916-4f11-b769-90ae8ae94524",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zk2oehkalb07p21f3mhk",
+    "original": "David Keltjens",
+    "label": "דוד קלטינס",
+    "source": "https://www.sport5.co.il/Player/2973/12283/%D7%93%D7%95%D7%93-%D7%A7%D7%9C%D7%98%D7%99%D7%A0%D7%A1",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "d1975a8c-bef3-4f06-9bf0-62e7f3dde3b1",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmsvbmmm1e9tbpg07lb64nxoh",
+    "original": "Ran Haliva",
+    "label": "רן חליבה",
+    "source": "https://www.sport5.co.il/Player/2973/53100/%D7%A8%D7%9F-%D7%97%D7%9C%D7%99%D7%91%D7%94",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "d640d13e-cc55-488b-8d4a-4b578e2e4ecf",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmsvbmmk7e9srpg07pwfq6b9q",
+    "original": "Issa Rajab",
+    "label": "רג׳ב עיסא",
+    "source": "https://www.sport5.co.il/Player/2973/53111/%D7%A8%D7%92%27%D7%91-%D7%A2%D7%99%D7%A1%D7%90",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193597.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "fd928646-621e-49b5-9921-f3169dbca7e0",
+    "club": "5348e7f0-dde3-445f-bcdf-b0a37514d7c2",
+    "provider": "cmri8zk32ehkilb074gmmxbjr",
+    "original": "Yarin Swisa",
+    "label": "ירין סוויסה",
+    "source": "https://www.sport5.co.il/Player/2973/46422/%D7%99%D7%A8%D7%99%D7%9F-%D7%A1%D7%95%D7%95%D7%99%D7%A1%D7%94",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193595.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "0f840dde-c7bf-45b3-a575-9ad9b62d208c",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zjzzehiylb073y530998",
+    "original": "Alon Azugi",
+    "label": "אלון אזוגי",
+    "source": "https://www.sport5.co.il/Player/193/41540/%D7%90%D7%9C%D7%95%D7%9F-%D7%90%D7%96%D7%95%D7%92%D7%99",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193624.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "187558ca-7f1f-44cf-b427-8796d5aea2d7",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkg0ehr2lb070jqplsca",
+    "original": "Liam Cohen",
+    "label": "ליאם כהן",
+    "source": "https://www.sport5.co.il/Player/193/49454/%D7%9C%D7%99%D7%90%D7%9D-%D7%9B%D7%94%D7%9F",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "2779b4b0-dc9c-49ab-be67-e4f328827e12",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cms1b5otjamiykw06zchz9u5i",
+    "original": "Nadav Niddam",
+    "label": "נדב נידם",
+    "source": "https://www.sport5.co.il/Player/193/41731/%D7%A0%D7%93%D7%91-%D7%A0%D7%99%D7%93%D7%9D",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "3adc8a5a-3487-4c83-9b5e-9de09216cf45",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkfeehqolb07gib27bm7",
+    "original": "Davo Matheus",
+    "label": "מתיאוס דאבו",
+    "source": "https://www.sport5.co.il/Player/193/51560/%D7%9E%D7%AA%D7%99%D7%90%D7%95%D7%A1-%D7%93%D7%90%D7%91%D7%95",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193641.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "54973e27-6567-4be8-8096-51ec1a375cbe",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zke3ehq4lb07qw83a14g",
+    "original": "Karem Jaber",
+    "label": "כארם ג'אבר",
+    "source": "https://www.sport5.co.il/Player/193/37534/%D7%9B%D7%90%D7%A8%D7%9D-%D7%92%27%D7%90%D7%91%D7%A8",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193640.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "619414b1-3eff-4099-8373-7947fb987ce6",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkgeehralb07gysbzuvp",
+    "original": "Aziz Ouattara",
+    "label": "עזיז אואטרה",
+    "source": "https://www.sport5.co.il/Player/193/51575/%D7%A2%D7%96%D7%99%D7%96-%D7%90%D7%95%D7%90%D7%98%D7%A8%D7%94",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "66f140df-af9b-4882-8516-101666dba7a2",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmsvbmjm1e9afpg075h0ah2la",
+    "original": "Yarin Abuhazira",
+    "label": "ירין אבוחצירא",
+    "source": "https://www.sport5.co.il/Player/193/53114/%D7%99%D7%A8%D7%99%D7%9F-%D7%90%D7%91%D7%95%D7%97%D7%A6%D7%99%D7%A8%D7%90",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "746db17c-1a31-43ef-85a8-bf3853eb7069",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkemehqglb07oxc736qq",
+    "original": "Denis Kulikov",
+    "label": "דניס קוליקוב",
+    "source": "https://www.sport5.co.il/Player/193/45571/%D7%93%D7%A0%D7%99%D7%A1-%D7%A7%D7%95%D7%9C%D7%99%D7%A7%D7%95%D7%91",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193630.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "75494bd0-5540-4fe0-b69d-95bb30a17524",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri0h8ttbzwvlb07usa5gsve",
+    "original": "Grigoriy Morozov",
+    "label": "גרגורי מורוזוב",
+    "source": "https://www.sport5.co.il/Player/193/45395/%D7%92%D7%A8%D7%92%D7%95%D7%A8%D7%99-%D7%9E%D7%95%D7%A8%D7%95%D7%96%D7%95%D7%91",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193632.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "7af3c8b5-8ff5-44d0-9c06-a2898b342bc3",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkflehqslb075ckbcwoa",
+    "original": "Oz Bilu",
+    "label": "עוז בילו",
+    "source": "https://www.sport5.co.il/Player/193/37957/%D7%A2%D7%95%D7%96-%D7%91%D7%99%D7%9C%D7%95",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "7d821528-4f0e-4429-99c8-b31d480ebe09",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cms1b5oufamj8kw06n7guawf6",
+    "original": "Amit Cohen",
+    "label": "עמית כהן",
+    "source": "https://www.sport5.co.il/Player/193/20901/%D7%A2%D7%9E%D7%99%D7%AA-%D7%9B%D7%94%D7%9F",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193625.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "8688da40-a89a-45ef-9ad0-0b34f21fa284",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkfrehqwlb07m5izi8nt",
+    "original": "Wylan Cyprien",
+    "label": "ווילאן סיפריאן",
+    "source": "https://www.sport5.co.il/Player/193/42711/%D7%95%D7%95%D7%99%D7%9C%D7%90%D7%9F-%D7%A1%D7%99%D7%A4%D7%A8%D7%99%D7%90%D7%9F",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "8bf45354-b560-4117-8da3-db5019529167",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkdkehpulb07ehmao4e2",
+    "original": "Itay Ben Shabat",
+    "label": "איתי בן שבת",
+    "source": "https://www.sport5.co.il/Player/193/38241/%D7%90%D7%99%D7%AA%D7%99-%D7%91%D7%9F-%D7%A9%D7%91%D7%AA",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193639.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "8cb1c02d-3df8-40de-8b44-c0d5a339a5e5",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkdpehpwlb071odslsvs",
+    "original": "Benny Feldman",
+    "label": "בני פלדמן",
+    "source": "https://www.sport5.co.il/Player/193/49482/%D7%91%D7%A0%D7%99-%D7%A4%D7%9C%D7%93%D7%9E%D7%9F",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193628.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "9094938b-9c4e-4184-97b2-e07466656762",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkd1ehpilb07m87qlxzz",
+    "original": "Daniel Cohen",
+    "label": "דניאל כהן",
+    "source": "https://www.sport5.co.il/Player/193/24479/%D7%93%D7%A0%D7%99%D7%90%D7%9C-%D7%9B%D7%94%D7%9F",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193642.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "a040e8c6-9b8f-46c3-b00c-b3cdbce66255",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkg3ehr4lb07jsm4ngpo",
+    "original": "Maor Levi",
+    "label": "מאור לוי",
+    "source": "https://www.sport5.co.il/Player/193/36541/%D7%9E%D7%90%D7%95%D7%A8-%D7%9C%D7%95%D7%99",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "a34ecc21-a8d4-4312-961e-efac75ff2504",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkfuehqylb07ps4ucs7b",
+    "original": "Basam Zaarura",
+    "label": "בסאם זערורה",
+    "source": "https://www.sport5.co.il/Player/193/42772/%D7%91%D7%A1%D7%90%D7%9D-%D7%96%D7%A2%D7%A8%D7%95%D7%A8%D7%94",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193627.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "a52eefc8-c274-4132-a427-e35577f2d335",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkeuehqmlb07c3ub37g3",
+    "original": "Alexey Talpa",
+    "label": "אלכסיי טלפה",
+    "source": "https://www.sport5.co.il/Player/193/52210/%D7%90%D7%9C%D7%9B%D7%A1%D7%99%D7%99-%D7%98%D7%9C%D7%A4%D7%94",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193623.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "afbffd21-fe8b-423d-a2d5-38d7f8e21bed",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkebehqalb07g1jfz8hk",
+    "original": "Bakary Konate",
+    "label": "בקארי קונאטה",
+    "source": "https://www.sport5.co.il/Player/193/52126/%D7%91%D7%A7%D7%90%D7%A8%D7%99-%D7%A7%D7%95%D7%A0%D7%90%D7%98%D7%94",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193626.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "b5385498-12f6-4a37-9450-b107479afb22",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkcvehpelb07stttkbct",
+    "original": "Niv Antman",
+    "label": "ניב אנטמן",
+    "source": "https://www.sport5.co.il/Player/193/6556/%D7%A0%D7%99%D7%91-%D7%90%D7%A0%D7%98%D7%9E%D7%9F",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193638.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "d64441dc-cec4-4ee4-bc56-72c9f7b9b08b",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri0h8w4bzxzlb071f19ap6e",
+    "original": "Dor Hugi",
+    "label": "דור חוגי",
+    "source": "https://www.sport5.co.il/Player/193/10985/%D7%93%D7%95%D7%A8-%D7%97%D7%95%D7%92%D7%99",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193631.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "e5e04104-31a4-43d7-a6ae-dc8c356cb169",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmr7wu7ro9ns1rx06ixhmuxqi",
+    "original": "Isaac",
+    "label": "אייזק",
+    "source": "https://www.sport5.co.il/Player/193/53670/-%D7%90%D7%99%D7%99%D7%96%D7%A7",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "ebab750d-4fac-4cc1-98d0-a07e096815d1",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zkeaehq8lb07fnsyyft2",
+    "original": "Omri Shamir",
+    "label": "עומרי שמיר",
+    "source": "https://www.sport5.co.il/Player/193/49295/%D7%A2%D7%95%D7%9E%D7%A8%D7%99-%D7%A9%D7%9E%D7%99%D7%A8",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "f1a2c871-63b1-48cb-94b3-acaed1dae807",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmri8zjohehd6lb07miud9xeq",
+    "original": "Dolev Haziza",
+    "label": "דולב חזיזה",
+    "source": "https://www.sport5.co.il/Player/193/12281/%D7%93%D7%95%D7%9C%D7%91-%D7%97%D7%96%D7%99%D7%96%D7%94",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193629.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "f689404a-1ad4-4818-837d-7d9671b56f03",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmtfaqn2m5ltio807bcca0i8c",
+    "original": "Saba Khvadagiani",
+    "label": "סבה חבדגיאני",
+    "source": "https://www.sport5.co.il/Player/193/53314/%D7%A1%D7%91%D7%94-%D7%97%D7%91%D7%93%D7%92%D7%99%D7%90%D7%A0%D7%99",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "a65c3962-8a13-4d1b-b4e2-cdc9d7c47488",
+    "club": "712e0f21-4f06-4566-b33a-022e3f0baef1",
+    "provider": "cmtyvhhg61sgipf072hq8jis2",
+    "original": "Ido David",
+    "label": "עידו דוד",
+    "source": "https://www.sport5.co.il/Player/193/49217/%D7%A2%D7%99%D7%93%D7%95-%D7%93%D7%95%D7%93",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "07725911-2958-4c9f-927b-547a0feb2322",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zk8behn6lb07uwbnxinx",
+    "original": "Ofir Benbenishti",
+    "label": "אופיר בנבנישתי",
+    "source": "https://www.sport5.co.il/Player/845/40244/%D7%90%D7%95%D7%A4%D7%99%D7%A8-%D7%91%D7%A0%D7%91%D7%A0%D7%99%D7%A9%D7%AA%D7%99",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "0bb202e1-2889-41ae-9535-b4188480c408",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmsfl1aa77p27ny07z9as3z40",
+    "original": "Costa Talles",
+    "label": "טאלס קוסטה",
+    "source": "https://www.sport5.co.il/Player/845/53159/%D7%98%D7%90%D7%9C%D7%A1-%D7%A7%D7%95%D7%A1%D7%98%D7%94",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "1ce97a39-b00e-43cc-8a4e-3f416393981a",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmr7uphv68xhzrx06z8t77uoz",
+    "original": "Alex Sola",
+    "label": "אלכסנדר סולה",
+    "source": "https://www.sport5.co.il/Player/845/53107/%D7%90%D7%9C%D7%9B%D7%A1%D7%A0%D7%93%D7%A8-%D7%A1%D7%95%D7%9C%D7%94",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "353ff0f7-2eea-439a-81d6-4089925c54e1",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zkavehoilb078wksy6uk",
+    "original": "Ido Vaier",
+    "label": "עידו וייר",
+    "source": "https://www.sport5.co.il/Player/845/38355/%D7%A2%D7%99%D7%93%D7%95-%D7%95%D7%99%D7%99%D7%A8",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "3c383fea-94aa-43c7-8585-fa637d93c63f",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zk7wehmylb07hjgo45hs",
+    "original": "Daniel Tenenbaum",
+    "label": "דניאל טננבאום",
+    "source": "https://www.sport5.co.il/Player/845/18212/%D7%93%D7%A0%D7%99%D7%90%D7%9C-%D7%98%D7%A0%D7%A0%D7%91%D7%90%D7%95%D7%9D",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "45056226-9490-4df0-8565-8913574334e0",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zkafeho8lb07is96faga",
+    "original": "Itzik Sholmyster",
+    "label": "איציק שולמייסטר",
+    "source": "https://www.sport5.co.il/Player/845/17855/%D7%90%D7%99%D7%A6%D7%99%D7%A7-%D7%A9%D7%95%D7%9C%D7%9E%D7%99%D7%99%D7%A1%D7%98%D7%A8",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "4afdff3b-bf66-4c37-a019-9edd665018ad",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zkaoehoelb07kjo14lld",
+    "original": "Mor Siman Tov",
+    "label": "מור סימן טוב",
+    "source": "https://www.sport5.co.il/Player/845/49298/%D7%9E%D7%95%D7%A8-%D7%A1%D7%99%D7%9E%D7%9F-%D7%98%D7%95%D7%91",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "5e3da5d0-ec64-4686-9544-779a20846109",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmsfl1a7b7p1zny07almprma0",
+    "original": "Shon Edri",
+    "label": "שון עדרי",
+    "source": "https://www.sport5.co.il/Player/845/47926/%D7%A9%D7%95%D7%9F-%D7%A2%D7%93%D7%A8%D7%99",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "663e79ab-3e87-4469-8e18-57dcb924bd57",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zk95ehnolb07cjncis0e",
+    "original": "Amit Glazer",
+    "label": "עמית גלזר",
+    "source": "https://www.sport5.co.il/Player/845/38208/%D7%A2%D7%9E%D7%99%D7%AA-%D7%92%D7%9C%D7%96%D7%A8",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "67ff35ea-ce30-4a88-a7b6-670f528eb0eb",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zka2eho0lb07buajhtjf",
+    "original": "Nemanja Ljubisavljevic",
+    "label": "נמניה ליוביסבלייביץ׳",
+    "source": "https://www.sport5.co.il/Player/845/46082/%D7%A0%D7%9E%D7%A0%D7%99%D7%94-%D7%9C%D7%99%D7%95%D7%91%D7%99%D7%A1%D7%91%D7%9C%D7%99%D7%99%D7%91%D7%99%D7%A5%27",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "6e4cf09a-b88e-47b8-94e0-cc4c1dc188b1",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zk8hehnalb07h0k7ifs1",
+    "original": "Ovadia Darwish",
+    "label": "עובדיה דרוויש",
+    "source": "https://www.sport5.co.il/Player/845/25755/%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%94-%D7%93%D7%A8%D7%95%D7%95%D7%99%D7%A9",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "6ea2990b-3c0a-4da0-b5fb-d0c4de262413",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zjntehcslb071amwn4ay",
+    "original": "Niv Gabay",
+    "label": "ניב גבאי",
+    "source": "https://www.sport5.co.il/Player/845/52048/%D7%A0%D7%99%D7%91-%D7%92%D7%91%D7%90%D7%99",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "7f42ea06-cc69-415c-bf1a-522ff12bbc98",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zk8rehnglb075idybqk1",
+    "original": "Bilal Shaheen",
+    "label": "בילאל שאהין",
+    "source": "https://www.sport5.co.il/Player/845/54862/%D7%91%D7%99%D7%9C%D7%90%D7%9C-%D7%A9%D7%90%D7%94%D7%99%D7%9F",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "83de0ca7-9375-4ee3-9098-f1aa52e6e2c4",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri6ve85ecbulb07k1wki0av",
+    "original": "Alexandru Pop",
+    "label": "אלכסנדרו פופ",
+    "source": "https://www.sport5.co.il/Player/845/53661/%D7%90%D7%9C%D7%9B%D7%A1%D7%A0%D7%93%D7%A8%D7%95-%D7%A4%D7%95%D7%A4",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "866e8a0d-a937-4d44-a781-a08cbff56cfb",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zk92ehnmlb07yezmugka",
+    "original": "Jwan Halabi",
+    "label": "ג׳ואן חלבי",
+    "source": "https://www.sport5.co.il/Player/845/49341/%D7%92%27%D7%95%D7%90%D7%9F-%D7%97%D7%9C%D7%91%D7%99",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "8cc922e1-bbc3-4d11-99a7-638eb394647a",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmsfl1a0f7p17ny07hq3u62to",
+    "original": "Nikola Djurkovic",
+    "label": "ניקולה ג׳ורקוביץ׳",
+    "source": "https://www.sport5.co.il/Player/845/47408/%D7%A0%D7%99%D7%A7%D7%95%D7%9C%D7%94-%D7%92%27%D7%95%D7%A8%D7%A7%D7%95%D7%91%D7%99%D7%A5%27",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "c18e52aa-cb5b-47da-8ac7-040da8c3a4a2",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zk8fehn8lb07oa4yavfp",
+    "original": "Yehonatan Malka",
+    "label": "יהונתן מלכה",
+    "source": "https://www.sport5.co.il/Player/845/49342/%D7%99%D7%94%D7%95%D7%A0%D7%AA%D7%9F-%D7%9E%D7%9C%D7%9B%D7%94",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "ca31313f-eadf-4275-970f-db9f749f825e",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmr7oa4a26gtkrx06opqesog0",
+    "original": "Amadou Sagna",
+    "label": "אמאדו סאניה",
+    "source": "https://www.sport5.co.il/Player/845/53106/%D7%90%D7%9E%D7%90%D7%93%D7%95-%D7%A1%D7%90%D7%A0%D7%99%D7%94",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "cf434cfd-479d-4327-aaa1-2cf93addd3a4",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zka5eho2lb07pbb04ahd",
+    "original": "Ori Shnaper",
+    "label": "אורי שנפר",
+    "source": "https://www.sport5.co.il/Player/845/49115/%D7%90%D7%95%D7%A8%D7%99-%D7%A9%D7%A0%D7%A4%D7%A8",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "d6e49203-1a25-4007-81ad-9af6e9d468aa",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmsfl1a2p7p1fny07bwp4f8w3",
+    "original": "Rufat Abdullazada",
+    "label": "רופאט עבדולזאדה",
+    "source": "https://www.sport5.co.il/Player/845/53108/%D7%A8%D7%95%D7%A4%D7%90%D7%98-%D7%A2%D7%91%D7%93%D7%95%D7%9C%D7%96%D7%90%D7%93%D7%94",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "e85243ac-c784-4f1b-b961-a028e76e38b6",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zk8yehnklb07tjtrdfqb",
+    "original": "Ariel Sheratzky",
+    "label": "אריאל שרצקי",
+    "source": "https://www.sport5.co.il/Player/845/37973/%D7%90%D7%A8%D7%99%D7%90%D7%9C-%D7%A9%D7%A8%D7%A6%D7%A7%D7%99",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "f2223391-cdc8-4a31-b6d2-66688e9ae4cf",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmsfl1ac97p2bny07m3j9qz4b",
+    "original": "Awajo Asefa",
+    "label": "אווג׳ו אספה",
+    "source": "https://www.sport5.co.il/Player/845/41515/%D7%90%D7%95%D7%95%D7%92%27%D7%95-%D7%90%D7%A1%D7%A4%D7%94",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "fc7c9097-e323-4a3e-8ae2-6f3e1f64dd72",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmsfl1aem7p2fny0741ln6rzg",
+    "original": "Shay Sabah",
+    "label": "שי סבח",
+    "source": "https://www.sport5.co.il/Player/845/49079/%D7%A9%D7%99-%D7%A1%D7%91%D7%97",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "ffc51f9d-f622-4811-8a6b-85dcd59165c4",
+    "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
+    "provider": "cmri8zmpieibrlb07je499yf3",
+    "original": "Nadav Markovitch",
+    "label": "נדב מרקוביץ׳",
+    "source": "https://www.sport5.co.il/Player/845/47988/%D7%A0%D7%93%D7%91-%D7%9E%D7%A8%D7%A7%D7%95%D7%91%D7%99%D7%A5%27",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "0d03ed73-0834-4b30-948a-372c0454789c",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri8zjeieh9ulb07h2939cj4",
+    "original": "Mohamed Camara",
+    "label": "מוחמד עלי קמארה",
+    "source": "https://www.sport5.co.il/Player/192/22105/%D7%9E%D7%95%D7%97%D7%9E%D7%93-%D7%A2%D7%9C%D7%99-%D7%A7%D7%9E%D7%90%D7%A8%D7%94",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "164b611f-c3f0-4ff5-b5b2-fe3eeb0c090f",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmrib4n6zf7l9lb07gjqiyc24",
+    "original": "James Tavernier",
+    "label": "ג׳יימס טברנייר",
+    "source": "https://www.sport5.co.il/Player/192/4871/%D7%92%27%D7%99%D7%99%D7%9E%D7%A1-%D7%98%D7%91%D7%A8%D7%A0%D7%99%D7%99%D7%A8",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "19478f13-227c-401e-9d60-214d5440fba9",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri0gpmcbsj2lb0751pkiokj",
+    "original": "Gabi Kanichowsky",
+    "label": "גבי קניקובסקי",
+    "source": "https://www.sport5.co.il/Player/192/22033/%D7%92%D7%91%D7%99-%D7%A7%D7%A0%D7%99%D7%A7%D7%95%D7%91%D7%A1%D7%A7%D7%99",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "213b569e-1e7c-4856-8c5f-62ed725fc6b3",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmr7fqmuy37jirx06bghhxes6",
+    "original": "Ofek Melika",
+    "label": "אופק מליקה",
+    "source": "https://www.sport5.co.il/Player/192/47496/%D7%90%D7%95%D7%A4%D7%A7-%D7%9E%D7%9C%D7%99%D7%A7%D7%94",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "36d837d1-070e-4de6-90fc-e8756e16b6c0",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri8zj93eh8qlb0704uvnnsi",
+    "original": "Roi Mishpati",
+    "label": "רועי משפתי",
+    "source": "https://www.sport5.co.il/Player/192/6523/%D7%A8%D7%95%D7%A2%D7%99-%D7%9E%D7%A9%D7%A4%D7%AA%D7%99",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "46fce940-ecfe-46ec-a519-91cb316bb9d1",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmr7fpuh82x6xrx06rgc7lvzb",
+    "original": "Elad Madmon",
+    "label": "אלעד מדמון",
+    "source": "https://www.sport5.co.il/Player/192/45416/%D7%90%D7%9C%D7%A2%D7%93-%D7%9E%D7%93%D7%9E%D7%95%D7%9F",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "5c7941f0-112d-41fa-81a6-57bcf8f73cdc",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmsvbmiese92npg0788jr0aol",
+    "original": "Idan Trau",
+    "label": "עידן טראו",
+    "source": "https://www.sport5.co.il/Player/192/50142/%D7%A2%D7%99%D7%93%D7%9F-%D7%98%D7%A8%D7%90%D7%95",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "5e35cfdb-0d89-4a91-addd-a59be0d96b87",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri8zjbxeh9glb07v1ol6bvj",
+    "original": "Shalev Saadia",
+    "label": "שליו סעדיה",
+    "source": "https://www.sport5.co.il/Player/192/50221/%D7%A9%D7%9C%D7%95-%D7%A1%D7%A2%D7%93%D7%99%D7%94",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "733b162d-fa56-4791-9e4d-42c2505c00ab",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri2kmbvcd44lb07r1j554m7",
+    "original": "Helio Varela",
+    "label": "הליו וארלה",
+    "source": "https://www.sport5.co.il/Player/192/51496/%D7%94%D7%9C%D7%99%D7%95-%D7%95%D7%90%D7%A8%D7%9C%D7%94",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "74674d0a-110b-4fdc-9233-9d9f6f890a4a",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri8zjfseh9ylb07s4jnsg8k",
+    "original": "Lotem Assras",
+    "label": "לוטם אסרס",
+    "source": "https://www.sport5.co.il/Player/192/52069/%D7%9C%D7%95%D7%98%D7%9D-%D7%90%D7%A1%D7%A8%D7%A1",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "78cd37f8-7c62-49ba-9ff6-857662843611",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri0gu2qbu6ulb07b97d7akd",
+    "original": "Dor Peretz",
+    "label": "דור פרץ",
+    "source": "https://www.sport5.co.il/Player/192/11016/%D7%93%D7%95%D7%A8-%D7%A4%D7%A8%D7%A5",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "7e39ff89-0aa9-4077-bad3-858fcc5940e0",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmrib667zfrn8lb07orae20em",
+    "original": "Ester Sokler",
+    "label": "אסטר סוקלר",
+    "source": "https://www.sport5.co.il/Player/192/53222/%D7%90%D7%A1%D7%98%D7%A8-%D7%A1%D7%95%D7%A7%D7%9C%D7%A8",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "912ddc98-7744-4de7-9a91-eb86a32c26a1",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri8zjareh96lb07x5sotq3l",
+    "original": "Raz Shlomo",
+    "label": "רז שלמה",
+    "source": "https://www.sport5.co.il/Player/192/17854/%D7%A8%D7%96-%D7%A9%D7%9C%D7%9E%D7%94",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "933c7412-2597-44d7-980c-c36c1c9f18e2",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri8zja6eh8ylb07wvzytt85",
+    "original": "Sagiv Jehezkel",
+    "label": "שגיב יחזקאל",
+    "source": "https://www.sport5.co.il/Player/192/10932/%D7%A9%D7%92%D7%99%D7%91-%D7%99%D7%97%D7%96%D7%A7%D7%90%D7%9C",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "9365fd2b-ed2f-4eee-a0ed-c8d2b9c268af",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri8zjcoeh9ilb078udnqoh4",
+    "original": "Tyrese Asante",
+    "label": "טייריס אסנטה",
+    "source": "https://www.sport5.co.il/Player/192/47779/%D7%98%D7%99%D7%99%D7%A8%D7%99%D7%A1-%D7%90%D7%A1%D7%A0%D7%98%D7%94",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "9d1616a7-836e-4e18-b45a-cf3516245098",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cms1b5ktqam5wkw06c8s1uz77",
+    "original": "Shahar Rosen",
+    "label": "שחר רוזן",
+    "source": "https://www.sport5.co.il/Player/192/42777/%D7%A9%D7%97%D7%A8-%D7%A8%D7%95%D7%96%D7%9F",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "b87d20db-ccd4-49d3-b663-bac72fa81e82",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmr7fomn42jeurx06b7i8ybd4",
+    "original": "Kervin Andrade",
+    "label": "קרווין אנדרדה",
+    "source": "https://www.sport5.co.il/Player/192/51445/%D7%A7%D7%A8%D7%95%D7%95%D7%99%D7%9F-%D7%90%D7%A0%D7%93%D7%A8%D7%93%D7%94",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193517.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "d7ba7656-e311-4ec6-b254-4d0cb7057451",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmr7fpuhi2x71rx06dqdh3ms1",
+    "original": "Noam Ben Harush",
+    "label": "נועם בן הרוש",
+    "source": "https://www.sport5.co.il/Player/192/45547/%D7%A0%D7%95%D7%A2%D7%9D-%D7%91%D7%9F-%D7%94%D7%A8%D7%95%D7%A9",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "dd581935-1f81-4c63-97bb-6ff34240870a",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmr7fpugb2x6jrx06czzl13nf",
+    "original": "Osher Davida",
+    "label": "אושר דוידה",
+    "source": "https://www.sport5.co.il/Player/192/30703/%D7%90%D7%95%D7%A9%D7%A8-%D7%93%D7%95%D7%99%D7%93%D7%94",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "dfd256f6-0cb4-411c-91c2-c57da07f09d2",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri8zjcyeh9mlb07i18obd5u",
+    "original": "Itai Ben Hamo",
+    "label": "איתי בן חמו",
+    "source": "https://www.sport5.co.il/Player/192/38353/%D7%90%D7%99%D7%AA%D7%99-%D7%91%D7%9F-%D7%97%D7%9E%D7%95",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "e2118177-6e06-471a-9b40-2300a23714e2",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri0gqucbt4elb07ae4zjk9n",
+    "original": "Dan Glazer",
+    "label": "דן גלזר",
+    "source": "https://www.sport5.co.il/Player/192/11181/%D7%93%D7%9F-%D7%92%D7%9C%D7%96%D7%A8",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "e465435d-c05b-439d-b41e-47509c36d4df",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmrib5vl0fnlrlb07pjrark96",
+    "original": "Hisham Layous",
+    "label": "הישאם לאיוס",
+    "source": "https://www.sport5.co.il/Player/192/43412/%D7%94%D7%99%D7%A9%D7%90%D7%9D-%D7%9C%D7%90%D7%99%D7%95%D7%A1",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "e8485c40-aae7-4fa5-96d3-a82b27667404",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri8zjb0eh98lb07dj6q0a5z",
+    "original": "Ilay Ben Simon",
+    "label": "עילאי בן סימון",
+    "source": "https://www.sport5.co.il/Player/192/51684/%D7%A2%D7%99%D7%9C%D7%90%D7%99-%D7%91%D7%9F-%D7%A1%D7%99%D7%9E%D7%95%D7%9F",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "f3856082-d3f4-4d0c-a506-1bcf616b4a4d",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmri8zjfpeh9wlb0721e9gkic",
+    "original": "Kristijan Belic",
+    "label": "כריסטיאן בליץ'",
+    "source": "https://www.sport5.co.il/Player/192/51227/%D7%9B%D7%A8%D7%99%D7%A1%D7%98%D7%99%D7%90%D7%9F-%D7%91%D7%9C%D7%99%D7%A5%27",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "f4c6be0c-004c-4551-8d96-50c5d5038c57",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmr7dj5sr1h7wrx06l4kckhpd",
+    "original": "Issouf Sissokho",
+    "label": "איסוף סיסוקו",
+    "source": "https://www.sport5.co.il/Player/192/42640/%D7%90%D7%99%D7%A1%D7%95%D7%A3-%D7%A1%D7%99%D7%A1%D7%95%D7%A7%D7%95",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "f8c18ca7-a4b7-4cf5-a106-9920c73bf775",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmr7fpuh22x6vrx06f8802adu",
+    "original": "Ido Shahar",
+    "label": "עידו שחר",
+    "source": "https://www.sport5.co.il/Player/192/38172/%D7%A2%D7%99%D7%93%D7%95-%D7%A9%D7%97%D7%A8",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "5bdb9e64-b7e5-4561-91f4-ed4188dd120b",
+    "club": "93af4c26-d4c4-4196-885c-be07000e23c5",
+    "provider": "cmtyvhd5y0qncpf07zklhkcn9",
+    "original": "Idan Weinberg",
+    "label": "עידן ויינברג",
+    "source": "https://www.sport5.co.il/Player/192/48829/%D7%A2%D7%99%D7%93%D7%9F-%D7%95%D7%99%D7%99%D7%A0%D7%91%D7%A8%D7%92",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "0447d781-a94e-4a39-8d88-25e8551252f7",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjmhehc6lb07qaplh747",
+    "original": "Liam Lusky",
+    "label": "ליאם לוסקי",
+    "source": "https://www.sport5.co.il/Player/163/52539/%D7%9C%D7%99%D7%90%D7%9D-%D7%9C%D7%95%D7%A1%D7%A7%D7%99",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "157e7e7d-5391-4e6f-9ff7-4a8c87492efd",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zkd7ehpmlb07bxej78fh",
+    "original": "Omer Nir On",
+    "label": "עומר ניראון",
+    "source": "https://www.sport5.co.il/Player/163/30261/%D7%A2%D7%95%D7%9E%D7%A8-%D7%A0%D7%99%D7%A8%D7%90%D7%95%D7%9F",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "17351ec9-d283-410c-b988-bd6db2e5fd3a",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjmiehc8lb07dsars4qx",
+    "original": "Guy Melamed",
+    "label": "גיא מלמד",
+    "source": "https://www.sport5.co.il/Player/163/9164/%D7%92%D7%99%D7%90-%D7%9E%D7%9C%D7%9E%D7%93",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193554.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "247ff476-9104-4c77-970e-318acaa66535",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri2kezscao9lb07z12moerq",
+    "original": "Elad Amir",
+    "label": "אלעד אמיר",
+    "source": "https://www.sport5.co.il/Player/163/47755/%D7%90%D7%9C%D7%A2%D7%93-%D7%90%D7%9E%D7%99%D7%A8",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "26309342-cc45-445e-ad9c-5f644472f0be",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjp0ehdilb07uud8ci8e",
+    "original": "Noam Sztejfman",
+    "label": "נועם שטיפמן",
+    "source": "https://www.sport5.co.il/Player/163/52076/%D7%A0%D7%A2%D7%9D-%D7%A9%D7%98%D7%99%D7%99%D7%A4%D7%9E%D7%9F",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193540.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "27ce75b8-092a-453e-9477-cffbfa9a55a9",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjm2ehbylb0771wht878",
+    "original": "Nevot Ratner",
+    "label": "נבות רטנר",
+    "source": "https://www.sport5.co.il/Player/163/51987/%D7%A0%D7%91%D7%95%D7%AA-%D7%A8%D7%98%D7%A0%D7%A8",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193546.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "30a0914e-642b-4c2b-80af-f5454aadb95f",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjnrehcqlb07dhld2hyz",
+    "original": "Yinon Faingezicht",
+    "label": "ינון פיינגזיכט",
+    "source": "https://www.sport5.co.il/Player/163/51860/%D7%99%D7%A0%D7%95%D7%9F-%D7%A4%D7%99%D7%99%D7%A0%D7%92%D7%96%D7%99%D7%9B%D7%98",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193539.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "3fc10fc9-2a6f-4590-9e6a-dfd68a6f7b8d",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmr7fqmy937larx061b3pb8sy",
+    "original": "Iyad Khalaili",
+    "label": "איאד ח'לאילי",
+    "source": "https://www.sport5.co.il/Player/163/47617/%D7%90%D7%99%D7%90%D7%93-%D7%97%D7%9C%D7%90%D7%99%D7%9C%D7%99",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "49f75c41-91ca-4239-bdfb-dd33f5b4a087",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjnkehcmlb07mwi63uww",
+    "original": "Kani Silva",
+    "label": "סילבה קאני",
+    "source": "https://www.sport5.co.il/Player/163/37965/%D7%A1%D7%99%D7%9C%D7%91%D7%94-%D7%A7%D7%90%D7%A0%D7%99",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193533.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "4a92e4bd-f1a8-40de-8109-cf4a48482af5",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri0ezseb6zylb07cnmhn806",
+    "original": "Tsunami",
+    "label": "וונדרסון צונאמי",
+    "source": "https://www.sport5.co.il/Player/163/53085/%D7%95%D7%95%D7%A0%D7%93%D7%A8%D7%A1%D7%95%D7%9F-%D7%A6%D7%95%D7%A0%D7%90%D7%9E%D7%99",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "56699c5c-6c81-47fd-868f-9e6c6149b8d1",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri91741f2qxlb0718fgerfn",
+    "original": "Bruninho",
+    "label": "ברוניניו",
+    "source": "https://www.sport5.co.il/Player/163/53084/-%D7%91%D7%A8%D7%95%D7%A0%D7%99%D7%A0%D7%99%D7%95",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193528.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "6003dd6f-3edb-44e4-8d5e-8dd2e72f40fb",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmr7fpuim2x7hrx068q857f0s",
+    "original": "Ethane Azoulay",
+    "label": "איתן אזולאי",
+    "source": "https://www.sport5.co.il/Player/163/38143/%D7%90%D7%99%D7%AA%D7%9F-%D7%90%D7%96%D7%95%D7%9C%D7%90%D7%99",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193550.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "6060963f-a847-4124-b982-455013efcf15",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmtfaqmcg5lj4o807ba21wtjw",
+    "original": "Mark Golenkov",
+    "label": "מארק גולנקוב",
+    "source": "https://www.sport5.co.il/Player/163/53160/%D7%9E%D7%90%D7%A8%D7%A7-%D7%92%D7%95%D7%9C%D7%A0%D7%A7%D7%95%D7%91",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193555.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "682aa346-27cf-4131-9193-1cb9c88c600b",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmr7fqmxv37l2rx061rga2i7v",
+    "original": "Levi Yarin",
+    "label": "ירין לוי",
+    "source": "https://www.sport5.co.il/Player/163/45294/%D7%99%D7%A8%D7%99%D7%9F-%D7%9C%D7%95%D7%99",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193536.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "768af8ab-9d0f-44c4-b131-6035fac0624f",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjrveheylb07q9dh6eco",
+    "original": "Ali Mohamed",
+    "label": "עלי מוחמד",
+    "source": "https://www.sport5.co.il/Player/163/22025/%D7%A2%D7%9C%D7%99-%D7%9E%D7%95%D7%97%D7%9E%D7%93",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193530.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "9eb8958d-6900-4045-8519-af5b5ad0ac9a",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjo8ehd0lb070lgfqal5",
+    "original": "Adam Grimberg",
+    "label": "אדם גרימברג",
+    "source": "https://www.sport5.co.il/Player/163/52219/%D7%90%D7%93%D7%9D-%D7%92%D7%A8%D7%99%D7%9E%D7%91%D7%A8%D7%92",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193531.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "a405dbfa-7c1b-4e53-8fae-47927026d25b",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjn2ehcklb07lzx4s2oy",
+    "original": "Franck Don Cedric",
+    "label": "סדריק פרנק דון",
+    "source": "https://www.sport5.co.il/Player/163/44044/%D7%A1%D7%93%D7%A8%D7%99%D7%A7-%D7%93%D7%95%D7%9F",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193544.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "ab74e7c5-1055-4069-9245-54b35ac55800",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjmnehcalb07l84cj2zz",
+    "original": "Pierre Cornud",
+    "label": "פייר קורנו",
+    "source": "https://www.sport5.co.il/Player/163/43400/%D7%A4%D7%99%D7%99%D7%A8-%D7%A7%D7%95%D7%A8%D7%A0%D7%95",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "afa244fe-fbc1-4c61-98b8-a441dec60e29",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjluehbslb07tzt1liyj",
+    "original": "Sharif Kaiuf",
+    "label": "שריף כיוף",
+    "source": "https://www.sport5.co.il/Player/163/38116/%D7%A9%D7%A8%D7%99%D7%A3-%D7%9B%D7%99%D7%95%D7%A3",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "b5b2bcc0-412a-4aa7-b52a-188176390af4",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri0f0djb7b4lb07rod7o4wg",
+    "original": "Pedro Brazao",
+    "label": "פדרו ברזאו",
+    "source": "https://www.sport5.co.il/Player/163/53651/%D7%A4%D7%93%D7%A8%D7%95-%D7%91%D7%A8%D7%96%D7%90%D7%95",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "b93d3313-cf18-4abb-9e1b-0d5db978583d",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri0gu0gbu5ulb07g85jt9np",
+    "original": "Omri Glazer",
+    "label": "עומרי גלזר",
+    "source": "https://www.sport5.co.il/Player/163/13092/%D7%A2%D7%9E%D7%A8%D7%99-%D7%92%D7%9C%D7%96%D7%A8",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193541.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "b96576e1-ec97-48e3-84ab-14408d017cdc",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri2keyecannlb07gaa1jk0x",
+    "original": "Glenn Alvin",
+    "label": "גלן אלווין",
+    "source": "https://www.sport5.co.il/Player/163/53112/%D7%92%D7%9C%D7%9F-%D7%90%D7%9C%D7%95%D7%95%D7%99%D7%9F",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193529.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "c3b93650-879b-462f-a62e-5ff2056cd2cf",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmr7hvlq842dsrx06nzuid47s",
+    "original": "Nigel Lonwijk",
+    "label": "נייג׳ל לונווייק",
+    "source": "https://www.sport5.co.il/Player/163/53105/%D7%A0%D7%99%D7%99%D7%92%27%D7%9C-%D7%9C%D7%95%D7%A0%D7%95%D7%95%D7%99%D7%99%D7%A7",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193547.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "d79c226c-d6e6-4586-8e62-6a0b71740756",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmr7m6gtf5ucwrx06o7fhuzuy",
+    "original": "Andrija Novakovich",
+    "label": "אנדראה נובאקוביץ׳",
+    "source": "https://www.sport5.co.il/Player/163/53221/%D7%90%D7%A0%D7%93%D7%A8%D7%90%D7%94-%D7%A0%D7%95%D7%91%D7%90%D7%A7%D7%95%D7%91%D7%99%D7%A5%27",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193543.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "dd53b56a-70c9-4fc7-b412-dba3cc74fa81",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjo3ehcylb07wp4uu28h",
+    "original": "Pedrao",
+    "label": "פדראו",
+    "source": "https://www.sport5.co.il/Player/163/48604/-%D7%A4%D7%93%D7%A8%D7%90%D7%95",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193535.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "e920fc94-25cc-4f6d-8eb4-bfdf7de499fc",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zk9uehnulb07bxhx7sdd",
+    "original": "Yair Mordechai",
+    "label": "יאיר מרדכי",
+    "source": "https://www.sport5.co.il/Player/163/43751/%D7%99%D7%90%D7%99%D7%A8-%D7%9E%D7%A8%D7%93%D7%9B%D7%99",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193538.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "eaa0b750-5991-4667-a5ba-49392c938d0e",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmr7dk74g1ukdrx06gqrsc4bp",
+    "original": "Kenji Gorre",
+    "label": "קנג׳י גורה",
+    "source": "https://www.sport5.co.il/Player/163/23534/%D7%A7%D7%A0%D7%92%27%D7%99-%D7%92%D7%95%D7%A8%D7%94",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193548.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "ec7676eb-49a4-45f0-8c96-f950ca0a71e8",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjmvehcglb07ooym3txc",
+    "original": "Kenny Saief",
+    "label": "קני סייף",
+    "source": "https://www.sport5.co.il/Player/163/5735/%D7%A7%D7%A0%D7%99-%D7%A1%D7%99%D7%99%D7%A3",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193552.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "f35a925c-7af2-4e0c-876b-4db3670d1e90",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjpeehdqlb07pawp0pv3",
+    "original": "Zohar Zasno",
+    "label": "זוהר זסנו",
+    "source": "https://www.sport5.co.il/Player/163/36672/%D7%96%D7%95%D7%94%D7%A8-%D7%96%D7%A1%D7%A0%D7%95",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193537.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "f8834079-e498-45e5-a93f-072f79313428",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmr7fpui22x79rx06p7zzdpp1",
+    "original": "Shon Goldberg",
+    "label": "שון גולדברג",
+    "source": "https://www.sport5.co.il/Player/163/11015/%D7%A9%D7%95%D7%9F-%D7%92%D7%95%D7%9C%D7%93%D7%91%D7%A8%D7%92",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193534.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "fab87481-2f91-4b10-8cf8-fcc229c99c4f",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjrbehemlb07as6zzde6",
+    "original": "Jelle Bataille",
+    "label": "יילה בטאיי",
+    "source": "https://www.sport5.co.il/Player/163/46538/%D7%99%D7%99%D7%9C%D7%94-%D7%91%D7%98%D7%90%D7%99%D7%99",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193551.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "051a0cdc-0765-4880-96c5-77ddb245029b",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmr7fqmxa37korx06yf0y0frx",
+    "original": "Liran Hazan",
+    "label": "לירן חזן",
+    "source": "https://www.sport5.co.il/Player/199/47228/%D7%9C%D7%99%D7%A8%D7%9F-%D7%97%D7%96%D7%9F",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/175074.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "18617d9d-90e8-4e6b-b9bd-65326994211d",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmsvbmjcoe993pg07c66r21fc",
+    "original": "Dan Lee Yam",
+    "label": "לי-ים דן",
+    "source": "https://www.sport5.co.il/Player/199/52049/%D7%9C%D7%99-%D7%99%D7%9D-%D7%93%D7%9F",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193752.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "194a4e59-378b-480b-b2bb-99617618b38f",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmr7fqmzb37lorx063hrcov8w",
+    "original": "Guy Deznet",
+    "label": "גיא דזנט",
+    "source": "https://www.sport5.co.il/Player/199/46196/%D7%92%D7%99%D7%90-%D7%93%D7%96%D7%A0%D7%98",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193760.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "23d143ac-103a-4d2b-8d15-c405157580c3",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8zou3eiv1lb07frhcqr4k",
+    "original": "Mohammed Hindi",
+    "label": "מוחמד הינדי",
+    "source": "https://www.sport5.co.il/Player/199/23711/%D7%9E%D7%95%D7%97%D7%9E%D7%93-%D7%94%D7%99%D7%A0%D7%93%D7%99",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193765.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "26a5bb13-20ae-466e-bfc7-e89737bf0131",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8zov2eivjlb07v8bj9ovq",
+    "original": "Samuel Owusu",
+    "label": "סמואל אווסו",
+    "source": "https://www.sport5.co.il/Player/199/53093/%D7%A1%D7%9E%D7%95%D7%90%D7%9C-%D7%90%D7%95%D7%95%D7%A1%D7%95",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193751.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "285b9dec-2067-4815-8ba8-4fed18703bd7",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmsvbmjene99fpg07zxxe3e17",
+    "original": "Ibrahima Soumah",
+    "label": "איברהימה סומה",
+    "source": "https://www.sport5.co.il/Player/199/53089/%D7%90%D7%99%D7%91%D7%A8%D7%94%D7%99%D7%9E%D7%94-%D7%A1%D7%95%D7%9E%D7%94",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193756.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "2a00623b-bea1-49ea-89d7-99fe7d1128ae",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmsvbmje2e99bpg07y2wk6e6c",
+    "original": "Noam Shemesh",
+    "label": "נועם שמש",
+    "source": "https://www.sport5.co.il/Player/199/49309/%D7%A0%D7%95%D7%A2%D7%9D-%D7%A9%D7%9E%D7%A9",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "374d6cb5-f39a-4199-aafb-882c4d967e59",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmsvbmjc0e98vpg072un3yjv7",
+    "original": "Maor Erlich",
+    "label": "מאור ארליך",
+    "source": "https://www.sport5.co.il/Player/199/39892/%D7%9E%D7%90%D7%95%D7%A8-%D7%90%D7%A8%D7%9C%D7%99%D7%9A",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193767.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "3e57d524-3fc4-4479-8c07-1671e5068cb6",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8zoukeiv9lb07e7i45hnk",
+    "original": "Aviv Salem",
+    "label": "אביב סלם",
+    "source": "https://www.sport5.co.il/Player/199/46012/%D7%90%D7%91%D7%99%D7%91-%D7%A1%D7%9C%D7%9D",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193753.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "4095d639-c1cf-4917-ae17-d9f7c6f2d1d7",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmsvbmjgve99vpg07eblxlqqf",
+    "original": "Omer Shirazi",
+    "label": "עומר שירזי",
+    "source": "https://www.sport5.co.il/Player/199/53094/%D7%A2%D7%95%D7%9E%D7%A8-%D7%A9%D7%99%D7%A8%D7%96%D7%99",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193771.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "41848be4-8a25-4abc-9ab7-1fefd80378b6",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8zouueivflb07rhbccpv2",
+    "original": "Yuval Kretzo",
+    "label": "יובל קרצו",
+    "source": "https://www.sport5.co.il/Player/199/47898/%D7%99%D7%95%D7%91%D7%9C-%D7%A7%D7%A8%D7%A6%D7%95",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193764.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "593df455-79ed-4ad0-9b64-3bebed4ae6e2",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmsvbmjh0e99xpg077udslqlz",
+    "original": "Eitan Tibi",
+    "label": "איתן טיבי",
+    "source": "https://www.sport5.co.il/Player/199/1357/%D7%90%D7%99%D7%AA%D7%9F-%D7%98%D7%99%D7%91%D7%99",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193673.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "69f90f55-6195-4b07-a9cf-c923e9f3d2df",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmrikzxwhfmr6s107q95l0one",
+    "original": "Cameron Spence Kyle",
+    "label": "קייל ספנס",
+    "source": "https://www.sport5.co.il/Player/199/53088/%D7%A7%D7%99%D7%99%D7%9C-%D7%A1%D7%A4%D7%A0%D7%A1",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193749.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "780d9c73-0554-48a6-bd9d-867d0c74485a",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8zov8eivnlb07mdjd19zr",
+    "original": "Ariel Lugassi",
+    "label": "אריאל לוגסי",
+    "source": "https://www.sport5.co.il/Player/199/41543/%D7%90%D7%A8%D7%99%D7%90%D7%9C-%D7%9C%D7%95%D7%92%D7%A1%D7%99",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/175066.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "80501877-de85-43cf-a0ef-12857033abdc",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8zmqneic5lb07ilhhjlg2",
+    "original": "Or Dadia",
+    "label": "אור דדיה",
+    "source": "https://www.sport5.co.il/Player/199/18298/%D7%90%D7%95%D7%A8-%D7%93%D7%93%D7%99%D7%94",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193770.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "925dd4f5-dba4-4542-b476-2379e63f696a",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmsvbmjfpe99npg07ktp2lybl",
+    "original": "Itai Baruch",
+    "label": "איתי ברוך",
+    "source": "https://www.sport5.co.il/Player/199/49153/%D7%90%D7%99%D7%AA%D7%99-%D7%91%D7%A8%D7%95%D7%9A",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193763.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "94722895-972f-4dbc-b35d-5a9a5d30c3b2",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8zkivehsklb07o9x45bf7",
+    "original": "Marko Rakonjac",
+    "label": "מרקו רקוניאץ׳",
+    "source": "https://www.sport5.co.il/Player/199/52062/%D7%9E%D7%A8%D7%A7%D7%95-%D7%A8%D7%A7%D7%95%D7%A0%D7%99%D7%90%D7%A5%27",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193766.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "96fc0391-d931-4f44-ba64-2f0ba4c631da",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmr7o9kgv69xbrx06qog51wrn",
+    "original": "Eloge Yao",
+    "label": "אלוז׳ יאו",
+    "source": "https://www.sport5.co.il/Player/199/41820/%D7%90%D7%9C%D7%95%D7%96%27-%D7%99%D7%90%D7%95",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/175898.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "97d9380c-77f0-4e11-bb06-ff776e57eb4d",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8zou7eiv3lb07yh8fj3ww",
+    "original": "Jose Cortes",
+    "label": "חוסה קורטס",
+    "source": "https://www.sport5.co.il/Player/199/49182/%D7%97%D7%95%D7%A1%D7%94-%D7%A7%D7%95%D7%A8%D7%98%D7%A1",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193758.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "9d28b229-b248-4c46-8e24-83053a53b09e",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8znkaeinllb07gnl7n9l6",
+    "original": "Adar Ratner",
+    "label": "אדר רטנר",
+    "source": "https://www.sport5.co.il/Player/199/49306/%D7%90%D7%93%D7%A8-%D7%A8%D7%98%D7%A0%D7%A8",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193754.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "bd0d098b-bf24-409c-9891-ef324a9cbe8e",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmr7fqn0h37mcrx06c6v24vwb",
+    "original": "Lior Kassa",
+    "label": "ליאור קאסה",
+    "source": "https://www.sport5.co.il/Player/199/43521/%D7%9C%D7%99%D7%90%D7%95%D7%A8-%D7%A7%D7%90%D7%A1%D7%94",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193549.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "cc9e1a33-4cdb-4469-9b59-0850379d6707",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8zodyeiq4lb07myw6bdcv",
+    "original": "Pavlos Correa",
+    "label": "פאבלוס קוריאה",
+    "source": "https://www.sport5.co.il/Player/199/53090/%D7%A4%D7%90%D7%91%D7%9C%D7%95%D7%A1-%D7%A7%D7%95%D7%A8%D7%99%D7%90%D7%94",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193769.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "e625039b-2b51-4746-a606-3ba47d48752f",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmtfaqo4g5m5vo807p0v38vzi",
+    "original": "Yaniv Peretz",
+    "label": "יניב פרץ",
+    "source": "https://www.sport5.co.il/Player/199/53142/%D7%99%D7%A0%D7%99%D7%91-%D7%A4%D7%A8%D7%A5",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "e8a23847-65c6-409d-80ba-477ce59f139d",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8zouseivdlb07x959qwrn",
+    "original": "Ido Cohen",
+    "label": "עידו כהן",
+    "source": "https://www.sport5.co.il/Player/199/47210/%D7%A2%D7%99%D7%93%D7%95-%D7%9B%D7%94%D7%9F",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193750.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "efb89a85-7cac-4e5a-87e0-9baea775b9e1",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmtfaqo5j5m69o807covpapsi",
+    "original": "Yehonatan Oz",
+    "label": "יהונתן עוז",
+    "source": "https://www.sport5.co.il/Player/199/53096/%D7%99%D7%94%D7%95%D7%A0%D7%AA%D7%9F-%D7%A2%D7%95%D7%96",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193761.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "fa5068ee-f19f-4ba6-88e8-2a77751f06ba",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmri8zoumeivblb077vbga0yw",
+    "original": "Eyal Inbrum",
+    "label": "אייל אינברום",
+    "source": "https://www.sport5.co.il/Player/199/39596/%D7%90%D7%99%D7%99%D7%9C-%D7%90%D7%99%D7%A0%D7%91%D7%A8%D7%95%D7%9D",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193759.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "fc1a0443-78d1-440a-9f43-4ff99b4a6953",
+    "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
+    "provider": "cmsvbmjffe99lpg07h8ymh6zy",
+    "original": "Bashar Abdach",
+    "label": "בשאר אבדאח",
+    "source": "https://www.sport5.co.il/Player/199/47550/%D7%91%D7%A9%D7%90%D7%A8-%D7%90%D7%91%D7%93%D7%90%D7%97",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193755.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "04538aa3-823f-43a8-a885-16fa0bbc0f87",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zk23ehjwlb07pxszznpr",
+    "original": "Akram Zbedat",
+    "label": "אכרם זבידאת",
+    "source": "https://www.sport5.co.il/Player/195/50063/%D7%90%D7%9B%D7%A8%D7%9D-%D7%96%D7%91%D7%99%D7%93%D7%90%D7%AA",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "04b5ee2b-b4e0-43d3-b71b-a98151c1460a",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zjztehiulb07njoez1r6",
+    "original": "Bian Abu Raya",
+    "label": "ביאן אבו ריא",
+    "source": "https://www.sport5.co.il/Player/195/51324/%D7%91%D7%99%D7%90%D7%9F-%D7%90%D7%91%D7%95-%D7%A8%D7%99%D7%90",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "0c74fc6e-c44f-4cd8-99b7-ab0d2a663a36",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zkg7ehr6lb07ysjhlb1l",
+    "original": "Loai Halaf",
+    "label": "לואי ח'לף",
+    "source": "https://www.sport5.co.il/Player/195/43746/%D7%9C%D7%95%D7%90%D7%99-%D7%97%D7%9C%D7%A3",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "0dd5833c-1a23-4f9a-8424-906c19a56393",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cms1b5ph8amomkw06sgph3145",
+    "original": "Shaker Abu Husein",
+    "label": "שאקר אבו חוסיין",
+    "source": "https://www.sport5.co.il/Player/195/50064/%D7%A9%D7%90%D7%A7%D7%A8-%D7%90%D7%91%D7%95-%D7%97%D7%95%D7%A1%D7%99%D7%99%D7%9F",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "2591a370-650c-4b10-957b-afe0e9eb76d9",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmtyvhfzn1drvpf07u0vr3rvv",
+    "original": "Ilay Hajaj",
+    "label": "עילאי חג׳ג׳",
+    "source": "https://www.sport5.co.il/Player/195/40242/%D7%A2%D7%99%D7%9C%D7%90%D7%99-%D7%97%D7%92%27%D7%92%27",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "36fb96a0-bd70-4712-9f78-42cc82e28465",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zk0sehjelb07w91dmtr5",
+    "original": "Jubayer Bushnaq",
+    "label": "ג׳בייר בושנאק",
+    "source": "https://www.sport5.co.il/Player/195/40241/%D7%92%27%D7%91%D7%99%D7%99%D7%A8-%D7%91%D7%95%D7%A9%D7%A0%D7%90%D7%A7",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "400f2676-7542-4988-9644-ff820a13c404",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zk24ehjylb0781to7s75",
+    "original": "Ahmad Salman",
+    "label": "אחמד סלמן",
+    "source": "https://www.sport5.co.il/Player/195/41779/%D7%90%D7%97%D7%9E%D7%93-%D7%A1%D7%9C%D7%9E%D7%9F",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193599.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "471ac1b8-ce1a-4c7a-90a7-1ac82317a3cf",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmtfaqnue5m13o807a8asisf4",
+    "original": "Daniel Paraschiv",
+    "label": "דניאל פרסקיב",
+    "source": "https://www.sport5.co.il/Player/195/53343/%D7%93%D7%A0%D7%99%D7%90%D7%9C-%D7%A4%D7%A8%D7%A1%D7%A7%D7%99%D7%91",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "54d129d4-c06a-4cae-8f02-5d5ec8fb8442",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmr7djx911r9mrx06ccji8asp",
+    "original": "Modestas Vorobjovas",
+    "label": "מודסטס וורביובס",
+    "source": "https://www.sport5.co.il/Player/195/53134/%D7%9E%D7%95%D7%93%D7%A1%D7%98%D7%A1-%D7%95%D7%95%D7%A8%D7%91%D7%99%D7%95%D7%91%D7%A1",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "55aa9329-46a5-4e99-bf46-ff7a0e27cb41",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zjywehiclb075lhi770p",
+    "original": "Ahmed Taha",
+    "label": "אחמד טאהא",
+    "source": "https://www.sport5.co.il/Player/195/43747/%D7%90%D7%97%D7%9E%D7%93-%D7%98%D7%90%D7%94%D7%90",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "5687b68f-7cdc-4ab6-ac6a-10ad88f2f9b4",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmsvbmf8we8rjpg074pn5v9ve",
+    "original": "Ali Gnameh",
+    "label": "עלי גנאמה",
+    "source": "https://www.sport5.co.il/Player/195/53137/%D7%A2%D7%9C%D7%99-%D7%92%D7%A0%D7%90%D7%9E%D7%94",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "6e45a18a-02c1-479a-8328-9c19868e4eca",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri0f17eb7lylb07vot07teq",
+    "original": "Dimitri Cavare",
+    "label": "דמיטרי קבארה",
+    "source": "https://www.sport5.co.il/Player/195/53342/%D7%93%D7%9E%D7%99%D7%98%D7%A8%D7%99-%D7%A7%D7%91%D7%90%D7%A8%D7%94",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "71272e69-ef80-4458-950d-3b720f92bb72",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cms1b5pi9amoykw06ije6mvyh",
+    "original": "Amit Karadi",
+    "label": "עמית קרדי",
+    "source": "https://www.sport5.co.il/Player/195/53135/%D7%A2%D7%9E%D7%99%D7%AA-%D7%A7%D7%A8%D7%93%D7%99",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "744c9a0c-d85d-490e-a03e-a4299c2f6e04",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zk2fehk4lb076406owip",
+    "original": "Matthew Cudjoe",
+    "label": "מתיו קודג׳ו",
+    "source": "https://www.sport5.co.il/Player/195/48855/%D7%9E%D7%AA%D7%99%D7%95-%D7%A7%D7%95%D7%93%D7%92%27%D7%95",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "8e840beb-eb35-423f-ac09-d8e2ced0a8b1",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zk1kehjmlb07idriwwfx",
+    "original": "Basil Khuri",
+    "label": "בסיל חורי",
+    "source": "https://www.sport5.co.il/Player/195/43749/%D7%91%D7%A1%D7%99%D7%9C-%D7%97%D7%95%D7%A8%D7%99",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "9d9082d8-23c2-4ee6-bd12-d25d8f2c320b",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zjzfehimlb07hnguqsu6",
+    "original": "Muhamad Abu Nil",
+    "label": "מוחמד אבו ניל",
+    "source": "https://www.sport5.co.il/Player/195/38235/%D7%9E%D7%95%D7%97%D7%9E%D7%93-%D7%90%D7%91%D7%95-%D7%A0%D7%99%D7%9C",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "a48a61a9-5087-4f8a-85c4-a5ebd70b4a95",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zjzmehiqlb071njeww0a",
+    "original": "Majid Suleiman",
+    "label": "מג׳ד סולימאן",
+    "source": "https://www.sport5.co.il/Player/195/46177/%D7%9E%D7%92%27%D7%93-%D7%A1%D7%95%D7%9C%D7%99%D7%9E%D7%90%D7%9F",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "aaef52aa-3171-4f15-ab03-69f59e89d00a",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zjvwehgulb074urqeimj",
+    "original": "Iyad Abu Abaid",
+    "label": "עיאד אבו עביד",
+    "source": "https://www.sport5.co.il/Player/195/10971/%D7%A2%D7%99%D7%90%D7%93-%D7%90%D7%91%D7%95-%D7%A2%D7%91%D7%99%D7%93",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "b72da494-445f-4b4c-80bf-f96734552f78",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zk0qehjclb075rbym9r8",
+    "original": "Maroun Gantus",
+    "label": "מארון גנטוס",
+    "source": "https://www.sport5.co.il/Player/195/18238/%D7%9E%D7%90%D7%A8%D7%95%D7%9F-%D7%92%D7%A0%D7%98%D7%95%D7%A1",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "be2c881f-5354-4180-999a-dc67f32bbc04",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmsvbmfgwe8slpg07jkrofx8e",
+    "original": "Mohamed Abu Riya",
+    "label": "מוחמד אבו ריא",
+    "source": "https://www.sport5.co.il/Player/195/52198/%D7%9E%D7%95%D7%97%D7%9E%D7%93-%D7%90%D7%91%D7%95-%D7%A8%D7%99%D7%90",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "c99a5dfc-4654-41b2-8923-be6b52939c7d",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri0h8ynbzzblb0733gw9qtz",
+    "original": "Ori Dahan",
+    "label": "אורי דהן",
+    "source": "https://www.sport5.co.il/Player/195/32775/%D7%90%D7%95%D7%A8%D7%99-%D7%93%D7%94%D7%9F",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "e46ce85d-96e9-49b2-bc5d-ef8f15c4116f",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cms1b5pfuamo8kw06h0nc85fz",
+    "original": "Raul Balbarau",
+    "label": "ראול בלבראו",
+    "source": "https://www.sport5.co.il/Player/195/53133/%D7%A8%D7%90%D7%95%D7%9C-%D7%91%D7%9C%D7%91%D7%A8%D7%90%D7%95",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "fe9a1883-6296-4567-9d52-00466005a419",
+    "club": "db5c5421-dd2d-40d2-b085-d45eda6ff113",
+    "provider": "cmri8zk0jehj8lb07g1kdpbci",
+    "original": "Mohamad Ganame",
+    "label": "מוחמד גנאמה",
+    "source": "https://www.sport5.co.il/Player/195/45587/%D7%9E%D7%95%D7%97%D7%9E%D7%93-%D7%92%D7%A0%D7%90%D7%9E%D7%94",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "0c420a55-827f-442e-8aed-a38fac87fb6b",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmsvbmn88e9wxpg07be0kwgn5",
+    "original": "Tohar Hazan",
+    "label": "טוהר חזן",
+    "source": "https://www.sport5.co.il/Player/1634/53144/%D7%98%D7%95%D7%94%D7%A8-%D7%97%D7%96%D7%9F",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "1d05768d-9cfc-4a0c-a564-a58545385ef6",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri8zmpyeic1lb071mhrrb88",
+    "original": "David Asanka",
+    "label": "דוד אסנקה",
+    "source": "https://www.sport5.co.il/Player/1634/49159/%D7%93%D7%95%D7%93-%D7%90%D7%A1%D7%A0%D7%A7%D7%94",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193740.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "2d4df5d5-5234-44be-85e3-051d220be5d8",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmsvbmn6te9wrpg07vain97pt",
+    "original": "Tomer Haran",
+    "label": "תומר הרן",
+    "source": "https://www.sport5.co.il/Player/1634/20923/%D7%AA%D7%95%D7%9E%D7%A8-%D7%94%D7%A8%D7%9F",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "3730f486-024f-49be-9acb-9faa2a7f1424",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmsvbmn7ie9wvpg07vce9qeo3",
+    "original": "Ben Parduaro",
+    "label": "בן פרדוארו",
+    "source": "https://www.sport5.co.il/Player/1634/53130/%D7%91%D7%9F-%D7%A4%D7%A8%D7%93%D7%95%D7%90%D7%A8%D7%95",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "3d3eb63e-5ff2-42ba-bd8e-a864cd293b57",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri8zmppeibvlb07cpinc8zj",
+    "original": "Ido Mizrahi",
+    "label": "עידו מזרחי",
+    "source": "https://www.sport5.co.il/Player/1634/49297/%D7%A2%D7%99%D7%93%D7%95-%D7%9E%D7%96%D7%A8%D7%97%D7%99",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "425c21a6-27e4-43a7-a1cb-1ae22af3aa3d",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri8zmr0eicdlb07xxmviftw",
+    "original": "David Twito",
+    "label": "דודי טוויטו",
+    "source": "https://www.sport5.co.il/Player/1634/11023/%D7%93%D7%95%D7%93%D7%99-%D7%98%D7%95%D7%95%D7%99%D7%98%D7%95",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "50fdd7cc-9405-4045-8677-fc3cf85e4135",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri0h9uqc0g7lb07u95dnd4c",
+    "original": "Idan Baranes",
+    "label": "עידן ברנס",
+    "source": "https://www.sport5.co.il/Player/1634/47562/%D7%A2%D7%99%D7%93%D7%9F-%D7%91%D7%A8%D7%A0%D7%A1",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "594d41fe-56ed-4cdb-b6ba-dfbaa9272d46",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmsfl186t7oubny07cx9e0cyc",
+    "original": "Liam Aluk",
+    "label": "ליאם אלוק",
+    "source": "https://www.sport5.co.il/Player/1634/53120/%D7%9C%D7%99%D7%90%D7%9D-%D7%90%D7%9C%D7%95%D7%A7",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193743.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "781923ab-a3a4-43bd-8ded-59469d190070",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmr7upebf8wanrx0691cb4r6u",
+    "original": "Jota",
+    "label": "ז׳וטה גונסלבש",
+    "source": "https://www.sport5.co.il/Player/1634/53126/%D7%96%27%D7%95%D7%98%D7%94-%D7%92%D7%95%D7%A0%D7%A1%D7%9C%D7%91%D7%A9",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "86d7d064-3138-4905-88f6-f16eb67f0793",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmr7m5f5v5hddrx06k3fma41j",
+    "original": "Tamir Glazer",
+    "label": "תמיר גלזר",
+    "source": "https://www.sport5.co.il/Player/1634/38167/%D7%AA%D7%9E%D7%99%D7%A8-%D7%92%D7%9C%D7%96%D7%A8",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193746.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "88618532-dad4-4554-856b-795d73ee3f49",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri8zk5cehlklb07t1v2u2aq",
+    "original": "Omer Itzhak",
+    "label": "עומר יצחק",
+    "source": "https://www.sport5.co.il/Player/1634/40583/%D7%A2%D7%95%D7%9E%D7%A8-%D7%99%D7%A6%D7%97%D7%A7",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "9ca33a4a-5585-40fa-99b7-4fb60399f364",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri8zpeqej3xlb07vf5plljg",
+    "original": "Moshe Semel",
+    "label": "משה סמל",
+    "source": "https://www.sport5.co.il/Player/1634/53124/%D7%9E%D7%A9%D7%94-%D7%A1%D7%9E%D7%9C",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193744.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "a5ead40c-dddd-40da-b0ff-d9afb5b80634",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmr7wu3ph9m13rx063xnnptbm",
+    "original": "Silva Marcio",
+    "label": "מרסיו סילבה",
+    "source": "https://www.sport5.co.il/Player/1634/53316/%D7%9E%D7%A8%D7%A1%D7%99%D7%95-%D7%A1%D7%99%D7%9C%D7%91%D7%94",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "acf843a7-ae5e-45c5-bdc9-29d5b7cba48f",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri6vckieblylb07lma0llpb",
+    "original": "Luan",
+    "label": "לואן קמפוס",
+    "source": "https://www.sport5.co.il/Player/1634/53125/%D7%9C%D7%95%D7%90%D7%9F-%D7%A7%D7%9E%D7%A4%D7%95%D7%A1",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "ae075f73-92e5-4151-b873-286354a62d3c",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri8zkgtehrklb07wy2dir4i",
+    "original": "Matan Hozez",
+    "label": "מתן חוזז",
+    "source": "https://www.sport5.co.il/Player/1634/17822/%D7%9E%D7%AA%D7%9F-%D7%97%D7%95%D7%96%D7%96",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "af777985-83ac-4c7c-be74-a0c0c87e0637",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmsfl185d7otzny07q7sp7r2r",
+    "original": "Ofek Ovadia",
+    "label": "אופק עובדיה",
+    "source": "https://www.sport5.co.il/Player/1634/37971/%D7%90%D7%95%D7%A4%D7%A7-%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%94",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193741.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "b096f56e-3210-4173-b80b-f8b072064f15",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cms1b5kuqam62kw065lg8awf0",
+    "original": "Noam Schwartz",
+    "label": "נועם שוורץ",
+    "source": "https://www.sport5.co.il/Player/1634/53031/%D7%A0%D7%95%D7%A2%D7%9D-%D7%A9%D7%95%D7%95%D7%A8%D7%A5",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "b4ad201c-b93b-47cf-855d-2ec3fc855ab0",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmr7fqmzf37lqrx06vz1bwfpk",
+    "original": "Getachew Yabelo",
+    "label": "גטאצ׳ו יבלו",
+    "source": "https://www.sport5.co.il/Player/1634/49483/%D7%92%D7%98%D7%90%D7%A6%27%D7%95-%D7%99%D7%91%D7%9C%D7%95",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "b571b1de-fe0e-44f6-8e48-4d939418ac19",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmsfl184z7otvny07smjilghu",
+    "original": "Ido Oli",
+    "label": "עידו עולי",
+    "source": "https://www.sport5.co.il/Player/1634/48801/%D7%A2%D7%99%D7%93%D7%95-%D7%A2%D7%95%D7%9C%D7%99",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193747.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "c21e5bbb-c34e-4fb8-b4d0-49367942fe11",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri0h80qbziplb07jjbd0zfn",
+    "original": "Marius Noubissi",
+    "label": "מריוס נוביסי",
+    "source": "https://www.sport5.co.il/Player/1634/53288/%D7%9E%D7%A8%D7%99%D7%95%D7%A1-%D7%A0%D7%95%D7%91%D7%99%D7%A1%D7%99",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "c36ec5b6-cd46-42ff-9b4f-5fb8c30454d2",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri8zmoheib9lb07qxwgpcyf",
+    "original": "Amit Raif",
+    "label": "עמית רייף",
+    "source": "https://www.sport5.co.il/Player/1634/49304/%D7%A2%D7%9E%D7%99%D7%AA-%D7%A8%D7%99%D7%99%D7%A3",
+    "image": null,
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "cb7c2079-886d-4148-bfc5-66f5e3e72141",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmrjf0qwq940pt507rrx6u6wv",
+    "original": "Christopher Boniface",
+    "label": "כריסטופר בוניפייס",
+    "source": "https://www.sport5.co.il/Player/1634/53234/%D7%9B%D7%A8%D7%99%D7%A1%D7%98%D7%95%D7%A4%D7%A8-%D7%91%D7%95%D7%A0%D7%99%D7%A4%D7%99%D7%99%D7%A1",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193745.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "cce40812-7ae7-4e2e-b05c-523bcc1ad572",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri8zmp4eibllb07wa01ewbb",
+    "original": "Ollie Cohen Bergman",
+    "label": "אולי ברגמן",
+    "source": "https://www.sport5.co.il/Player/1634/53122/%D7%90%D7%95%D7%9C%D7%99-%D7%91%D7%A8%D7%92%D7%9E%D7%9F",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193739.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "d954785b-fd27-4f42-a8a9-9e0036ba0773",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmrib682vfsmslb07kifypp1q",
+    "original": "Srdjan Mijailovic",
+    "label": "סרג׳ן מיאילוביץ׳",
+    "source": "https://www.sport5.co.il/Player/1634/53287/%D7%A1%D7%A8%D7%92%27%D7%9F-%D7%9E%D7%99%D7%90%D7%99%D7%9C%D7%95%D7%91%D7%99%D7%A5%27",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "dc5a155f-29ec-4863-b8f0-7779b82448e1",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri8zmc2ei8dlb07f5vd9grs",
+    "original": "Daniel Tishler",
+    "label": "דניאל טישלר",
+    "source": "https://www.sport5.co.il/Player/1634/48820/%D7%93%D7%A0%D7%99%D7%90%D7%9C-%D7%98%D7%99%D7%A9%D7%9C%D7%A8",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193732.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "df473133-bef2-4aa4-9d7e-22e3cfc6b581",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmri8zkggehrclb07nzumo6yo",
+    "original": "Maxim Plakushchenko",
+    "label": "מקסים פלקושצ׳נקו",
+    "source": "https://www.sport5.co.il/Player/1634/11324/%D7%9E%D7%A7%D7%A1%D7%99%D7%9D-%D7%A4%D7%9C%D7%A7%D7%95%D7%A9%D7%A6%27%D7%A0%D7%A7%D7%95",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193726.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "e8b204cc-34b1-4797-ba95-fe7eb941a5b4",
+    "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+    "provider": "cmrikyw6af9jfs107usf7vvsj",
+    "original": "Fard Ibrahim",
+    "label": "פארד איברהים",
+    "source": "https://www.sport5.co.il/Player/1634/53143/%D7%A4%D7%90%D7%A8%D7%93-%D7%90%D7%99%D7%91%D7%A8%D7%94%D7%99%D7%9D",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "00e21072-2d88-437f-a360-49200e252005",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmsba50ypl3u9kw0639v71mt4",
+    "original": "Tedros Demelash",
+    "label": "טדרוס דמלאש",
+    "source": "https://www.sport5.co.il/Player/197/53087/%D7%98%D7%93%D7%A8%D7%95%D7%A1-%D7%93%D7%9E%D7%9C%D7%90%D7%A9",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193686.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "149c220a-89b7-486f-92c7-f9e865e645fe",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8znjzeinflb07cjhd5ggm",
+    "original": "Stav Israeli",
+    "label": "סתיו ישראלי",
+    "source": "https://www.sport5.co.il/Player/197/43523/%D7%A1%D7%AA%D7%99%D7%95-%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193687.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "2243f1dc-c31a-4355-b9ca-8fe5683f6428",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zov7eivmlb075u0x7o8z",
+    "original": "Franck Rivollier",
+    "label": "פרנק ריבולייה",
+    "source": "https://www.sport5.co.il/Player/197/53086/%D7%A4%D7%A8%D7%A0%D7%A7-%D7%A8%D7%99%D7%91%D7%95%D7%9C%D7%99%D7%99%D7%94",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193678.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "24bce6c9-e318-42f6-94b3-9431cf051089",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmsfl184q7ottny07jj435m8j",
+    "original": "Moshe Meir",
+    "label": "משה מאיר",
+    "source": "https://www.sport5.co.il/Player/197/49302/%D7%9E%D7%A9%D7%94-%D7%9E%D7%90%D7%99%D7%A8",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193693.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "370c0ea1-9a14-4300-8c32-9ec7be16d6d0",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zkkyehtklb076ilrkvyq",
+    "original": "Omer Katz",
+    "label": "עומר כץ",
+    "source": "https://www.sport5.co.il/Player/197/23753/%D7%A2%D7%95%D7%9E%D7%A8-%D7%9B%D7%A5",
+    "image": "https://www.sport5.co.il/files/1/Black95x95/193681.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "3fb4637f-c3ab-42aa-9078-fe57e702c299",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zkl5ehtolb077u8e40r6",
+    "original": "Amit Mashiah",
+    "label": "עמית משיח",
+    "source": "https://www.sport5.co.il/Player/197/46308/%D7%A2%D7%9E%D7%99%D7%AA-%D7%9E%D7%A9%D7%99%D7%97",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193682.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "580585d0-7171-4d01-86b0-407165188960",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmr49znh600knp407nd15qjzc",
+    "original": "Edmond Asante",
+    "label": "אדמונד אסנטה",
+    "source": "https://www.sport5.co.il/Player/197/53315/%D7%90%D7%93%D7%9E%D7%95%D7%A0%D7%93-%D7%90%D7%A1%D7%A0%D7%98%D7%94",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193694.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "650d8854-b8b4-44d5-b147-34afe28138f1",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmr7beecz0uu6rx06ptvfmt8s",
+    "original": "Diego Arroyo",
+    "label": "דייגו ארויו",
+    "source": "https://www.sport5.co.il/Player/197/53575/%D7%93%D7%99%D7%99%D7%92%D7%95-%D7%90%D7%A8%D7%95%D7%99%D7%95",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "6655925d-35ee-44ed-99a2-ef4da352b310",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zk73ehmglb07ca3z0ygh",
+    "original": "Avishay Cohen",
+    "label": "אבישי כהן",
+    "source": "https://www.sport5.co.il/Player/197/11025/%D7%90%D7%91%D7%99%D7%A9%D7%99-%D7%9B%D7%94%D7%9F",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193676.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "6a04c699-0bb9-4e75-af65-9e6a2f3b49b3",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zkjqeht2lb07bbjlvld6",
+    "original": "Cle",
+    "label": "קליי",
+    "source": "https://www.sport5.co.il/Player/197/50025/-%D7%A7%D7%9C%D7%99%D7%99",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193697.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "8ad80f8d-b831-42ee-a3f6-9d73d6a93cda",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zkjyeht8lb0748lsuw59",
+    "original": "Omri Cohen",
+    "label": "עמרי כהן",
+    "source": "https://www.sport5.co.il/Player/197/53660/%D7%A2%D7%9E%D7%A8%D7%99-%D7%9B%D7%94%D7%9F",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "8d0b67c0-2a15-4123-aeda-9e33b343aa84",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zkieehsalb07q3ho4qhp",
+    "original": "Ido Tassa",
+    "label": "עידו טסה",
+    "source": "https://www.sport5.co.il/Player/197/50033/%D7%A2%D7%99%D7%93%D7%95-%D7%98%D7%A1%D7%94",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193690.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "a5664faf-efbb-4138-b573-ddd589c0b367",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmsba50zdl3ufkw06gfxwjjvb",
+    "original": "Aviad Hakiki",
+    "label": "אביעד חקיקי",
+    "source": "https://www.sport5.co.il/Player/197/54975/%D7%90%D7%91%D7%99%D7%A2%D7%93-%D7%97%D7%A7%D7%99%D7%A7%D7%99",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "a762a09d-086e-4d2b-b219-eaf6d8133445",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmsba50vul3tqkw06potbtxua",
+    "original": "Zohar Grinberg",
+    "label": "זוהר גרינברג",
+    "source": "https://www.sport5.co.il/Player/197/52689/%D7%96%D7%95%D7%94%D7%A8-%D7%92%D7%A8%D7%99%D7%A0%D7%91%D7%A8%D7%92",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "ab4bc46b-d08c-42cd-af21-6a62a86f62fd",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zkjfehswlb07ev6uwe9f",
+    "original": "Roee David",
+    "label": "רועי דוד",
+    "source": "https://www.sport5.co.il/Player/197/50028/%D7%A8%D7%95%D7%A2%D7%99-%D7%93%D7%95%D7%93",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193679.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "b674571f-5a14-43fa-8d76-66570cc1af9e",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zkicehs8lb07jhfaj1k1",
+    "original": "Harel Shalom",
+    "label": "הראל שלום",
+    "source": "https://www.sport5.co.il/Player/197/23981/%D7%94%D7%A8%D7%90%D7%9C-%D7%A9%D7%9C%D7%95%D7%9D",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193696.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "d29eec30-8e12-470a-a87a-63d7db198a85",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zk4rehl8lb07j8mhp54v",
+    "original": "Karim Kimvuidi",
+    "label": "כרים קימוואידי",
+    "source": "https://www.sport5.co.il/Player/197/50150/%D7%9B%D7%A8%D7%99%D7%9D-%D7%A7%D7%99%D7%9E%D7%95%D7%95%D7%90%D7%99%D7%93%D7%99",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193692.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "e06109eb-4a27-4fa8-9249-a95e1c09b11a",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zkisehsilb07gf255ipb",
+    "original": "Boni Amian",
+    "label": "בוני אמיאן",
+    "source": "https://www.sport5.co.il/Player/197/50030/%D7%91%D7%95%D7%A0%D7%99-%D7%90%D7%9E%D7%99%D7%90%D7%9F",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193677.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "e26fcb32-6d2a-4b8f-95b9-38488460f868",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zkj8ehsslb07y9hyrncx",
+    "original": "Noam Cohen",
+    "label": "נועם כהן (קשר)",
+    "source": "https://www.sport5.co.il/Player/197/51946/%D7%A0%D7%95%D7%A2%D7%9D-%D7%9B%D7%94%D7%9F-(%D7%A7%D7%A9%D7%A8)",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193689.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "e925637c-b5a4-4ca4-8516-3edb868ccbba",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zkhmehs0lb07v6tf4a1f",
+    "original": "Guy Badash",
+    "label": "גיא בדש",
+    "source": "https://www.sport5.co.il/Player/197/11632/%D7%92%D7%99%D7%90-%D7%91%D7%93%D7%A9",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193695.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "ebddaff3-e1b4-437f-a53b-453e92d6d5c4",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri8zkilehselb074usaazh8",
+    "original": "Tomer Altman",
+    "label": "תומר אלטמן",
+    "source": "https://www.sport5.co.il/Player/197/24083/%D7%AA%D7%95%D7%9E%D7%A8-%D7%90%D7%9C%D7%98%D7%9E%D7%9F",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193685.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "f4d14d2d-2b94-4597-92be-6dcbd7cd0d27",
+    "club": "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c",
+    "provider": "cmri0h9w2c0gtlb07xboze53d",
+    "original": "Yazen Nassar",
+    "label": "יזן נסאר",
+    "source": "https://www.sport5.co.il/Player/197/23857/%D7%99%D7%96%D7%9F-%D7%A0%D7%A1%D7%90%D7%A8",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193684.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "06969d10-c172-4b4c-a842-9ab39877c9d3",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zkgzehrmlb077zeooojp",
+    "original": "Omer Agvadish",
+    "label": "עומר אגבדיש",
+    "source": "https://www.sport5.co.il/Player/9749/41538/%D7%A2%D7%95%D7%9E%D7%A8-%D7%90%D7%92%D7%91%D7%93%D7%99%D7%A9",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "0acce65f-3fe6-46c9-a251-83f062c87e89",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zki7ehs6lb07wmx7y6ip",
+    "original": "Yonatan Laish",
+    "label": "יונתן לייש",
+    "source": "https://www.sport5.co.il/Player/9749/47756/%D7%99%D7%95%D7%A0%D7%AA%D7%9F-%D7%9C%D7%99%D7%A9",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193710.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "0c0f6875-ac85-411e-b0d2-b75bd04aa85e",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zkhnehs2lb0720vhx8v6",
+    "original": "Israel Dappa",
+    "label": "ישראל דאפה",
+    "source": "https://www.sport5.co.il/Player/9749/50021/%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%93%D7%90%D7%A4%D7%94",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193705.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "0e840927-511b-4bb7-a2c5-b7076cad12c4",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zkh0ehrolb07gcztf46c",
+    "original": "Ilay Madmon",
+    "label": "איליי מדמון",
+    "source": "https://www.sport5.co.il/Player/9749/37978/%D7%90%D7%99%D7%9C%D7%99%D7%99-%D7%9E%D7%93%D7%9E%D7%95%D7%9F",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193723.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "2381086f-2d92-457a-b36b-ff3b11a65985",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zkkaehtelb07kylksd7q",
+    "original": "Yanai Distelfeld",
+    "label": "ינאי דיסטלפלד",
+    "source": "https://www.sport5.co.il/Player/9749/47757/%D7%99%D7%A0%D7%90%D7%99-%D7%93%D7%99%D7%A1%D7%98%D7%9C%D7%A4%D7%9C%D7%93",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "3bca3792-9c5e-4c20-a7af-7d729b0b7745",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zkj2ehsolb07sm0ypgea",
+    "original": "Ofek Nadir",
+    "label": "אופק נדיר",
+    "source": "https://www.sport5.co.il/Player/9749/32810/%D7%90%D7%95%D7%A4%D7%A7-%D7%A0%D7%93%D7%99%D7%A8",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193718.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "3c309efd-4d94-4d0f-af75-42106bd76e0e",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zjzbehiklb07iymjqs35",
+    "original": "Vitalie Damascan",
+    "label": "ויטלייה דאמאשקאן",
+    "source": "https://www.sport5.co.il/Player/9749/40496/%D7%95%D7%99%D7%98%D7%9C%D7%99-%D7%93%D7%9E%D7%A9%D7%A7%D7%90%D7%9F",
+    "image": "https://www.sport5.co.il/files/4/Black95x95/193704.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "4aa09f7c-aa6e-48fc-b7b5-ea8acc42c46f",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zkgmehrglb07ym8tgzdm",
+    "original": "Ben Gordin",
+    "label": "בן גורדין",
+    "source": "https://www.sport5.co.il/Player/9749/47721/%D7%91%D7%9F-%D7%92%D7%95%D7%A8%D7%93%D7%99%D7%9F",
+    "image": "https://www.sport5.co.il/files/0/Black95x95/193700.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "4f937b20-3b0d-40a4-81e6-13e53e2524e8",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cms1b5kltam4ikw065h02z86o",
+    "original": "Abdulsalam Sani",
+    "label": "עבדולסלאם סאני",
+    "source": "https://www.sport5.co.il/Player/9749/53140/%D7%A2%D7%91%D7%93%D7%95%D7%9C%D7%A1%D7%9C%D7%90%D7%9D-%D7%A1%D7%90%D7%A0%D7%99",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "6566fe49-787e-47e8-855a-db13226aabd9",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zjz3ehiglb070krnuupa",
+    "original": "Christ Tiehi",
+    "label": "כריסט טיהי",
+    "source": "https://www.sport5.co.il/Player/9749/52130/%D7%9B%D7%A8%D7%99%D7%A1%D7%98-%D7%98%D7%99%D7%94%D7%99",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "6ea1288b-0f4f-46d7-a1f0-664dd30688f9",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zk29ehk0lb0722gtf0br",
+    "original": "Omer Abuhav",
+    "label": "עומר אבוהב",
+    "source": "https://www.sport5.co.il/Player/9749/47921/%D7%A2%D7%95%D7%9E%D7%A8-%D7%90%D7%91%D7%95%D7%94%D7%91",
+    "image": null,
+    "pos": "Midfielders"
+  },
+  {
+    "id": "6eaac227-a02b-4584-b79b-c3c954a79eef",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zkg9ehr8lb07a7aodk8j",
+    "original": "On Mizrahi Li",
+    "label": "לי און מזרחי",
+    "source": "https://www.sport5.co.il/Player/9749/37840/%D7%9C%D7%99%D7%90%D7%95%D7%9F-%D7%9E%D7%96%D7%A8%D7%97%D7%99",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193709.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "7380527f-29fe-4ca5-9c7f-0068aef2b623",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmr7fqmwb37k4rx063axi4v2r",
+    "original": "Ohad Almagor",
+    "label": "אוהד אלמגור",
+    "source": "https://www.sport5.co.il/Player/9749/47229/%D7%90%D7%95%D7%94%D7%93-%D7%90%D7%9C%D7%9E%D7%92%D7%95%D7%A8",
+    "image": "https://www.sport5.co.il/files/3/Black95x95/193703.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "81cb4a36-aae7-4ccd-b11b-8ade2de0eeec",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmr7fqmyp37lcrx06v3n9h6se",
+    "original": "Noam Malmud",
+    "label": "נועם מלמוד",
+    "source": "https://www.sport5.co.il/Player/9749/41533/%D7%A0%D7%95%D7%A2%D7%9D-%D7%9E%D7%9C%D7%9E%D7%95%D7%93",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193715.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "820da18a-2238-458e-acb1-df9c711f7457",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zkipehsglb07dgsv4375",
+    "original": "Andrew Idoko",
+    "label": "אנדרו אידוקו",
+    "source": "https://www.sport5.co.il/Player/9749/48662/%D7%90%D7%A0%D7%93%D7%A8%D7%95-%D7%90%D7%99%D7%93%D7%95%D7%A7%D7%95",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193698.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "9e5333d4-9620-4f8e-b113-223e0ed68793",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmr7dja7w1im2rx0601dd3tzv",
+    "original": "Sharani Zuberu",
+    "label": "שראני זוברו",
+    "source": "https://www.sport5.co.il/Player/9749/46212/%D7%A9%D7%A8%D7%90%D7%A0%D7%99-%D7%96%D7%95%D7%91%D7%A8%D7%95",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "aabeb337-bbfd-4d47-98f0-bda7cd484de6",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zkhiehrylb075mz03gsz",
+    "original": "Tamir Haimovich",
+    "label": "תמיר חיימוביץ׳",
+    "source": "https://www.sport5.co.il/Player/9749/49962/%D7%AA%D7%9E%D7%99%D7%A8-%D7%97%D7%99%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5%27",
+    "image": "https://www.sport5.co.il/files/6/Black95x95/193716.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "b1137fb3-c6a2-4947-bde8-09cdf239223b",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cms1b5k3xam3akw062b1358il",
+    "original": "Guy Bar",
+    "label": "גיא בר",
+    "source": "https://www.sport5.co.il/Player/9749/53231/%D7%92%D7%99%D7%90-%D7%91%D7%A8",
+    "image": "https://www.sport5.co.il/files/7/Black95x95/193707.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "b2bef1c1-6e1a-4b84-bd44-ceca41f47674",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zkgrehrilb07g28ychn6",
+    "original": "Nadav Zamir",
+    "label": "נדב זמיר",
+    "source": "https://www.sport5.co.il/Player/9749/38242/%D7%A0%D7%93%D7%91-%D7%96%D7%9E%D7%99%D7%A8",
+    "image": "https://www.sport5.co.il/files/8/Black95x95/193708.png",
+    "pos": "Goalkeepers"
+  },
+  {
+    "id": "b2d035ca-7b79-4800-8f78-8bace6abc471",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cms1b5k45am3ckw0679xzohgq",
+    "original": "Sharab Melman Hilay",
+    "label": "הילאי מלמן",
+    "source": "https://www.sport5.co.il/Player/9749/53141/%D7%94%D7%99%D7%9C%D7%90%D7%99-%D7%9E%D7%9C%D7%9E%D7%9F",
+    "image": null,
+    "pos": "Defenders"
+  },
+  {
+    "id": "b40c0279-1ec5-47c9-9157-9a6fa4df05b4",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zki5ehs4lb073qvb61kg",
+    "original": "Mohamed Diab",
+    "label": "מוחמד דיאב",
+    "source": "https://www.sport5.co.il/Player/9749/52011/%D7%9E%D7%95%D7%97%D7%9E%D7%93-%D7%93%D7%99%D7%90%D7%91",
+    "image": null,
+    "pos": "Forwards"
+  },
+  {
+    "id": "c4a2faa3-4245-4174-b4af-ca7a5f83f45c",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zkjseht4lb07sve0azcc",
+    "original": "Nadim Warsana",
+    "label": "נדים וראסנה",
+    "source": "https://www.sport5.co.il/Player/9749/49117/%D7%A0%D7%93%D7%99%D7%9D-%D7%95%D7%A8%D7%90%D7%A1%D7%A0%D7%94",
+    "image": "https://www.sport5.co.il/files/2/Black95x95/193712.png",
+    "pos": "Forwards"
+  },
+  {
+    "id": "c8df3602-6309-4afe-a0cf-d535d73a0258",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmr7fpugn2x6prx06qich0c9d",
+    "original": "Ayano Farada",
+    "label": "איינהו פרדה",
+    "source": "https://www.sport5.co.il/Player/9749/37783/%D7%90%D7%99%D7%99%D7%A0%D7%94%D7%95-%D7%A4%D7%A8%D7%93%D7%94",
+    "image": "https://www.sport5.co.il/files/9/Black95x95/193699.png",
+    "pos": "Midfielders"
+  },
+  {
+    "id": "ce08730c-1489-43aa-bfa7-1e0928380ef3",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cmri8zklgehtulb07y1do4x1v",
+    "original": "Idan Cohen",
+    "label": "עידן כהן",
+    "source": "https://www.sport5.co.il/Player/9749/50026/%D7%A2%D7%99%D7%93%D7%9F-%D7%9B%D7%94%D7%9F",
+    "image": "https://www.sport5.co.il/files/5/Black95x95/193725.png",
+    "pos": "Defenders"
+  },
+  {
+    "id": "d153e753-eb29-4668-bce2-90d7d60ce90b",
+    "club": "f701485c-8049-4c07-9c60-48027d8c401c",
+    "provider": "cms1b5k5yam3ekw066ol62miw",
+    "original": "Nati Shafrau",
+    "label": "נתי שפראו",
+    "source": "https://www.sport5.co.il/Player/9749/50022/%D7%A0%D7%AA%D7%99-%D7%A9%D7%A4%D7%A8%D7%90%D7%95",
+    "image": null,
+    "pos": "Midfielders"
+  }
+]

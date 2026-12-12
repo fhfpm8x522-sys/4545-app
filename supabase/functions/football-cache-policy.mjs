@@ -1,6 +1,13 @@
 export function providerCacheUsable(cached,ttl,now=Date.now()){
  if(!cached||Date.parse(cached.expires_at)<=now||!Number.isFinite(Date.parse(cached.expires_at)))return false;
- if(cached.payload?._4545_denied)return true;
+ if(cached.payload?._4545_denied){
+  // A missing lineup before kickoff can become available shortly afterwards.
+  // Respect long permission-denial caches, but never hide a later lineup for
+  // a whole day because an older writer stored a 24-hour 404 expiry.
+  if(Number(cached.payload._4545_denied)!==404)return true;
+  const missingAge=now-Date.parse(cached.updated_at);
+  return Number.isFinite(missingAge)&&missingAge>=0&&missingAge<15*60000;
+ }
  const age=now-Date.parse(cached.updated_at);return Number.isFinite(age)&&age>=0&&age<=ttl*1000;
 }
 export function matchProviderTtl(match,kind='fixture',now=Date.now()){
