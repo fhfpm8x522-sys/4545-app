@@ -1,0 +1,37 @@
+name: iPhone simulator
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ios/**', '.github/workflows/ios.yml']
+permissions:
+  contents: read
+jobs:
+  simulator:
+    runs-on: macos-26
+    timeout-minutes: 18
+    defaults:
+      run:
+        working-directory: ios
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Generate project
+        run: |
+          xcodebuild -version
+          command -v xcodegen || brew install xcodegen
+          xcodegen generate
+      - name: Build app and extension
+        run: |
+          set -o pipefail
+          xcodebuild -quiet -scheme Fan4545 -project Fan4545.xcodeproj -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build.log || { grep 'error:' build.log | head -10 | sed 's/^/::error::/'; exit 1; }
+          cd build/Build/Products/Debug-iphonesimulator
+          test -f Fan4545.app/PlugIns/FanWidgets.appex/FanWidgets
+          ditto -c -k --keepParent Fan4545.app Fan4545-simulator.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Fan4545-simulator-only
+          path: ios/build/Build/Products/Debug-iphonesimulator/Fan4545-simulator.zip
+          if-no-files-found: error
+          retention-days: 7

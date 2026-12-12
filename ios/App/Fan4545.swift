@@ -57,7 +57,7 @@ final class ClubController: UIViewController, WKNavigationDelegate, WKUIDelegate
             return
         }
         let local = url.scheme == "https" && url.host == start.host && url.port == nil &&
-            url.standardized.path.hasPrefix("/4545-app/")
+            (url.standardized.path == "/4545-app" || url.standardized.path.hasPrefix("/4545-app/"))
         if local && action.targetFrame != nil { decisionHandler(.allow); return }
         decisionHandler(.cancel)
         if local { webView.load(action.request) }
