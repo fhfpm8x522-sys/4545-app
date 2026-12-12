@@ -63,6 +63,8 @@ struct FanView: View {
 }
 struct FanWidget: Widget {
     let kind: FanKind
+    init() { kind = .next }
+    init(kind: FanKind) { self.kind = kind }
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "4545." + kind.rawValue, provider: FanProvider()) { entry in
             FanView(entry: entry, kind: kind)

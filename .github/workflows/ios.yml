@@ -17,6 +17,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          sparse-checkout: ios
       - name: Generate project
         run: |
           xcodebuild -version
@@ -29,6 +30,8 @@ jobs:
           cd build/Build/Products/Debug-iphonesimulator
           test -f Fan4545.app/PlugIns/FanWidgets.appex/FanWidgets
           ditto -c -k --keepParent Fan4545.app Fan4545-simulator.zip
+      - name: Verify welcome screen on iPhone
+        run: bash smoke.sh
       - uses: actions/upload-artifact@v4
         with:
           name: Fan4545-simulator-only

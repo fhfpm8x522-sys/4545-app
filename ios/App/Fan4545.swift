@@ -42,7 +42,26 @@ final class ClubController: UIViewController, WKNavigationDelegate, WKUIDelegate
             progress.centerYAnchor.constraint(equalTo: view.centerYAnchor)
         ])
         openHome()
+        #if DEBUG && targetEnvironment(simulator)
+        if ProcessInfo.processInfo.arguments.contains("--verify-welcome") {
+            verifyWelcome()
+        }
+        #endif
     }
+
+    #if DEBUG && targetEnvironment(simulator)
+    private func verifyWelcome() {
+        let check = "location.pathname.endsWith('/auth') && document.body.innerText.includes('התחברות') && !!document.querySelector('button')"
+        browser.evaluateJavaScript(check) { [weak self] result, _ in
+            if result as? Bool == true {
+                let marker = URL.documentsDirectory.appending(path: "welcome.ready")
+                try? Data().write(to: marker)
+            } else {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1) { [weak self] in self?.verifyWelcome() }
+            }
+        }
+    }
+    #endif
 
     private func openHome() {
         progress.startAnimating()
