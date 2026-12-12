@@ -20,7 +20,7 @@ function createSupabaseFetch(supabaseKey: string): typeof fetch {
   };
 }
 
-function createSupabaseClient() {
+function createSupabaseClient(temporary = false) {
   const env = import.meta.env as Record<string, string | undefined>;
   const SUPABASE_URL = env["VITE_SUPABASE_URL"];
   const SUPABASE_PUBLISHABLE_KEY =
@@ -38,14 +38,15 @@ function createSupabaseClient() {
   return createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
     global: { fetch: createSupabaseFetch(SUPABASE_PUBLISHABLE_KEY) },
     auth: {
-      storage: brokeredPreviewStorage(),
-      persistSession: true,
+      storage: temporary ? undefined : brokeredPreviewStorage(),
+      persistSession: !temporary,
+      ...(temporary ? { storageKey: "fan-pkce" } : {}),
       // Static Pages receives the session in a URL fragment (never sent to the
       // host). Email links can be opened in a different browser; server builds
       // retain PKCE. Custom TokenHash templates use verifyOtp on confirm-email.
-      flowType: import.meta.env.VITE_STATIC_PAGES === "true" ? "implicit" : "pkce",
-      autoRefreshToken: true,
-      detectSessionInUrl: true,
+      flowType: !temporary && import.meta.env.VITE_STATIC_PAGES === "true" ? "implicit" : "pkce",
+      autoRefreshToken: !temporary,
+      detectSessionInUrl: !temporary,
     },
   });
 }
@@ -57,3 +58,5 @@ export const supabase = new Proxy({} as ReturnType<typeof createSupabaseClient>,
     return Reflect.get(_supabase, prop, receiver);
   },
 });
+
+export const temporaryLoginAuth = () => createSupabaseClient(true).auth;

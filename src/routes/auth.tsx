@@ -3,7 +3,8 @@ import {userError} from "@/lib/user-errors.mjs";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useEffect, useState, useId } from "react";
 import { toast } from "sonner";
-import { supabase } from "@/integrations/supabase/client";
+import { loginWithProvider, type LoginHandler } from "@/lib/oauth-login.mjs";
+import { supabase, temporaryLoginAuth } from "@/integrations/supabase/client";
 import { useSession } from "@/lib/session";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -42,11 +43,11 @@ function AuthPage() {
   async function oauth(provider: "google" | "apple") {
     setBusy(true);
     try {
-    const { error } = await supabase.auth.signInWithOAuth({
-      provider,
-      options: { redirectTo: appRedirectUrl(window.location.origin, import.meta.env.BASE_URL) },
-    });
-    if (error) throw error;
+      const handler = (window as Window & {
+        webkit?: { messageHandlers?: { fanLogin?: LoginHandler } };
+      }).webkit?.messageHandlers?.fanLogin;
+      await loginWithProvider(provider, appRedirectUrl(window.location.origin, import.meta.env.BASE_URL),
+        supabase.auth, handler, temporaryLoginAuth);
     } catch(error) {toast.error(userError(error,"לא ניתן להתחבר דרך הספק כרגע. אפשר להתחבר באימייל.",'auth'));}
     finally {setBusy(false);}
   }
