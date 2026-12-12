@@ -1595,8 +1595,8 @@
   {
     "id": "30a0914e-642b-4c2b-80af-f5454aadb95f",
     "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
-    "shirt": "29",
-    "source": "https://www.365scores.com/he/football/team/maccabi-haifa-562/squad",
+    "shirt": "17",
+    "source": "https://www.mhaifafc.com/players",
     "before": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
     "provider": "cmri8zjnrehcqlb07dhld2hyz"
   },
@@ -1689,9 +1689,12 @@
     "id": "d63fa5a3-a72d-4bcc-9682-c34e8da2f399",
     "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
     "label": "ארד גייסט",
-    "source": "https://en.mhaifafc.com/players",
+    "source": "https://www.mhaifafc.com/players",
     "before": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
-    "provider": "cmsvbmnkee9yrpg07zau02zd9"
+    "provider": "cmsvbmnkee9yrpg07zau02zd9",
+    "shirt": "39",
+    "image": "https://mhfc-content-bucket-prod.s3.eu-central-1.amazonaws.com/_508612db40.png",
+    "credit": "מכבי חיפה"
   },
   {
     "id": "d965ec44-c8f9-4e18-b7c9-2870a2b9a279",
@@ -1725,9 +1728,11 @@
     "pos": "Defenders",
     "new": true,
     "shirt": "2",
-    "source": "https://www.football.org.il/leagues/games/game/?game_id=1120648",
+    "source": "https://www.mhaifafc.com/players",
     "before": null,
-    "provider": null
+    "provider": null,
+    "image": "https://mhfc-content-bucket-prod.s3.eu-central-1.amazonaws.com/_8ffb370231.png",
+    "credit": "מכבי חיפה"
   },
   {
     "id": "d1819ddd-f5cf-5124-9bfa-41db0d35bbdf",
@@ -1735,9 +1740,12 @@
     "label": "עמית ארזי",
     "pos": "Midfielders",
     "new": true,
-    "source": "https://www.football.org.il/players/player/?player_id=155441&season_id=28",
+    "source": "https://www.mhaifafc.com/players",
     "before": null,
-    "provider": null
+    "provider": null,
+    "shirt": "31",
+    "image": "https://mhfc-content-bucket-prod.s3.eu-central-1.amazonaws.com/_e8ad928645.png",
+    "credit": "מכבי חיפה"
   },
   {
     "id": "18617d9d-90e8-4e6b-b9bd-65326994211d",
@@ -2970,5 +2978,13 @@
     "new": true,
     "pos": "Midfielders",
     "source": "https://www.sport5.co.il/Player/192/48824/%D7%A8%D7%95%D7%A2%D7%99-%D7%9E%D7%92%D7%95%D7%A8"
+  },
+  {
+    "id": "f35a925c-7af2-4e0c-876b-4db3670d1e90",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "before": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "cmri8zjpeehdqlb07pawp0pv3",
+    "shirt": "22",
+    "source": "https://www.mhaifafc.com/players"
   }
 ]

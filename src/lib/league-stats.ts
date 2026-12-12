@@ -1,3 +1,4 @@
+import { playerKey } from "./player-identity.mjs";
 import ranking from "./league-rankings.json";
 import appearances from "./league-appearances.json";
 export const leagueDate = ranking.date.split("-").reverse().join(".");
@@ -8,8 +9,11 @@ export function leagueLeaders(club: string, metric: "goals" | "assists") {
   return rows.filter((x) => x.value === best);
 }
 export function leagueStats(id: string, club: string | null) {
-  const rows = ranking.rows.filter((r) => r.club === club && r.id === id);
-  const apps = (appearances as Record<string, { club: string; count: number }>)[id];
+  const key = playerKey({ id });
+  const rows = ranking.rows.filter((r) => r.club === club && playerKey({ id: r.id }) === key);
+  const apps = Object.entries(appearances).find(
+    ([ref, data]) => data.club === club && playerKey({ id: ref }) === key,
+  )?.[1];
   return {
     goals: rows.find((r) => r.metric === "goals")?.value ?? null,
     assists: rows.find((r) => r.metric === "assists")?.value ?? null,

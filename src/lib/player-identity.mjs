@@ -1,5 +1,23 @@
 // Reviewed local IDs and the corresponding provider IDs. Never group by name alone.
 const identities = [
+  // Assaf Tzur, Hapoel Tel Aviv GK 22 — IFA match 1120644 / Sport5 17881
+  [
+    "ff6cefd8-a61f-48dd-928a-a92ceb75fc85",
+    "c623df73-f65d-4c1b-bca4-f4deb9613f36",
+    "cmri0h9twc0fplb07s3xa0ffb",
+    "cmtyvhu774shgpf07l962208v",
+    "3460693488",
+    "761889201",
+  ],
+  // Tamir Glazer, Hapoel Ramat Gan MF 24 — IFA match 1121224 / Sport5 38167
+  [
+    "86d7d064-3138-4905-88f6-f16eb67f0793",
+    "5ecee9d2-8209-4e0e-9d97-d4db3e37ce0e",
+    "cmr7m5f5v5hddrx06k3fma41j",
+    "cmri8zouzeivhlb077998f82b",
+    "2441102800",
+    "520098203",
+  ],
   [
     "92c9940d-2fa0-4751-a3e3-aab2955ddbb0",
     "ca955aae-a4c5-471d-bd3c-6ef35bb297ff",
