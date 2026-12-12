@@ -23,7 +23,9 @@ final class ClubController: UIViewController, WKNavigationDelegate, WKUIDelegate
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = .black
+        #if !TRIAL_BASIC
         browser.configuration.userContentController.addScriptMessageHandler(FanBridge(), contentWorld: .page, name: "fan4545")
+        #endif
         browser.configuration.userContentController.addScriptMessageHandler(FanLogin(), contentWorld: .page, name: "fanLogin")
         browser.navigationDelegate = self
         browser.uiDelegate = self

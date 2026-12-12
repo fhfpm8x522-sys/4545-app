@@ -1,0 +1,29 @@
+name: iPhone device trial
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/iphone-trial.yml','ios/trial.sh']
+permissions:
+  contents: read
+jobs:
+  device:
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: ios
+      - name: Generate and build unsigned device packages
+        working-directory: ios
+        run: |
+          command -v xcodegen || brew install xcodegen
+          bash trial.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Fan4545-iPhone-unsigned
+          path: ios/trial-output/*
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 7

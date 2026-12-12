@@ -1,0 +1,39 @@
+#!/bin/bash
+set -euo pipefail
+mkdir -p trial-output
+for variant in Basic Widgets; do
+  dir=$(mktemp -d)
+  cp -R App Widgets project.yml "$dir/"
+  (
+    cd "$dir"
+    if [ "$variant" = Basic ]; then
+      ruby -ryaml -e '
+        spec=YAML.load_file("project.yml")
+        app=spec.fetch("targets").fetch("Fan4545")
+        app.delete("entitlements")
+        app.delete("dependencies")
+        app["sources"]=[{"path"=>"App","excludes"=>["FanBridge.swift"]}]
+        app["settings"]["base"]["SWIFT_ACTIVE_COMPILATION_CONDITIONS"]="TRIAL_BASIC"
+        app["settings"]["base"].delete("INFOPLIST_KEY_NSSupportsLiveActivities")
+        app["info"]["properties"].delete("NSSupportsLiveActivities")
+        spec["targets"].delete("FanWidgets")
+        File.write("project.yml",YAML.dump(spec))'
+    fi
+    xcodegen generate
+    xcodebuild -quiet -scheme Fan4545 -project Fan4545.xcodeproj -configuration Release -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO ARCHS=arm64 build 2>&1 | tee build.log || { grep 'error:' build.log | head -10 | sed 's/^/::error::/'; exit 1; }
+    mkdir Payload
+    ditto build/Build/Products/Release-iphoneos/Fan4545.app Payload/Fan4545.app
+    app=Payload/Fan4545.app
+    test "$(plutil -extract CFBundleIdentifier raw "$app/Info.plist")" = il.co.fan4545.app
+    test "$(plutil -extract CFBundleSupportedPlatforms.0 raw "$app/Info.plist")" = iPhoneOS
+    xcrun lipo -verify_arch arm64 "$app/Fan4545"
+    if [ "$variant" = Basic ]; then
+      test ! -e "$app/PlugIns/FanWidgets.appex"
+    else
+      test -f "$app/PlugIns/FanWidgets.appex/FanWidgets"
+    fi
+    /usr/bin/zip -qry "$OLDPWD/trial-output/4545-$variant.ipa" Payload
+  )
+done
+cd trial-output
+shasum -a 256 *.ipa > SHA256.txt
