@@ -24,6 +24,11 @@ for variant in Basic Widgets; do
     mkdir Payload
     ditto build/Build/Products/Release-iphoneos/Fan4545.app Payload/Fan4545.app
     app=Payload/Fan4545.app
+    # Keep trial display names alphanumeric for AltServer App ID registration.
+    plutil -replace CFBundleDisplayName -string Fan4545 "$app/Info.plist"
+    if [ "$variant" = Widgets ]; then
+      plutil -replace CFBundleDisplayName -string Fan4545Widgets "$app/PlugIns/FanWidgets.appex/Info.plist"
+    fi
     test "$(plutil -extract CFBundleIdentifier raw "$app/Info.plist")" = il.co.fan4545.app
     test "$(plutil -extract CFBundleSupportedPlatforms.0 raw "$app/Info.plist")" = iPhoneOS
     xcrun lipo "$app/Fan4545" -verify_arch arm64
