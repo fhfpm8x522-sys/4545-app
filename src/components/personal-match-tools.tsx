@@ -1,5 +1,5 @@
 import {userError} from '@/lib/user-errors.mjs';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { Link } from '@tanstack/react-router';
 import { toast } from 'sonner';
@@ -34,12 +34,21 @@ export function PersonalMatchTools({ match, profile, userId }: { match: Match; p
       supabase.from('fan_match_diary').select('watched_at').eq('user_id', userId!).eq('match_id', match.id).maybeSingle(),
     ]); if (alerts.error || diary.error) throw alerts.error || diary.error; return { alerts: alerts.data, diary: diary.data };
   } });
+  const [now,setNow] = useState(Date.now);
+  useEffect(() => {
+    const timer=setInterval(()=>setNow(Date.now()),15000);
+    return ()=>clearInterval(timer);
+  },[]);
   const prefs = profile?.notification_prefs as Record<string, unknown> | null;
   const followsClub = !!profile?.favorite_club_id && [match.home_club_id, match.away_club_id].includes(profile.favorite_club_id);
   const enabled = data?.alerts?.enabled ?? (followsClub && prefs?.['selected_games_only'] !== true);
-  async function saveAlerts(patch: { enabled?: boolean; reminder_hour?: boolean }) {
-    if (!userId || busy) return; setBusy(true);
-    try { const r = await supabase.from('fan_match_alerts').upsert({ user_id: userId, match_id: match.id, enabled, reminder_hour: data?.alerts?.reminder_hour ?? false, ...patch, updated_at: new Date().toISOString() }); if (r.error) throw r.error; await qc.invalidateQueries({ queryKey: ['match-tools', match.id] }); toast.success('העדפות המשחק נשמרו'); }
+  async function saveAlerts(patch: { enabled?: boolean; reminder_hour?: boolean; reminder_lineup?: boolean }) {
+    if (!userId || busy || !data) return;
+    if ((patch.reminder_lineup || patch.reminder_hour) && Date.parse(match.kickoff) <= Date.now() + (patch.reminder_lineup ? 135 : 60)*60000) {
+      setNow(Date.now()); toast.error('מועד התזכורת כבר עבר'); return;
+    }
+    setBusy(true);
+    try { const r = await supabase.from('fan_match_alerts').upsert({ user_id: userId, match_id: match.id, enabled, reminder_lineup: data?.alerts?.reminder_lineup ?? false, reminder_hour: data?.alerts?.reminder_hour ?? false, ...patch, updated_at: new Date().toISOString() }); if (r.error) throw r.error; await qc.invalidateQueries({ queryKey: ['match-tools', match.id] }); toast.success('העדפות המשחק נשמרו'); }
     catch(error){ toast.error(userError(error,"העדפות המשחק לא נשמרו והסיבה המדויקת אינה זמינה. נסה שוב; הבחירות הקודמות נשמרות עד אישור השינוי.")); } finally { setBusy(false); }
   }
   async function watched() {
@@ -53,8 +62,10 @@ export function PersonalMatchTools({ match, profile, userId }: { match: Match; p
     <Button variant="ghost" onClick={()=>shareMatchCard(match,true).catch(error=>toast.error(userError(error,"תמונת המשחק לא נשמרה והסיבה המדויקת אינה זמינה. אפשר לנסות שיתוף או הורדה שוב.")))}>💾 שמור תמונת משחק</Button>
     {userId && <Button variant={data?.diary?.watched_at ? 'club' : 'ghost'} disabled={busy || !!error || !['live', 'finished'].includes(match.status)} onClick={watched}>{data?.diary?.watched_at ? 'נצפה ✓ — ביטול הסימון' : 'סמן שצפיתי במשחק'}</Button>}
   </div>{userId && !error && <div className="grid gap-2 text-sm sm:grid-cols-2">
-    <label className="flex items-center gap-2"><input type="checkbox" disabled={busy} checked={enabled} onChange={e => saveAlerts({ enabled: e.target.checked })} className="size-4 accent-[var(--club)]" />התראות למשחק הזה</label>
-    <label className="flex items-center gap-2"><input type="checkbox" disabled={busy || match.status !== 'scheduled' || Date.parse(match.kickoff) <= Date.now()} checked={data?.alerts?.reminder_hour ?? false} onChange={e => saveAlerts({ reminder_hour: e.target.checked })} className="size-4 accent-[var(--club)]" />תזכורת אישית שעה לפני</label>
+    <label className="flex items-center gap-2"><input type="checkbox" disabled={busy || !data} checked={enabled} onChange={e => saveAlerts({ enabled: e.target.checked })} className="size-4 accent-[var(--club)]" />התראות למשחק הזה</label>
+    <label className="flex items-center gap-2"><input type="checkbox" disabled={busy || !data || (!data.alerts?.reminder_hour && (match.status !== 'scheduled' || Date.parse(match.kickoff) <= now+60*60000))} checked={data?.alerts?.reminder_hour ?? false} onChange={e => saveAlerts({ reminder_hour: e.target.checked })} className="size-4 accent-[var(--club)]" />תזכורת אישית שעה לפני</label>
+    <label className="flex items-center gap-2"><input type="checkbox" disabled={busy || !data || (!data.alerts?.reminder_lineup && (match.status !== 'scheduled' || Date.parse(match.kickoff) <= now+135*60000))} checked={data?.alerts?.reminder_lineup ?? false} onChange={e => saveAlerts({ reminder_lineup: e.target.checked })} className="size-4 accent-[var(--club)]" />תזכורת כ־15 דקות לפני נעילת ההרכב</label>
+    <p className="text-xs text-muted-foreground">תזכורת אישית רק אם עדיין לא ניחשת וההרכב טרם פורסם. הנעילה שעתיים לפני המשחק.</p>
   </div>}{error && <p className="text-xs text-muted-foreground">לא ניתן לטעון את ההעדפות האישיות כרגע.</p>}
     <p className="text-[11px] text-muted-foreground">התזכורת נשמרת בהתראות האישיות; לקבלת Push יש להפעיל אותו ב״אני״. קובץ היומן כולל תזכורת, ושינוי שעת משחק דורש הוספה מחדש ליומן.</p>
     <Link to="/diary" className="inline-block text-xs font-bold text-club">היומן והאלבום הפרטי שלי ←</Link>
