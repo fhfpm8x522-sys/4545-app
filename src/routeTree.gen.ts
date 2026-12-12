@@ -22,6 +22,7 @@ import { Route as NewsRouteImport } from './routes/news'
 import { Route as OfflineRouteImport } from './routes/offline'
 import { Route as OnboardingRouteImport } from './routes/onboarding'
 import { Route as PlayersRouteImport } from './routes/players'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as StadiumsRouteImport } from './routes/stadiums'
 import { Route as AdminIndexRouteImport } from './routes/admin.index'
@@ -103,6 +104,11 @@ const OnboardingRoute = OnboardingRouteImport.update({
 const PlayersRoute = PlayersRouteImport.update({
   id: '/players',
   path: '/players',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ResetPasswordRoute = ResetPasswordRouteImport.update({
@@ -205,6 +211,7 @@ export interface FileRoutesByFullPath {
   '/offline': typeof OfflineRoute
   '/onboarding': typeof OnboardingRoute
   '/players': typeof PlayersRoute
+  '/privacy': typeof PrivacyRoute
   '/reset-password': typeof ResetPasswordRoute
   '/stadiums': typeof StadiumsRoute
   '/admin/clubs': typeof AdminClubsRoute
@@ -235,6 +242,7 @@ export interface FileRoutesByTo {
   '/offline': typeof OfflineRoute
   '/onboarding': typeof OnboardingRoute
   '/players': typeof PlayersRoute
+  '/privacy': typeof PrivacyRoute
   '/reset-password': typeof ResetPasswordRoute
   '/stadiums': typeof StadiumsRoute
   '/admin/clubs': typeof AdminClubsRoute
@@ -268,6 +276,7 @@ export interface FileRoutesById {
   '/offline': typeof OfflineRoute
   '/onboarding': typeof OnboardingRoute
   '/players': typeof PlayersRoute
+  '/privacy': typeof PrivacyRoute
   '/reset-password': typeof ResetPasswordRoute
   '/stadiums': typeof StadiumsRoute
   '/admin/clubs': typeof AdminClubsRoute
@@ -302,6 +311,7 @@ export interface FileRouteTypes {
     | '/offline'
     | '/onboarding'
     | '/players'
+    | '/privacy'
     | '/reset-password'
     | '/stadiums'
     | '/admin/clubs'
@@ -332,6 +342,7 @@ export interface FileRouteTypes {
     | '/offline'
     | '/onboarding'
     | '/players'
+    | '/privacy'
     | '/reset-password'
     | '/stadiums'
     | '/admin/clubs'
@@ -364,6 +375,7 @@ export interface FileRouteTypes {
     | '/offline'
     | '/onboarding'
     | '/players'
+    | '/privacy'
     | '/reset-password'
     | '/stadiums'
     | '/admin/clubs'
@@ -397,6 +409,7 @@ export interface RootRouteChildren {
   OfflineRoute: typeof OfflineRoute
   OnboardingRoute: typeof OnboardingRoute
   PlayersRoute: typeof PlayersRoute
+  PrivacyRoute: typeof PrivacyRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
   StadiumsRoute: typeof StadiumsRoute
   ArticleNewsIdRoute: typeof ArticleNewsIdRoute
@@ -497,6 +510,13 @@ declare module '@tanstack/react-router' {
       path: '/players'
       fullPath: '/players'
       preLoaderRoute: typeof PlayersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/reset-password': {
@@ -671,6 +691,7 @@ const rootRouteChildren: RootRouteChildren = {
   OfflineRoute: OfflineRoute,
   OnboardingRoute: OnboardingRoute,
   PlayersRoute: PlayersRoute,
+  PrivacyRoute: PrivacyRoute,
   ResetPasswordRoute: ResetPasswordRoute,
   StadiumsRoute: StadiumsRoute,
   ArticleNewsIdRoute: ArticleNewsIdRoute,

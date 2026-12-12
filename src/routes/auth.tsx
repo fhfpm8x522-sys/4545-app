@@ -1,6 +1,6 @@
 import { appRedirectUrl } from "@/lib/runtime-utils.mjs";
 import {userError} from "@/lib/user-errors.mjs";
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, useNavigate, Link } from "@tanstack/react-router";
 import { useEffect, useState, useId } from "react";
 import { toast } from "sonner";
 import { loginWithProvider, type LoginHandler } from "@/lib/oauth-login.mjs";
@@ -251,6 +251,7 @@ function AuthPage() {
           </form>}
         </div>
 
+      <Link to="/privacy" className="my-4 block text-center text-sm underline">פרטיות ומחיקת חשבון</Link>
         <p className="pb-4 text-center text-xs text-muted-foreground">
           חדשות. משחקים. הקבוצה. הקהל.
         </p>

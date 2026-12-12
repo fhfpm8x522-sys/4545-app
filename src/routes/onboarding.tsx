@@ -1,4 +1,4 @@
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, useNavigate, Link } from "@tanstack/react-router";
 import {userError} from "@/lib/user-errors.mjs";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useMemo, useState } from "react";
@@ -176,6 +176,7 @@ function Onboarding() {
         {step === "notifications" && <div className="space-y-5"><Header title="שלא תפספס כלום" sub="שערים, הרכבים, חדשות רשמיות והעברות — רק על הקבוצה שלך." /><ul className="panel space-y-3 p-5 text-sm"><li>⚽ שערים ותוצאות בזמן אמת</li><li>📰 חדשות רשמיות והעברות</li><li>🏟️ תזכורת לפני משחק</li></ul><Button variant="club" size="xl" disabled={busy} onClick={() => finish(true)}>הפעל התראות</Button><button className="w-full text-sm text-muted-foreground" disabled={busy} onClick={() => finish(false)}>אחר כך</button></div>}
 
         {step === "welcome" && <div className="flex flex-1 flex-col justify-center gap-4 text-center"><p className="display-title text-5xl text-club">ברוך הבא ליציע{displayName ? `, ${displayName}` : ""}.</p><p className="text-2xl font-bold">{selectedClub?.name_he}</p><p className="text-muted-foreground">חדשות. משחקים. הקבוצה. הקהל.</p><p className="text-lg font-semibold text-club">חיים את הקבוצה.</p><Button variant="club" size="xl" onClick={() => navigate({ to: "/" })}>יאללה, נכנסים</Button></div>}
+      <Link to="/privacy" className="my-4 block text-center text-sm underline">פרטיות ומחיקת חשבון</Link>
       </div>
     </div>
   );
