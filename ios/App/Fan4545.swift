@@ -24,6 +24,7 @@ final class ClubController: UIViewController, WKNavigationDelegate, WKUIDelegate
         super.viewDidLoad()
         view.backgroundColor = .black
         browser.configuration.userContentController.addScriptMessageHandler(FanBridge(), contentWorld: .page, name: "fan4545")
+        browser.configuration.userContentController.addScriptMessageHandler(FanLogin(), contentWorld: .page, name: "fanLogin")
         browser.navigationDelegate = self
         browser.uiDelegate = self
         browser.allowsBackForwardNavigationGestures = true

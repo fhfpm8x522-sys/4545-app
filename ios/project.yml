@@ -18,6 +18,15 @@ targets:
         com.apple.security.application-groups:
           - group.il.co.fan4545.app
     type: application
+    info:
+      path: Generated/App.plist
+      properties:
+        NSSupportsLiveActivities: true
+        CFBundleDisplayName: "45:45"
+        CFBundleURLTypes:
+          - CFBundleURLName: il.co.fan4545.app.login
+            CFBundleURLSchemes:
+              - il.co.fan4545.app
     platform: iOS
     sources:
       - App
