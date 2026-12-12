@@ -1,3 +1,5 @@
+import { recentForm } from "@/lib/form.mjs";
+import { clubSnapshot } from "@/lib/league-stats";
 import {userError} from '@/lib/user-errors.mjs';
 import { nextMatch } from "@/lib/runtime-utils.mjs";
 import { toast } from "sonner";
@@ -45,6 +47,22 @@ function Home() {
     },
   });
 
+  const results = useQuery({
+    queryKey: ["recent-form", clubId],
+    enabled: !!clubId,
+    refetchInterval: 60000,
+    queryFn: async () => {
+      const rows = await supabase.from("matches")
+        .select("home_club_id,away_club_id,status,home_score,away_score,kickoff")
+        .or(`home_club_id.eq.${clubId},away_club_id.eq.${clubId}`)
+        .eq("status","finished").not("home_score","is",null).not("away_score","is",null)
+        .lte("kickoff",new Date().toISOString()).order("kickoff",{ascending:false}).limit(5);
+      assertResults(rows);
+      return recentForm(rows.data ?? [], clubId!);
+    },
+  });
+  const standing = (clubId && clubSnapshot(clubId)) || data?.standing;
+  const badges = { "ת": ["תיקו","bg-amber-400"], "נ": ["ניצחון","bg-green-600"], "ה": ["הפסד","bg-rose-500"] };
   if (dataLoading || dataError) return <AppShell><QueryFeedback loading={dataLoading} error={dataError} retry={retryData} /></AppShell>;
   return <AppShell>
     {club && <div className="mb-4 flex items-center gap-3">
@@ -54,6 +72,18 @@ function Home() {
 
     <div className="space-y-4">
       {data?.next ? <NextMatchCard match={data.next} /> : <div className="panel club-gradient p-6 text-center text-sm text-muted-foreground">עוד לא פורסם המשחק הבא.</div>}
+      {club && standing && <section className="panel p-4" dir="rtl">
+        <h2 className="font-bold">{club.name_he} · מקום {standing.position ?? "—"} · {standing.points ?? "—"} נק׳</h2>
+        <div className="mt-1 text-xs text-muted-foreground">{standing.played ?? "—"} משחקי ליגה</div>
+        <div className="mt-3 border-t border-border pt-3 text-sm font-semibold">5 משחקים אחרונים</div>
+        {results.data?.length ? <ol dir="ltr" className="mt-2 flex justify-center gap-3">
+          {results.data.map((r,i)=><li key={i} className="text-center" aria-label={(i===0?"המשחק האחרון, ":"")+badges[r][0]}>
+            <span className={cn("grid size-9 place-items-center rounded-full text-lg font-black text-white",badges[r][1])}>{r}</span>
+            {i===0 && <span aria-hidden className="block leading-4 text-amber-400">←</span>}
+          </li>)}
+        </ol> : results.error ? <QueryFeedback error={results.error} retry={results.refetch} /> :
+          <p className="text-xs text-muted-foreground">{results.isLoading ? "טוען תוצאות…" : "אין עדיין תוצאות זמינות"}</p>}
+      </section>}
       {clubId && club && <SongWidget clubId={clubId} clubName={club.short_name_he || club.name_he} />}
 
       {data?.news[0] && <section className="panel p-5">
@@ -64,9 +94,7 @@ function Home() {
         </Link>
       </section>}
 
-      {data?.standing && <section className="grid grid-cols-4 gap-2">
-        {[["מיקום", data.standing.position ?? "—"], ["נקודות", data.standing.points ?? "—"], ["משחקים", data.standing.played ?? "—"], ["כושר", data.standing.form || "—"]].map(([label, value]) => <div key={String(label)} className="panel p-3 text-center"><div className="display-title text-xl">{value}</div><div className="text-[11px] text-muted-foreground">{label}</div></div>)}
-      </section>}
+
 
       <section>
         <div className="mb-2 flex items-center justify-between"><h2 className="font-bold">מה חדש בקבוצה?</h2><Link to="/news" className="text-xs text-club">לכל החדשות</Link></div>
