@@ -12,6 +12,11 @@ settings:
     CODE_SIGN_STYLE: Automatic
 targets:
   Fan4545:
+    entitlements:
+      path: Generated/Fan4545.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.il.co.fan4545.app
     type: application
     platform: iOS
     sources:
@@ -30,6 +35,11 @@ targets:
       - target: FanWidgets
         embed: true
   FanWidgets:
+    entitlements:
+      path: Generated/FanWidgets.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.il.co.fan4545.app
     type: app-extension
     platform: iOS
     sources:

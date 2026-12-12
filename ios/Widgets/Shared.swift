@@ -14,7 +14,8 @@ struct FanEntry: Codable, TimelineEntry {
 
     static let empty = FanEntry(date: .now, club: "45:45", rank: nil, points: nil, form: [], fixture: nil, kickoff: nil, line: nil)
     static var store: UserDefaults? {
-        guard let group = Bundle.main.object(forInfoDictionaryKey: "FanAppGroup") as? String,
+        let group = "group.il.co.fan4545.app"
+        guard
               FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: group) != nil else { return nil }
         return UserDefaults(suiteName: group)
     }

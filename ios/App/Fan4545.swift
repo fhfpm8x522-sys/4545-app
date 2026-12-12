@@ -23,6 +23,7 @@ final class ClubController: UIViewController, WKNavigationDelegate, WKUIDelegate
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = .black
+        browser.configuration.userContentController.addScriptMessageHandler(FanBridge(), contentWorld: .page, name: "fan4545")
         browser.navigationDelegate = self
         browser.uiDelegate = self
         browser.allowsBackForwardNavigationGestures = true

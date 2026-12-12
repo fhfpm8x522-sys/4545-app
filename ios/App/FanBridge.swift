@@ -1,0 +1,64 @@
+import WebKit
+import ActivityKit
+import WidgetKit
+
+private struct FeedMessage: Decodable {
+    let action: String
+    let clubID: String?
+    let entries: [FanEntry]?
+    let match: MatchAttributes?
+    let state: MatchAttributes.ContentState?
+}
+
+@MainActor
+final class FanBridge: NSObject, WKScriptMessageHandlerWithReply {
+    func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage,
+                               replyHandler: @escaping (Any?, String?) -> Void) {
+        guard message.frameInfo.isMainFrame, let url = message.frameInfo.request.url,
+              url.scheme == "https", url.host == "fhfpm8x522-sys.github.io", url.port == nil,
+              url.standardized.path.hasPrefix("/4545-app/"),
+              let json = message.body as? String, json.utf8.count < 64000 else {
+            replyHandler(nil, "Invalid source"); return
+        }
+        let decoder = JSONDecoder()
+        decoder.dateDecodingStrategy = .millisecondsSince1970
+        guard let feed = try? decoder.decode(FeedMessage.self, from: Data(json.utf8)),
+              let store = FanEntry.store else { replyHandler(nil, "Unavailable"); return }
+        Task { @MainActor in
+            do {
+                let key = "fan.club"
+                if feed.action == "clear" || feed.action == "select" {
+                    if feed.action == "clear" || store.string(forKey: key) != feed.clubID {
+                        store.set(feed.clubID, forKey: key)
+                        try FanEntry.publish([])
+                        for item in Activity<MatchAttributes>.activities {
+                            await item.end(nil, dismissalPolicy: .immediate)
+                        }
+                    }
+                } else {
+                    guard let id = feed.clubID, store.string(forKey: key) == id else {
+                        replyHandler(nil, "Club changed"); return
+                    }
+                    if let entries = feed.entries, feed.action == "widgets", entries.count <= 32 {
+                        try FanEntry.publish(entries)
+                    } else if feed.action == "stop" {
+                        for item in Activity<MatchAttributes>.activities {
+                            await item.end(nil, dismissalPolicy: .immediate)
+                        }
+                    } else if let match = feed.match, let state = feed.state {
+                        let active = Activity<MatchAttributes>.activities.contains { $0.attributes.matchID == match.matchID }
+                        if feed.action == "start" {
+                            guard ActivityAuthorizationInfo().areActivitiesEnabled else {
+                                replyHandler(nil, "Disabled"); return
+                            }
+                            try await MatchFeed.sync(match, state: state, finished: false)
+                        } else if active {
+                            try await MatchFeed.sync(match, state: state, finished: feed.action == "finish")
+                        }
+                    }
+                }
+                replyHandler(Activity<MatchAttributes>.activities.first?.attributes.matchID ?? "", nil)
+            } catch { replyHandler(nil, "Update failed") }
+        }
+    }
+}
