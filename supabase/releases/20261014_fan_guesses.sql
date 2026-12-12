@@ -27,7 +27,7 @@ begin
  select * into m from matches where id=p_match_id for update;
  if not found or m.status<>'scheduled' or m.kickoff<=now() then raise exception 'Predictions closed';end if;
  if p_kind='lineup' then
-  if now()>=m.kickoff-interval '1 hour' then raise exception 'Lineup predictions closed';end if;
+  if clock_timestamp()>=m.kickoff-interval '2 hours' then raise exception 'Lineup predictions closed';end if;
   if p_choice->>'side' not in ('home','away') or p_choice->>'side' is null or jsonb_typeof(p_choice->'players') is distinct from 'array' then raise exception 'Invalid lineup';end if;
   if jsonb_array_length(p_choice->'players')<>11 then raise exception 'Choose eleven unique players';end if;
   club:=case when p_choice->>'side'='home' then m.home_club_id else m.away_club_id end;

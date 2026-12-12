@@ -32,8 +32,8 @@ select public.settle_fan_guess_facts((select match_id from fan_test_context),' {
 do $$declare mid uuid:=(select match_id from fan_test_context);lineup jsonb;fixture text:='rollback-only-fan-guess-fixture';begin
  if (select points from public.fan_guesses where match_id=mid and kind='winner')<>10 or (select points from public.fan_guesses where match_id=mid and kind='exact_score')<>25 then raise exception 'Trusted settlement returned incorrect points';end if;
  perform set_config('request.jwt.claims',jsonb_build_object('sub',(select uid from fan_test_context),'role','authenticated')::text,true);
- update public.matches set kickoff=now()+interval '30 minutes' where id=mid;
- begin perform public.save_fan_guess(mid,'lineup','{}');raise exception 'Lineup within final hour accepted';exception when raise_exception then if sqlerrm<>'Lineup predictions closed' then raise;end if;end;
+ update public.matches set kickoff=now()+interval '2 hours' where id=mid;
+ begin perform public.save_fan_guess(mid,'lineup','{}');raise exception 'Lineup at two-hour deadline accepted';exception when raise_exception then if sqlerrm<>'Lineup predictions closed' then raise;end if;end;
  update public.matches set kickoff=now()+interval '4 hours',goal_fixture_id=fixture where id=mid;
  select jsonb_build_object('side','home','players',jsonb_agg(id)) into lineup from(select id from public.players where active and club_id=(select home_club_id from public.matches where id=mid) limit 11) p;
  insert into public.football_cache(cache_key,payload,expires_at,updated_at) values('/fixtures/'||fixture||'/lineups','{"home":{"startingLineups":[{"playerKey":"published"}]}}',now()+interval '1 hour',now());

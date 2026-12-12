@@ -1,3 +1,4 @@
+import { lineupOpen } from '@/lib/lineup-window.mjs';
 import {PlayerPhoto} from './player-photo';
 import {prepareRoster,rosterFilter} from '@/lib/roster';
 import {Formation} from './formation';
@@ -33,6 +34,14 @@ export function FanGuesses({ match, userId, favoriteClubId }: { match: Match; us
   useEffect(() => { const t = setInterval(() => setNow(Date.now()), 1000); return () => clearInterval(t); }, []);
   const kickoff = Date.parse(match.kickoff);
   const open = match.status === 'scheduled' && kickoff > now;
+  const lineupAllowed = open && lineupOpen(kickoff, now);
+  useEffect(() => {
+    if (!lineupAllowed && (active === 'lineup' || pending?.kind === 'lineup')) {
+      setPending(null);
+      setActive(null);
+      toast.info('ניחושי ההרכב נסגרו למשחק הזה');
+    }
+  }, [lineupAllowed, active, pending?.kind]);
   const clubs = [match.home_club_id, match.away_club_id].filter((id): id is string => !!id);
   const query = useQuery({ queryKey: ['fan-guesses', match.id, userId], enabled: !!userId, refetchInterval: 30000, queryFn: async () => {
     const [mine, facts, history, players] = await Promise.all([
@@ -67,6 +76,10 @@ export function FanGuesses({ match, userId, favoriteClubId }: { match: Match; us
   }
   async function save() {
     if (!pending || busy) return;
+    if (pending.kind === 'lineup' && (!open || !lineupOpen(kickoff, Date.now()))) {
+      setNow(Date.now());
+      return;
+    }
     setBusy(true);
     try {
       const r = await supabase.rpc('save_fan_guess', { p_match_id: match.id, p_kind: pending.kind, p_choice: pending.choice });
@@ -78,7 +91,7 @@ export function FanGuesses({ match, userId, favoriteClubId }: { match: Match; us
   }
   return <section className="panel overflow-hidden">
     <div className="bg-club/10 p-5"><div className="flex items-center justify-between"><h2 className="text-xl font-black">תחנת הניחושים ⚽</h2><span className="rounded-full bg-club px-3 py-1 text-xs font-bold text-club-foreground">נקודות אוהדים</span></div>
-      <p className="mt-2 text-xs text-muted-foreground">{open ? `הניחושים נסגרים בעוד ${countdown(kickoff - now)}` : 'הניחושים סגורים למשחק זה'} · תוצאות בזמן הרגיל, כולל תוספת זמן.</p>
+      <p className="mt-2 text-xs text-muted-foreground">{open ? `יתר הניחושים נסגרים בעוד ${countdown(kickoff - now)}` : 'הניחושים סגורים למשחק זה'} · תוצאות בזמן הרגיל, כולל תוספת זמן.</p>
       <div className="mt-4 grid grid-cols-3 gap-2 text-center">{[['נקודות במשחק', matchPoints], ['נקודות בכל המשחקים', history.reduce((n, g) => n + Number(g.points), 0)], ['ניחושים עם ניקוד', history.filter(g => Number(g.points) > 0).length]].map(([title, value]) => <div key={title} className="rounded-xl bg-background p-3"><strong className="block text-xl">{value}</strong><span className="text-[10px] text-muted-foreground">{title}</span></div>)}</div>
     </div>
     {!userId ? <p className="p-5 text-sm text-muted-foreground">התחבר כדי לשמור ניחושים ולראות את הדירוג שלך.</p> : <div className="p-4">
@@ -87,11 +100,11 @@ export function FanGuesses({ match, userId, favoriteClubId }: { match: Match; us
         <div className="grid gap-3 sm:grid-cols-2">{rules.map(([kind, title, points]) => {
           const guess = mine.get(kind);
           const lineupPublished = kind === 'lineup' && !!query.data?.facts?.[`lineup_${guess?.choice.side ?? 'home'}`];
-          const editable = open && (kind !== 'lineup' || (now < kickoff - 3600000 && !lineupPublished));
+          const editable = open && (kind !== 'lineup' || (lineupAllowed && !lineupPublished));
           return <div key={kind} className="rounded-xl border border-border p-4"><div className="flex justify-between gap-2"><h3 className="text-sm font-bold">{title}</h3><span className="shrink-0 text-xs text-club">עד {points} נק׳</span></div>
             <p className="my-3 min-h-5 text-xs text-muted-foreground">{guess ? label(guess.choice) : 'עדיין לא בחרת'}</p>
             {guess && <p className="mb-3 text-xs font-bold">{guess.points === null ? 'ממתין לנתוני ספק מאומתים' : `${guess.points} נקודות ✓`}</p>}
-            {kind === 'lineup' && <p className="mb-3 text-[10px] text-muted-foreground">2 נקודות לכל פותח נכון. נסגר שעה לפני המשחק או עם פרסום ההרכב.</p>}
+            {kind === 'lineup' && <p className="mb-3 text-[10px] text-muted-foreground">2 נקודות לכל פותח נכון. ניחוש ההרכב ננעל שעתיים לפני המשחק או עם פרסום ההרכב הרשמי, המוקדם מביניהם.</p>}
             {kind === 'first_scorer' && <p className="mb-3 text-[10px] text-muted-foreground">שערים עצמיים לא נספרים בשאלת הכובש.</p>}
             <Button className="w-full" variant="clubSoft" disabled={!editable} onClick={() => setActive(kind)}>{editable ? guess ? 'עדכון הבחירה' : 'בחירת ניחוש' : 'הבחירה נסגרה'}</Button>
           </div>;
