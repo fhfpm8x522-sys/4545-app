@@ -1,6 +1,6 @@
 # 45:45 iPhone prototype
 
-The initial target opens the production site in WKWebView. It requires network access on first launch. Only test with accounts intended for use on the live site. External authentication redirects and notifications are not integrated. The embedded widget extension still needs the App Group, data bridge and signing team for live club data. See Widgets/README.md.
+The initial target opens the production site in WKWebView. It requires network access on first launch. Only test with accounts intended for use on the live site. External authentication redirects and notifications are not integrated. The embedded widget extension uses the native data bridge and needs App Group registration and a signing team for live club data. See Widgets/README.md.
 
 On a Mac with Xcode and XcodeGen, run from ios:
 
