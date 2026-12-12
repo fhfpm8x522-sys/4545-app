@@ -41,12 +41,11 @@ struct FanView: View {
                 if !small { Text("5 משחקים אחרונים").font(.caption2) }
                 if entry.form.isEmpty { Text("אין תוצאות").font(.caption) }
                 HStack(spacing: 4) {
-                    ForEach(Array(entry.form.prefix(5).enumerated()), id: \.offset) { i, result in
+                    ForEach(Array(entry.form.prefix(5).enumerated()), id: \.offset) { _, result in
                         VStack(spacing: 0) {
                             Text(result).font(.caption.bold()).foregroundStyle(.white)
                                 .frame(width: small ? 17 : 21, height: small ? 17 : 21)
                                 .background(result == "נ" ? Color.green : result == "ת" ? Color.orange : Color.red, in: Circle())
-                            Text("←").font(.caption2).foregroundStyle(.orange).opacity(i == 0 ? 1 : 0)
                         }
                     }
                 }.environment(\.layoutDirection, .leftToRight)

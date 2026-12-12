@@ -10,7 +10,7 @@ self.addEventListener('fetch',event=>{
 });
 self.addEventListener('push',event=>{
  let data={title:'45:45',body:'עדכון חדש מהקבוצה שלך',url:self.registration.scope};try{data={...data,...event.data.json()};}catch{}
- event.waitUntil(self.registration.showNotification(data.title,{body:data.body,tag:data.tag||'4545',icon:new URL('icon.svg',self.registration.scope).href,data:{url:data.url}}));
+ event.waitUntil(self.registration.showNotification(data.title,{body:data.body,tag:data.tag||'4545',icon:new URL('stadium-4545-192.png',self.registration.scope).href,data:{url:data.url}}));
 });
 self.addEventListener('notificationclick',event=>{
  event.notification.close();let url=new URL(event.notification.data?.url||self.registration.scope,self.registration.scope);if(url.origin!==self.location.origin)url=new URL(self.registration.scope);

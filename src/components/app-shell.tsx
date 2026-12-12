@@ -47,7 +47,7 @@ export function AppShell({
   if (loading || !user || profileLoading) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-background">
-        <span className="display-title animate-pulse text-4xl text-club">45:45</span>
+        <img className="size-24 rounded-2xl animate-pulse" alt="45:45" src={import.meta.env.BASE_URL+"stadium-4545-192.png"} />
       </div>
     );
   }
@@ -59,8 +59,8 @@ export function AppShell({
       {showHeader && (
         <header className="sticky top-0 z-30 border-b border-border/70 bg-background/85 backdrop-blur-xl">
           <div className="mx-auto flex h-14 max-w-2xl items-center justify-between px-4">
-            <Link to="/" className="display-title text-2xl text-club">
-              45:45
+            <Link to="/" aria-label="45:45">
+              <img className="size-12 rounded-xl" alt="45:45" src={import.meta.env.BASE_URL+"stadium-4545-192.png"} />
             </Link>
             {title && <span className="text-sm font-medium text-muted-foreground">{title}</span>}
             <div className="flex items-center gap-1">

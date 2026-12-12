@@ -79,7 +79,6 @@ function Home() {
         {results.data?.length ? <ol dir="ltr" className="mt-2 flex justify-center gap-3">
           {results.data.map((r,i)=><li key={i} className="text-center" aria-label={(i===0?"המשחק האחרון, ":"")+badges[r][0]}>
             <span className={cn("grid size-9 place-items-center rounded-full text-lg font-black text-white",badges[r][1])}>{r}</span>
-            {i===0 && <span aria-hidden className="block leading-4 text-amber-400">←</span>}
           </li>)}
         </ol> : results.error ? <QueryFeedback error={results.error} retry={results.refetch} /> :
           <p className="text-xs text-muted-foreground">{results.isLoading ? "טוען תוצאות…" : "אין עדיין תוצאות זמינות"}</p>}
