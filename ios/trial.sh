@@ -26,7 +26,7 @@ for variant in Basic Widgets; do
     app=Payload/Fan4545.app
     test "$(plutil -extract CFBundleIdentifier raw "$app/Info.plist")" = il.co.fan4545.app
     test "$(plutil -extract CFBundleSupportedPlatforms.0 raw "$app/Info.plist")" = iPhoneOS
-    xcrun lipo -verify_arch arm64 "$app/Fan4545"
+    xcrun lipo "$app/Fan4545" -verify_arch arm64
     if [ "$variant" = Basic ]; then
       test ! -e "$app/PlugIns/FanWidgets.appex"
     else
