@@ -70,7 +70,8 @@ final class ClubController: UIViewController, WKNavigationDelegate, WKUIDelegate
 
     private func openHome() {
         progress.startAnimating()
-        browser.load(URLRequest(url: start))
+        let url = start.appending(queryItems: [URLQueryItem(name: "app_reload", value: UUID().uuidString)])
+        browser.load(URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData))
     }
 
     func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction,

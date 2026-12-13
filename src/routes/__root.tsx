@@ -1,3 +1,4 @@
+import {UpdateNotice} from "@/components/app-update";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -145,6 +146,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       {import.meta.env.VITE_STATIC_PAGES === "true" && <HeadContent />}
       <Outlet />
+      {import.meta.env.VITE_STATIC_PAGES === "true" && <UpdateNotice/>}
       <Toaster position="top-center" dir="rtl" />
     </QueryClientProvider>
   );

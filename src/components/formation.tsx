@@ -83,13 +83,17 @@ export function Formation({
           </Button>
         )}
         <Input
-          autoFocus
           placeholder="חיפוש לפי שם או מספר"
           aria-label="חיפוש שחקן"
           value={search}
           onChange={(e) => find(e.target.value)}
         />
-        <div className="max-h-[48vh] overflow-auto">
+        {!search && !sections[0]?.items.length && (
+          <p className="text-sm text-muted-foreground">
+            אין עוד שחקנים זמינים בעמדה הזו. אפשר לבחור משאר הסגל.
+          </p>
+        )}
+        <div key={search} className="max-h-[48vh] overflow-auto">
           {sections.map(
             ({ title, items }) =>
               items.length > 0 && (
