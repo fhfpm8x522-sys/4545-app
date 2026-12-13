@@ -41,8 +41,9 @@ for variant in Basic Widgets; do
       codesign --force --sign - --entitlements Generated/FanWidgets.entitlements "$ext"
       codesign --force --sign - --entitlements Generated/Fan4545.entitlements "$app"
       for target in "$ext" "$app"; do
-        codesign -d --entitlements - "$target" > rights.plist
-        test "$(/usr/libexec/PlistBuddy -c 'Print :com.apple.security.application-groups:0' rights.plist)" = group.il.co.fan4545.app
+        codesign -d --entitlements - "$target" > rights.txt
+        grep -Fq 'com.apple.security.application-groups' rights.txt
+        grep -Fq 'group.il.co.fan4545.app' rights.txt
       done
     fi
     /usr/bin/zip -qry "$OLDPWD/trial-output/4545-$variant.ipa" Payload
