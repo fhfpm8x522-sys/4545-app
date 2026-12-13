@@ -11,7 +11,35 @@ struct FanView: View {
     @Environment(\.widgetFamily) var family
     let entry: FanEntry
     let kind: FanKind
+    private var inlineText: String {
+        if let notice = entry.notice { return notice }
+        switch kind {
+        case .form:
+            let form = entry.form.prefix(5).joined(separator: " ")
+            if let rank = entry.rank, let points = entry.points {
+                return "מקום \(rank) · \(points) נק׳ · \(form)"
+            }
+            return form.isEmpty ? "אין תוצאות" : "\(entry.club) · \(form)"
+        case .next:
+            guard let match = entry.fixture, let date = entry.kickoff, date > Date() else { return "טרם פורסם משחק" }
+            let opponent = match.components(separatedBy: " מול ").filter { !$0.contains(entry.club) && !entry.club.contains($0) }
+            let label = opponent.count == 1 ? "מול " + opponent[0] : match
+            let formatter = DateFormatter()
+            formatter.locale = Locale(identifier: "he_IL")
+            formatter.dateFormat = "dd/MM HH:mm"
+            return "\(formatter.string(from: date)) · \(label)"
+        case .chant:
+            return entry.line ?? "אין שירים זמינים לקבוצה"
+        }
+    }
     var body: some View {
+        if family == .accessoryInline {
+            Text(verbatim: inlineText).containerBackground(.clear, for: .widget)
+        } else {
+            card
+        }
+    }
+    private var card: some View {
         let small = family == .accessoryRectangular
         VStack(spacing: small ? 2 : 6) {
             if !small { Text(entry.club).font(.headline).lineLimit(1) }
@@ -41,7 +69,7 @@ struct FanView: View {
                     Text(date, format: .dateTime.day().month().hour().minute()).font(.caption)
                 } else { Text("טרם פורסם משחק").font(.caption) }
             case .chant:
-                Text(entry.line ?? "אין משפט זמין").font(.caption.bold()).multilineTextAlignment(.center).lineLimit(small ? 3 : 5)
+                Text(entry.line ?? "אין שירים זמינים לקבוצה").font(.caption.bold()).multilineTextAlignment(.center).lineLimit(small ? 3 : 5)
             }
             }
         }.environment(\.layoutDirection, .rightToLeft)
@@ -56,7 +84,7 @@ struct FanWidget: Widget {
         AppIntentConfiguration(kind: "4545." + kind.rawValue, intent: ClubChoice.self, provider: FanProvider()) { entry in
             FanView(entry: entry, kind: kind)
         }.configurationDisplayName(Text(kind.rawValue))
-         .supportedFamilies([.systemSmall,.systemMedium,.accessoryRectangular])
+         .supportedFamilies([.systemSmall,.systemMedium,.accessoryInline,.accessoryRectangular])
     }
 }
 struct LiveScore: Widget {

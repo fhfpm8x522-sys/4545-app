@@ -23,6 +23,10 @@ final class FanBridge: NSObject, WKScriptMessageHandlerWithReply {
         let decoder = JSONDecoder()
         decoder.dateDecodingStrategy = .millisecondsSince1970
         guard let feed = try? decoder.decode(FeedMessage.self, from: Data(json.utf8)) else { replyHandler(nil, "Invalid feed"); return }
+        if feed.action == "syncStatus" {
+            replyHandler(FanEntry.store == nil ? "manual" : "shared", nil)
+            return
+        }
         let store = FanEntry.store ?? .standard
         Task { @MainActor in
             do {
@@ -40,7 +44,16 @@ final class FanBridge: NSObject, WKScriptMessageHandlerWithReply {
                         replyHandler(nil, "Club changed"); return
                     }
                     if let entries = feed.entries, feed.action == "widgets", entries.count <= 32 {
-                        if FanEntry.store != nil { try FanEntry.publish(entries) }
+                        if let shared = FanEntry.store {
+                            let previous = shared.data(forKey: "fan.timeline").flatMap { try? JSONDecoder().decode([FanEntry].self, from: $0) }
+                            let last = previous?.first
+                            let next = entries.first
+                            if last?.club != next?.club || last?.rank != next?.rank || last?.points != next?.points ||
+                                last?.form != next?.form || last?.kickoff != next?.kickoff || last?.fixture != next?.fixture ||
+                                last?.line != next?.line || Date().timeIntervalSince(last?.date ?? .distantPast) > 900 {
+                                try FanEntry.publish(entries)
+                            }
+                        }
                     } else if feed.action == "stop" {
                         for item in Activity<MatchAttributes>.activities {
                             await item.end(nil, dismissalPolicy: .immediate)

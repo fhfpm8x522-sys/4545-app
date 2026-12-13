@@ -35,7 +35,15 @@ for variant in Basic Widgets; do
     if [ "$variant" = Basic ]; then
       test ! -e "$app/PlugIns/FanWidgets.appex"
     else
-      test -f "$app/PlugIns/FanWidgets.appex/FanWidgets"
+      ext="$app/PlugIns/FanWidgets.appex"
+      test -f "$ext/FanWidgets"
+      # Ad hoc signatures carry the App Group request into the device signing step.
+      codesign --force --sign - --entitlements Generated/FanWidgets.entitlements "$ext"
+      codesign --force --sign - --entitlements Generated/Fan4545.entitlements "$app"
+      for target in "$ext" "$app"; do
+        codesign -d --entitlements - "$target" > rights.plist
+        test "$(/usr/libexec/PlistBuddy -c 'Print :com.apple.security.application-groups:0' rights.plist)" = group.il.co.fan4545.app
+      done
     fi
     /usr/bin/zip -qry "$OLDPWD/trial-output/4545-$variant.ipa" Payload
   )
