@@ -1,3 +1,98 @@
-import {createFileRoute,Link} from '@tanstack/react-router';import {useQuery} from '@tanstack/react-query';import {useState} from 'react';import {supabase} from '@/integrations/supabase/client';import {AppShell} from '@/components/app-shell';import {Input} from '@/components/ui/input';import {QueryFeedback} from '@/components/query-feedback';
-export const Route=createFileRoute('/stadiums')({head:()=>({meta:[{title:'אצטדיונים — 45:45'}]}),component:Stadiums});
-function Stadiums(){const [search,setSearch]=useState('');const q=useQuery({queryKey:['stadiums'],queryFn:async()=>{const r=await supabase.from('stadiums').select('*').order('name_he');if(r.error)throw r.error;return r.data??[];}});const rows=(q.data??[]).filter(s=>(s.name_he+' '+s.provider_name+' '+(s.country??'')).toLowerCase().includes(search.toLowerCase()));return <AppShell title="אצטדיונים"><section className="panel club-gradient p-5"><h1 className="text-2xl font-black">כל מגרש, זיכרון אחר</h1><p className="mt-2 text-sm">אצטדיונים בארץ ובאירופה, מפות יציעים וגלריות אוהדים.</p></section><Input className="my-4" aria-label="חיפוש אצטדיון" placeholder="חפש אצטדיון או מדינה…" value={search} onChange={e=>setSearch(e.target.value)}/><QueryFeedback loading={q.isLoading} error={q.error} retry={q.refetch}/><div className="grid grid-cols-2 gap-3">{rows.map(s=><Link to="/stadium/$stadiumId" params={{stadiumId:s.id}} key={s.id} className="panel overflow-hidden">{s.exterior_image_url?<img src={s.exterior_image_url} alt={s.name_he} className="aspect-video w-full object-cover"/>:<div className="grid aspect-video place-items-center bg-club/10 text-4xl" aria-label="תמונת חוץ טרם אומתה">🏟️</div>}<div className="p-3"><h2 className="font-bold">{s.name_he}</h2><p className="text-[11px] text-muted-foreground">{[s.city,s.country].filter(Boolean).join(' · ')}</p>{!s.exterior_image_url&&<small className="text-muted-foreground">תמונת חוץ תתווסף לאחר אימות</small>}</div></Link>)}</div>{!q.isLoading&&!q.isError&&!rows.length&&<p className="panel p-4 text-sm">לא נמצאו אצטדיונים.</p>}</AppShell>;}
+import { directory } from "@/lib/venues";
+import { useSession, useProfile } from "@/lib/session";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { useQuery } from "@tanstack/react-query";
+import { useState } from "react";
+import { supabase } from "@/integrations/supabase/client";
+import { AppShell } from "@/components/app-shell";
+import { Input } from "@/components/ui/input";
+import { QueryFeedback } from "@/components/query-feedback";
+export const Route = createFileRoute("/stadiums")({
+  head: () => ({ meta: [{ title: "אצטדיונים — 45:45" }] }),
+  component: Stadiums,
+});
+function Stadiums() {
+  const { user } = useSession();
+  const { data: profile } = useProfile(user?.id);
+  const [local, setLocal] = useState(true);
+  const [search, setSearch] = useState("");
+  const q = useQuery({
+    queryKey: ["stadiums"],
+    queryFn: async () => {
+      const r = await supabase.from("stadiums").select("*").order("name_he");
+      if (r.error) throw r.error;
+      return r.data ?? [];
+    },
+  });
+  const rows = directory(q.data ?? [], local, search, profile?.club?.name_he ?? "");
+  return (
+    <AppShell title="אצטדיונים וגלריות אוהדים">
+      <div dir="rtl" className="grid grid-cols-2 gap-1 rounded-2xl bg-muted p-1">
+        {["בארץ", "בחו״ל"].map((label, i) => (
+          <button
+            key={label}
+            aria-pressed={local === (i === 0)}
+            className="rounded-xl p-3 font-bold aria-pressed:bg-club aria-pressed:text-white"
+            onClick={() => {
+              setLocal(i === 0);
+              setSearch("");
+            }}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+      <Input
+        className="my-4"
+        aria-label="חיפוש לפי קבוצה או אצטדיון"
+        placeholder="חיפוש לפי קבוצה, אצטדיון או עיר…"
+        value={search}
+        onChange={(e) => setSearch(e.target.value)}
+      />
+      <QueryFeedback loading={q.isLoading} error={q.error} retry={q.refetch} />
+      <div dir="rtl" className="grid grid-cols-2 gap-3">
+        {rows.map((s) => (
+          <Link
+            to="/stadium/$stadiumId"
+            params={{ stadiumId: s.id }}
+            key={s.id}
+            className="panel overflow-hidden"
+          >
+            {s.exterior_image_url && (
+              <img
+                onError={(e) => {
+                  e.currentTarget.hidden = true;
+                  e.currentTarget.nextElementSibling?.removeAttribute("hidden");
+                }}
+                loading="lazy"
+                src={s.exterior_image_url}
+                alt={s.name_he}
+                className="aspect-video w-full object-cover"
+              />
+            )}
+            <div
+              hidden={!!s.exterior_image_url}
+              className="[&[hidden]]:hidden grid aspect-video place-items-center bg-club/10 text-4xl"
+              aria-label="תמונת חוץ טרם אומתה"
+            >
+              🏟️
+            </div>
+            <div className="p-3">
+              <h2 className="font-bold">{s.name_he}</h2>
+              <p className="mt-1 text-xs text-foreground/85">{s.clubs.join(", ")}</p>
+              <p className="text-[11px] text-muted-foreground">
+                {[s.city, s.country].filter(Boolean).join(" · ")}
+              </p>
+              {!s.exterior_image_url && (
+                <small className="text-muted-foreground">תמונת חוץ תתווסף לאחר אימות</small>
+              )}
+            </div>
+          </Link>
+        ))}
+      </div>
+      {!q.isLoading && !q.isError && !rows.length && (
+        <p className="panel p-4 text-sm">לא נמצאו אצטדיונים.</p>
+      )}
+    </AppShell>
+  );
+}

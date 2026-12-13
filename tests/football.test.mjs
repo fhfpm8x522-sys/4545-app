@@ -14,3 +14,11 @@ test('valid formation consumes exactly eleven players and sorts positions as num
 test('lineups keep home and away players attached to their team',()=>{const rows=lineupsSides({home:{startingLineups:[{lineupPlayer:'H'}]},away:{startingLineups:[{lineupPlayer:'A'}]}});assert.equal(rows[0].players[0].lineupPlayer,'H');assert.equal(rows[1].players[0].lineupPlayer,'A');});
 test('fixture statistics retain home and away direction',()=>{assert.deepEqual(matchStats({match:{fullTime:[{type:'Possession',home:'62%',away:'38%'}]}}),[{label:'Possession',home:62,away:38}]);});
 test('external sources reject script URLs',()=>{assert.equal(safeSourceUrl('javascript:alert(1)'),null);assert.equal(safeSourceUrl('https://example.com/news'),'https://example.com/news');});
+
+test('compact formation and unordered starters keep keeper in goal',()=>{
+ const players=Array.from({length:11},(_,i)=>({lineupPosition:'0',playerPosition:i===10?'Goalkeepers':i<3?'Forwards':i<6?'Midfielders':'Defenders'}))
+ const lines=formationBands('433',players)
+ assert.deepEqual(lines.map(row=>row.length),[1,4,3,3])
+ assert.equal(lines[0][0],players[10])
+ assert.equal(lines[1][0].playerPosition,'Defenders')
+})

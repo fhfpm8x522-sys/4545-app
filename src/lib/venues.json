@@ -1,0 +1,435 @@
+[
+  {
+    "provider_name": "Bloomfield Stadium",
+    "name_he": "בלומפילד",
+    "clubs": [
+      "מכבי תל אביב",
+      "הפועל תל אביב",
+      "בני יהודה"
+    ],
+    "city": "תל אביב–יפו",
+    "country": "ישראל"
+  },
+  {
+    "provider_name": "Toto Turner Stadium",
+    "name_he": "טוטו טרנר",
+    "clubs": [
+      "הפועל באר שבע"
+    ],
+    "city": "באר שבע",
+    "country": "ישראל"
+  },
+  {
+    "provider_name": "Sammy Ofer Stadium",
+    "name_he": "סמי עופר",
+    "clubs": [
+      "מכבי חיפה",
+      "הפועל חיפה"
+    ],
+    "city": "חיפה",
+    "country": "ישראל"
+  },
+  {
+    "provider_name": "Teddy Stadium",
+    "name_he": "טדי",
+    "clubs": [
+      "בית״ר ירושלים",
+      "הפועל ירושלים"
+    ],
+    "city": "ירושלים",
+    "country": "ישראל"
+  },
+  {
+    "provider_name": "HaMoshava Stadium",
+    "name_he": "המושבה",
+    "clubs": [
+      "מכבי פתח תקווה",
+      "הפועל פתח תקווה"
+    ],
+    "city": "פתח תקווה",
+    "country": "ישראל"
+  },
+  {
+    "provider_name": "Netanya Stadium",
+    "name_he": "אצטדיון נתניה",
+    "clubs": [
+      "מכבי נתניה"
+    ],
+    "city": "נתניה",
+    "country": "ישראל"
+  },
+  {
+    "provider_name": "Doha Stadium",
+    "name_he": "דוחא",
+    "clubs": [
+      "בני סכנין"
+    ],
+    "city": "סכנין",
+    "country": "ישראל"
+  },
+  {
+    "provider_name": "Kiryat Shmona Municipal Stadium",
+    "name_he": "האצטדיון העירוני",
+    "clubs": [
+      "עירוני קריית שמונה"
+    ],
+    "city": "קריית שמונה",
+    "country": "ישראל"
+  },
+  {
+    "provider_name": "Green Stadium",
+    "name_he": "גרין",
+    "clubs": [
+      "עירוני טבריה",
+      "הפועל נוף הגליל"
+    ],
+    "city": "נוף הגליל",
+    "country": "ישראל",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Green_Stadium01.jpg/960px-Green_Stadium01.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Green_Stadium01.jpg",
+    "image_credit": "Little Savage · נחלת הכלל",
+    "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "provider_name": "Ramat Gan Stadium",
+    "name_he": "אצטדיון רמת גן",
+    "clubs": [
+      "הפועל רמת גן"
+    ],
+    "city": "רמת גן",
+    "country": "ישראל",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Ramat_Gan_Ramat_Gan_Stadium_1.jpg/960px-Ramat_Gan_Ramat_Gan_Stadium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Ramat_Gan_Ramat_Gan_Stadium_1.jpg",
+    "image_credit": "Валерий Дед · CC BY 3.0",
+    "image_license_url": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "provider_name": "Rehovot Stadium",
+    "name_he": "אצטדיון רחובות",
+    "clubs": [
+      "הפועל מרמורק",
+      "מכבי שעריים"
+    ],
+    "city": "רחובות",
+    "country": "ישראל",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Rehovot_Stadium_%288638%29.JPG/960px-Rehovot_Stadium_%288638%29.JPG",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Rehovot_Stadium_(8638).JPG",
+    "image_credit": "Yonatan Ginzburg (יונתן גינזבורג) · CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "provider_name": "Camp Nou",
+    "name_he": "קאמפ נואו",
+    "clubs": [
+      "ברצלונה"
+    ],
+    "city": "ברצלונה",
+    "country": "ספרד",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Camp_Nou_aerial.jpg/960px-Camp_Nou_aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial.jpg",
+    "image_credit": "Oh-Barcelona.com from Barcelona, Spain · CC BY 2.0",
+    "image_license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "provider_name": "Santiago Bernabeu",
+    "name_he": "סנטיאגו ברנבאו",
+    "clubs": [
+      "ריאל מדריד"
+    ],
+    "city": "מדריד",
+    "country": "ספרד",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Estadio_Santiago_Bernab%C3%A9u_%E2%80%94_Real_Madrid_Juvenil_A_-_Santiago_Wanderers_Sub-20_%28Intercontinental_Sub-20_2026%29_%E2%80%94_R%C3%A9cord_de_asistencia_en_un_partido_de_juveniles.jpg/960px-thumbnail.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_%E2%80%94_Real_Madrid_Juvenil_A_-_Santiago_Wanderers_Sub-20_(Intercontinental_Sub-20_2026)_%E2%80%94_R%C3%A9cord_de_asistencia_en_un_partido_de_juveniles.jpg",
+    "image_credit": "Badefa · CC0",
+    "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "provider_name": "Anfield",
+    "name_he": "אנפילד",
+    "clubs": [
+      "ליברפול"
+    ],
+    "city": "ליברפול",
+    "country": "אנגליה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Liverpool_anfield_road_stadium.jpg/960px-Liverpool_anfield_road_stadium.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Liverpool_anfield_road_stadium.jpg",
+    "image_credit": "Arne Müseler · CC BY-SA 3.0 de",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "provider_name": "Old Trafford",
+    "name_he": "אולד טראפורד",
+    "clubs": [
+      "מנצ׳סטר יונייטד"
+    ],
+    "city": "מנצ׳סטר",
+    "country": "אנגליה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2023_07_31_arne_mueseler_00060-Verbessert-RR_%2853106651455%29.jpg/960px-2023_07_31_arne_mueseler_00060-Verbessert-RR_%2853106651455%29.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:2023_07_31_arne_mueseler_00060-Verbessert-RR_(53106651455).jpg",
+    "image_credit": "Arne Müseler from Salzburg, AT · CC BY-SA 2.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "provider_name": "Emirates Stadium",
+    "name_he": "אצטדיון האמירויות",
+    "clubs": [
+      "ארסנל"
+    ],
+    "city": "לונדון",
+    "country": "אנגליה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/London_Emirates_Stadium_arsenal.jpg/960px-London_Emirates_Stadium_arsenal.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg",
+    "image_credit": "Arne Müseler · CC BY-SA 3.0 de",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "provider_name": "San Siro",
+    "name_he": "סן סירו",
+    "clubs": [
+      "מילאן",
+      "אינטר"
+    ],
+    "city": "מילאנו",
+    "country": "איטליה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Stadio_Meazza_2021_3.jpg/960px-Stadio_Meazza_2021_3.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Stadio_Meazza_2021_3.jpg",
+    "image_credit": "Prelvini · CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "provider_name": "Allianz Arena",
+    "name_he": "אליאנץ ארנה",
+    "clubs": [
+      "באיירן מינכן"
+    ],
+    "city": "מינכן",
+    "country": "גרמניה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Allianz_Arena_2008-02-09.jpg/960px-Allianz_Arena_2008-02-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_2008-02-09.jpg",
+    "image_credit": "2015 Michael 2015 · CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "provider_name": "Signal Iduna Park",
+    "name_he": "זיגנל אידונה פארק",
+    "clubs": [
+      "בורוסיה דורטמונד"
+    ],
+    "city": "דורטמונד",
+    "country": "גרמניה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Signal_iduna_park_stadium_dortmund_4.jpg/960px-Signal_iduna_park_stadium_dortmund_4.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Signal_iduna_park_stadium_dortmund_4.jpg",
+    "image_credit": "Arne Müseler / www.arne-mueseler.com · CC BY-SA 3.0 de",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "provider_name": "Parc des Princes",
+    "name_he": "פארק דה פראנס",
+    "clubs": [
+      "פריז סן ז׳רמן"
+    ],
+    "city": "פריז",
+    "country": "צרפת",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Parc_des_Princes_%28%C3%A9t%C3%A9_2011%29.JPG/960px-Parc_des_Princes_%28%C3%A9t%C3%A9_2011%29.JPG",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Parc_des_Princes_(%C3%A9t%C3%A9_2011).JPG",
+    "image_credit": "Liondartois · CC BY-SA 3.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "provider_name": "AEK Arena",
+    "name_he": "אא״ק ארנה",
+    "clubs": [
+      "אא״ק לרנקה"
+    ],
+    "city": "לרנקה",
+    "country": "קפריסין",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_AEK_Arena_in_Larnaca_in_summer_2021.jpg/960px-The_AEK_Arena_in_Larnaca_in_summer_2021.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:The_AEK_Arena_in_Larnaca_in_summer_2021.jpg",
+    "image_credit": "Vincenzo.togni · CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "provider_name": "Adjarabet Arena",
+    "name_he": "אדג׳אראבט ארנה",
+    "clubs": [
+      "דינמו בתומי"
+    ],
+    "city": "בתומי",
+    "country": "גאורגיה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Dinamo_Batumi_vs._Bate_Belarus.jpg/960px-Dinamo_Batumi_vs._Bate_Belarus.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Dinamo_Batumi_vs._Bate_Belarus.jpg",
+    "image_credit": "Tokageo.1986 · CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "provider_name": "Huvepharma Arena",
+    "name_he": "הובפארמה ארנה",
+    "clubs": [
+      "לודוגורץ"
+    ],
+    "city": "ראזגרד",
+    "country": "בולגריה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ludogorets_arena_in_Razgrad%2C_Bulgaria.png/960px-Ludogorets_arena_in_Razgrad%2C_Bulgaria.png",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Ludogorets_arena_in_Razgrad,_Bulgaria.png",
+    "image_credit": "BULGARIA24 · CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "provider_name": "Stadion Rajko Mit",
+    "name_he": "ראיקו מיטיץ׳",
+    "clubs": [
+      "הכוכב האדום בלגרד"
+    ],
+    "city": "בלגרד",
+    "country": "סרביה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Zvezda_stadion.jpg/960px-Zvezda_stadion.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Zvezda_stadion.jpg",
+    "image_credit": "Isimic · CC BY-SA 3.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "provider_name": "Arena Katowice",
+    "name_he": "ארנה קטוביץ׳",
+    "clubs": [
+      "גאק״ס קטוביץ׳"
+    ],
+    "city": "קטוביץ׳",
+    "country": "פולין",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2025-04_Katowice_stadion_Arena_Katowice_%2846%29.jpg/960px-2025-04_Katowice_stadion_Arena_Katowice_%2846%29.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:2025-04_Katowice_stadion_Arena_Katowice_(46).jpg",
+    "image_credit": "Marek Mróz · CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "provider_name": "National Stadium Vasil Levski",
+    "name_he": "וסיל לבסקי",
+    "clubs": [
+      "נבחרת בולגריה"
+    ],
+    "city": "סופיה",
+    "country": "בולגריה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Vasil_Levski_National_Stadium_2022.jpg/960px-Vasil_Levski_National_Stadium_2022.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Vasil_Levski_National_Stadium_2022.jpg",
+    "image_credit": "JukoFF · CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "provider_name": "Generali Arena",
+    "name_he": "ג׳נרלי ארנה",
+    "clubs": [
+      "אוסטריה וינה"
+    ],
+    "city": "וינה",
+    "country": "אוסטריה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/20180713_Generali_Arena_174704319.jpg/960px-20180713_Generali_Arena_174704319.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:20180713_Generali_Arena_174704319.jpg",
+    "image_credit": "Ailura · CC BY-SA 3.0 at",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en"
+  },
+  {
+    "provider_name": "Superbet Arena - Giulesti",
+    "name_he": "ג׳ולשטי",
+    "clubs": [
+      "ראפיד בוקרשט"
+    ],
+    "city": "בוקרשט",
+    "country": "רומניה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Giulesti_Stadium.JPG/960px-Giulesti_Stadium.JPG",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Giulesti_Stadium.JPG",
+    "image_credit": "Christopher Voitus · CC BY-SA 3.0",
+    "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "provider_name": "AIL Arena",
+    "name_he": "איי־איי־אל ארנה",
+    "clubs": [
+      "לוגאנו"
+    ],
+    "city": "לוגאנו",
+    "country": "שווייץ"
+  },
+  {
+    "provider_name": "Tofiq Bahramov Stadium",
+    "name_he": "טופיק בחרמוב",
+    "clubs": [
+      "קרבאך"
+    ],
+    "city": "באקו",
+    "country": "אזרבייג׳ן",
+    "exterior_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Qarabag_AZE_-_Dnipro_UKR%2C_Tofiq_Bahramov_Stadium_%281%29.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Qarabag_AZE_-_Dnipro_UKR,_Tofiq_Bahramov_Stadium_(1).jpg",
+    "image_credit": "Eminn · CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "provider_name": "Besiktas Park",
+    "name_he": "בשיקטאש פארק",
+    "clubs": [
+      "בשיקטאש"
+    ],
+    "city": "איסטנבול",
+    "country": "טורקיה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/T%C3%BCpra%C5%9F_Stadyumu_20231011_2.jpg/960px-T%C3%BCpra%C5%9F_Stadyumu_20231011_2.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:T%C3%BCpra%C5%9F_Stadyumu_20231011_2.jpg",
+    "image_credit": "Beşiktaş JK · CC BY 2.0",
+    "image_license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "provider_name": "Vitality Stadium",
+    "name_he": "ויטאליטי",
+    "clubs": [
+      "בורנמות׳"
+    ],
+    "city": "בורנמות׳",
+    "country": "אנגליה",
+    "exterior_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Deancourt_14092013_vblackpool.jpg/960px-Deancourt_14092013_vblackpool.jpg",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Deancourt_14092013_vblackpool.jpg",
+    "image_credit": "Matthew Jackson · CC BY-SA 3.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "provider_name": "Sheriff Arena",
+    "name_he": "אצטדיון שריף",
+    "clubs": [
+      "שריף טירספול"
+    ],
+    "city": "טירספול",
+    "country": "מולדובה"
+  },
+  {
+    "provider_name": "DVTK Stadion",
+    "name_he": "אצטדיון דיושגיור",
+    "clubs": [
+      "דיושגיור"
+    ],
+    "city": "מישקולץ",
+    "country": "הונגריה"
+  },
+  {
+    "provider_name": "New Balance Arena",
+    "name_he": "ניו באלאנס ארנה",
+    "clubs": [
+      "אטאלנטה"
+    ],
+    "city": "ברגמו",
+    "country": "איטליה"
+  },
+  {
+    "provider_name": "AFAS Stadion",
+    "name_he": "אצטדיון אפאס",
+    "clubs": [
+      "אלקמאר"
+    ],
+    "city": "אלקמאר",
+    "country": "הולנד"
+  },
+  {
+    "provider_name": "Merkur Spiel-Arena",
+    "name_he": "מרקור שפיל ארנה",
+    "clubs": [
+      "פורטונה דיסלדורף"
+    ],
+    "city": "דיסלדורף",
+    "country": "גרמניה"
+  }
+]

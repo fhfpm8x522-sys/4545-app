@@ -26,6 +26,7 @@ const rules = [
 export function FanGuesses({ match, userId, favoriteClubId }: { match: Match; userId?: string | undefined; favoriteClubId?: string | null | undefined }) {
   const qc = useQueryClient();
   const [now, setNow] = useState(Date.now());
+  const [page,go]=useState(0);const slide=(by:number)=>go(i=>(i+by+rules.length)%rules.length);
   const [tab, setTab] = useState<'guesses' | 'rank'>('guesses');
   const [rankClub, setRankClub] = useState(false);
   const [active, setActive] = useState<string | null>(null);
@@ -97,7 +98,7 @@ export function FanGuesses({ match, userId, favoriteClubId }: { match: Match; us
     {!userId ? <p className="p-5 text-sm text-muted-foreground">התחבר כדי לשמור ניחושים ולראות את הדירוג שלך.</p> : <div className="p-4">
       <div className="mb-4 flex gap-2"><Button variant={tab === 'guesses' ? 'club' : 'ghost'} onClick={() => setTab('guesses')}>הניחושים שלי</Button><Button variant={tab === 'rank' ? 'club' : 'ghost'} onClick={() => setTab('rank')}>דירוג אוהדים</Button></div>
       {query.isError ? <QueryFeedback error={query.error} retry={query.refetch}/> : query.isLoading ? <p className="text-sm">טוען ניחושים…</p> : tab === 'guesses' ? <>
-        <div className="grid gap-3 sm:grid-cols-2">{rules.map(([kind, title, points]) => {
+        <div dir="rtl"><div className="mb-2 flex items-center justify-between"><button className="size-11 rounded-full bg-muted text-xl" aria-label="לניחוש הקודם" onClick={()=>slide(-1)}>→</button><span className="text-sm" aria-live="polite">{page+1} מתוך {rules.length}</span><button className="size-11 rounded-full bg-muted text-xl" aria-label="לניחוש הבא" onClick={()=>slide(1)}>←</button></div>{rules.slice(page,page+1).map(([kind, title, points]) => {
           const guess = mine.get(kind);
           const lineupPublished = kind === 'lineup' && !!query.data?.facts?.[`lineup_${guess?.choice.side ?? 'home'}`];
           const editable = open && (kind !== 'lineup' || (lineupAllowed && !lineupPublished));

@@ -1,3 +1,4 @@
+import { useSession } from "@/lib/session";
 import { useEffect, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { toast } from "sonner";
@@ -68,6 +69,10 @@ export function NativeFan({ club }: { club?: Club | null }) {
 }
 function Feed({ club }: { club: Club }) {
   const id = club.id;
+  const { user } = useSession();
+  const pref = "live45:" + user?.id + ":" + id;
+  const [auto, setAuto] = useState(() => localStorage.getItem(pref) === "1");
+  const [cap, setCap] = useState("");
   const [active, setActive] = useState("");
   const [ready, setReady] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -78,6 +83,11 @@ function Feed({ club }: { club: Club }) {
         if (mounted) {
           setActive(value);
           setReady(true);
+          void send("capabilities", id)
+            .then((v) => {
+              if (mounted) setCap(v);
+            })
+            .catch(() => {});
         }
       })
       .catch(() => setFailed(true));
@@ -158,7 +168,43 @@ function Feed({ club }: { club: Club }) {
         .catch(() => setFailed(true));
     }
   }, [ready, club, info.data, matches.data, info.dataUpdatedAt]);
-  const game = matches.data?.find((m) => (active ? m.id === active : m.status === "live"));
+  const game = matches.data?.find((m) =>
+    active
+      ? m.id === active
+      : m.status === "live" ||
+        (m.status === "scheduled" &&
+          Date.parse(m.kickoff) - Date.now() <= 2700000 &&
+          Date.parse(m.kickoff) > Date.now()),
+  );
+  useEffect(() => {
+    if (cap !== "schedule" || !matches.data || matches.error) return;
+    let alive = true;
+    const games = auto
+      ? matches.data
+          .filter((m) => m.status === "scheduled" && m.home_name && m.away_name)
+          .map((m) => ({
+            matchID: m.id,
+            home: m.home_name,
+            away: m.away_name,
+            start: Date.parse(m.kickoff),
+          }))
+      : [];
+    void send("plan", id, { games })
+      .then((value) => {
+        if (alive) setActive(value);
+      })
+      .catch(() => {
+        if (alive) toast.error("תזמון המעקב לא הושלם. בדקו את הרשאות הפעילויות בזמן אמת.");
+      });
+    return () => {
+      alive = false;
+    };
+  }, [id, cap, auto, matches.data, matches.error]);
+  function toggle(value: boolean) {
+    localStorage.setItem(pref, value ? "1" : "0");
+    setAuto(value);
+  }
+
   async function sync(action: string, m?: Match) {
     try {
       const value = await send(
@@ -168,9 +214,15 @@ function Feed({ club }: { club: Club }) {
           ? {
               match: { matchID: m.id, home: m.home_name, away: m.away_name },
               state: {
-                homeScore: m.home_score,
-                awayScore: m.away_score,
-                phase: m.status === "finished" ? "סיום" : "בשידור חי",
+                homeScore: m.home_score ?? 0,
+                awayScore: m.away_score ?? 0,
+                kickoff: m.status === "scheduled" ? Date.parse(m.kickoff) : undefined,
+                phase:
+                  m.status === "scheduled"
+                    ? "עד שריקת הפתיחה"
+                    : m.status === "finished"
+                      ? "סיום"
+                      : "בשידור חי",
               },
             }
           : {},
@@ -182,20 +234,57 @@ function Feed({ club }: { club: Club }) {
     }
   }
   const valid =
-    game?.home_name && game.away_name && game.home_score != null && game.away_score != null;
+    game?.home_name &&
+    game.away_name &&
+    (game.status === "scheduled"
+      ? !!cap && Date.parse(game.kickoff) - Date.now() <= 2700000
+      : game.home_score != null && game.away_score != null);
   useEffect(() => {
-    if (!active || !matches.data || matches.isFetching || matches.error) return;
-    if (!game || game.status === "scheduled") void sync("stop");
+    if (!matches.data || matches.isFetching || matches.error) return;
+    if (!active) {
+      if (auto && cap && game && valid && localStorage.getItem(pref + ":skip") !== game.id)
+        void sync("start", game);
+      return;
+    }
+    if (!game || (game.status === "scheduled" && !valid)) void sync("stop");
     else if (valid) void sync(game.status === "finished" ? "finish" : "update", game);
-  }, [active, matches.dataUpdatedAt, matches.isFetching]);
-  if (failed) return <p role="status">לא ניתן לסנכרן את הווידג׳טים כרגע</p>;
-  if (!active && (!valid || game?.status !== "live")) return null;
+  }, [active, auto, cap, matches.dataUpdatedAt, matches.isFetching]);
   return (
-    <button
-      className="panel mb-3 w-full p-3 text-sm font-bold"
-      onClick={() => (active ? sync("stop") : sync("start", game))}
-    >
-      {active ? "הפסקת מעקב במסך הנעילה" : "מעקב אחרי המשחק במסך הנעילה"} · Live Activity
-    </button>
+    <>
+      {failed && <p role="status">לא ניתן לסנכרן את הווידג׳טים כרגע</p>}
+      {cap && (
+        <details className="panel mb-3 p-3 text-sm">
+          <summary className="cursor-pointer font-bold">
+            מעקב במסך הנעילה · {auto ? "אוטומטי" : "ידני"}
+          </summary>
+          <label className="mt-3 flex gap-2">
+            <input type="checkbox" checked={auto} onChange={(e) => toggle(e.target.checked)} />
+            הפעלה אוטומטית 45 דקות לפני משחקי {club.name_he}
+          </label>
+          <p className="mt-2 text-xs text-muted-foreground">
+            {cap === "schedule"
+              ? "ניתן לתזמן עד שלושה משחקים מראש."
+              : "הפעלה אוטומטית זמינה כשהאפליקציה פתוחה."}{" "}
+            לעדכון התוצאה יש לפתוח את האפליקציה.
+          </p>
+        </details>
+      )}
+      {(active || valid) && (
+        <button
+          className="panel mb-3 w-full p-3 text-sm font-bold"
+          onClick={() => {
+            if (active) {
+              localStorage.setItem(pref + ":skip", active);
+              void sync("stop");
+            } else {
+              localStorage.removeItem(pref + ":skip");
+              void sync("start", game);
+            }
+          }}
+        >
+          {active ? "הפסקת מעקב במשחק הזה" : "הפעלת מעקב במסך הנעילה"} · Live Activity
+        </button>
+      )}
+    </>
   );
 }

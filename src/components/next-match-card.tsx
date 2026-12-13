@@ -12,7 +12,7 @@ export function matchState(match: Match) {
   return "upcoming" as const;
 }
 
-const LABELS = { live: "LIVE", finished: "FULL TIME", matchday: "MATCHDAY", upcoming: "המשחק הבא" };
+const LABELS = { live: "בשידור חי", finished: "המשחק הסתיים", matchday: "יום המשחק", upcoming: "המשחק הבא" };
 
 function useCountdown(target: string) {
   const [now, setNow] = useState(() => Date.now());
@@ -56,7 +56,7 @@ export function NextMatchCard({ match }: { match: Match }) {
           ) : (
             <div className="display-title text-4xl tabular-nums" dir="ltr">{match.home_score ?? "–"} : {match.away_score ?? "–"}</div>
           )}
-          {state === "live" && <div className="text-xs font-bold text-live">{match.minute ? `${match.minute}׳` : "LIVE"}</div>}
+          {state === "live" && <div className="text-xs font-bold text-live">{match.minute ? `${match.minute}׳` : "בשידור חי"}</div>}
         </div>
         <TeamSide name={match.away_name || "חוץ"} crest={match.away_logo_url} />
       </div>

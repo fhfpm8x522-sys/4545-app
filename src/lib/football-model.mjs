@@ -32,8 +32,10 @@ export function standingsRows(raw, scope="overall") {
 }
 export function formationBands(formation,players) {
   const sorted=[...players].sort((a,b)=>Number(a.lineupPosition??a.position??999)-Number(b.lineupPosition??b.position??999));
-  const digits=String(formation??'').split('-').map(Number);
-  if(sorted.length===11&&digits.every(n=>Number.isInteger(n)&&n>0)&&digits.reduce((a,b)=>a+b,0)===10){
+  const position=p=>({goalkeepers:1,defenders:2,midfielders:3,forwards:4}[String(p.playerPosition).toLowerCase()]??5);
+  if(sorted.every(p=>!Number(p.lineupPosition??p.position)))sorted.sort((a,b)=>position(a)-position(b));
+  const digits=(String(formation??'').match(/[1-9]/g)??[]).map(Number);
+  if(sorted.length===11&&digits.length>=2&&digits.every(n=>Number.isInteger(n)&&n>0)&&digits.reduce((a,b)=>a+b,0)===10){
     let offset=1;return [[sorted[0]],...digits.map(n=>{const band=sorted.slice(offset,offset+n);offset+=n;return band;})];
   }
   return [sorted];

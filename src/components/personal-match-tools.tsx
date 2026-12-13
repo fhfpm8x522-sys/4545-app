@@ -9,7 +9,7 @@ import type { Match, Profile } from '@/lib/app-types';
 import { Button } from '@/components/ui/button';
 
 export function downloadBlob(blob: Blob, name: string) {
-  const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(url), 30000);
+  const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = name; document.body.append(a);a.click();a.remove(); setTimeout(() => URL.revokeObjectURL(url), 30000);
 }
 export async function shareMatchCard(match: Match, downloadOnly = false) {
   const card = publicMatchCard(match), canvas = document.createElement('canvas'); canvas.width = 1000; canvas.height = 620;
@@ -57,7 +57,12 @@ export function PersonalMatchTools({ match, profile, userId }: { match: Match; p
     catch(error){ toast.error(userError(error,"סימון הצפייה לא נשמר והסיבה המדויקת אינה זמינה. רענן את המשחק ונסה שוב.")); } finally { setBusy(false); }
   }
   return <section className="panel space-y-3 p-4"><div className="flex flex-wrap gap-2">
-    <Button variant="clubSoft" onClick={() => { try { downloadBlob(new Blob([matchCalendar(match)], { type: 'text/calendar;charset=utf-8' }), `4545-match-${match.id}.ics`); } catch(error){ toast.error(userError(error,"קובץ היומן לא נוצר והסיבה המדויקת אינה זמינה. רענן את פרטי המשחק ונסה להוסיף אותו שוב.")); } }}>📅 הוסף ליומן הטלפון</Button>
+    <Button variant="clubSoft" onClick={async()=>{try{
+ const handler=(window as any).webkit?.messageHandlers?.matchCalendar;
+ if(handler){await handler.postMessage({title:match.home_name+' מול '+match.away_name,start:Date.parse(match.kickoff),stadium:match.stadium||''});return}
+ const file=new File([matchCalendar(match)],'4545-match.ics',{type:'text/calendar'});
+ if(navigator.canShare?.({files:[file]}))await navigator.share({files:[file]});else downloadBlob(file,file.name)
+ }catch(e){if((e as Error).name!=='AbortError')toast.error('לא ניתן לפתוח את היומן. נסו שוב בדפדפן.')}}}>📅 הוסף ליומן הטלפון</Button>
     <Button variant="clubSoft" onClick={() => shareMatchCard(match).catch(error => { if (error?.name !== 'AbortError') toast.error(userError(error,"תמונת השיתוף לא נוצרה והסיבה המדויקת אינה זמינה. נסה לשמור את התמונה למכשיר במקום שיתוף ישיר.")); })}>🎨 סיכום משחק לשיתוף</Button>
     <Button variant="ghost" onClick={()=>shareMatchCard(match,true).catch(error=>toast.error(userError(error,"תמונת המשחק לא נשמרה והסיבה המדויקת אינה זמינה. אפשר לנסות שיתוף או הורדה שוב.")))}>💾 שמור תמונת משחק</Button>
     {userId && <Button variant={data?.diary?.watched_at ? 'club' : 'ghost'} disabled={busy || !!error || !['live', 'finished'].includes(match.status)} onClick={watched}>{data?.diary?.watched_at ? 'נצפה ✓ — ביטול הסימון' : 'סמן שצפיתי במשחק'}</Button>}
