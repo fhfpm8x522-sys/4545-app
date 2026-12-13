@@ -1,6 +1,6 @@
 import { PlayerPhoto } from "./player-photo";
 import { useState } from "react";
-import { displayPlayerName, type Player } from "@/lib/app-types";
+import { normalizePosition, displayPlayerName, type Player } from "@/lib/app-types";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 const rows = [
@@ -9,6 +9,24 @@ const rows = [
   ["מגן שמאל", "בלם שמאל", "בלם ימין", "מגן ימין"],
   ["שוער"],
 ];
+const groups = ["forward", "midfielder", "defender", "goalkeeper"] as const;
+const titles: Record<string, string> = {
+  goalkeeper: "שוערים",
+  defender: "הגנה",
+  midfielder: "קישור",
+  forward: "התקפה",
+};
+const labels: Record<string, string> = {
+  goalkeeper: "שוער",
+  defender: "הגנה",
+  midfielder: "קישור",
+  forward: "התקפה",
+};
+const slotGroups = rows.flatMap((row, i) => row.map(() => groups[i]!));
+function role(p: Player) {
+  const primary = normalizePosition(p.goal_position);
+  return titles[primary] ? primary : normalizePosition(p.position);
+}
 export function Formation({
   players,
   initial,
@@ -39,7 +57,12 @@ export function Formation({
     pick(null);
     find("");
   }
-  if (index !== null)
+  if (index !== null) {
+    const preferred = slotGroups[index]!;
+    const sections = [
+      { title: titles[preferred], items: choices.filter((p) => role(p) === preferred) },
+      { title: "שאר הסגל", items: choices.filter((p) => role(p) !== preferred) },
+    ];
     return (
       <div className="space-y-3">
         <div className="flex items-center justify-between">
@@ -67,25 +90,38 @@ export function Formation({
           onChange={(e) => find(e.target.value)}
         />
         <div className="max-h-[48vh] overflow-auto">
-          {choices.map((p) => (
-            <button
-              className="flex w-full items-center gap-3 border-b p-3 text-right hover:bg-muted"
-              key={p.id}
-              onClick={() => change(p.id)}
-            >
-              <PlayerPhoto
-                id={p.id}
-                src={p.image_url}
-                className="size-10 rounded-full object-cover object-top"
-              />
-              {p.shirt_number ?? p.number} {displayPlayerName(p)}{" "}
-              <small>{p.position || p.goal_position}</small>
-            </button>
-          ))}
+          {sections.map(
+            ({ title, items }) =>
+              items.length > 0 && (
+                <section key={title}>
+                  <h4 className="border-b bg-muted px-3 py-2 text-sm font-bold">
+                    {title} · {items.length}
+                  </h4>
+                  {items.map((p) => (
+                    <button
+                      className="flex w-full items-center gap-3 border-b p-3 text-right hover:bg-muted"
+                      key={p.id}
+                      onClick={() => change(p.id)}
+                    >
+                      <PlayerPhoto
+                        id={p.id}
+                        src={p.image_url}
+                        className="size-10 rounded-full object-cover object-top"
+                      />
+                      {p.shirt_number ?? p.number} {displayPlayerName(p)}{" "}
+                      <small className="mr-auto text-muted-foreground">
+                        {labels[role(p)] ?? "עמדה לא ידועה"}
+                      </small>
+                    </button>
+                  ))}
+                </section>
+              ),
+          )}
           {!choices.length && "אין שחקנים זמינים בחיפוש הזה"}
         </div>
       </div>
     );
+  }
   return (
     <div className="space-y-2">
       <div className="flex justify-between text-sm">
