@@ -26,6 +26,43 @@ if (bridge())
     if (event === "SIGNED_OUT" || (event === "INITIAL_SESSION" && !session))
       void send("clear").catch(() => {});
   });
+export function WidgetSyncStatus({ club }: { club?: Club | null | undefined }) {
+  const [status, setStatus] = useState("");
+  const id = club?.id;
+  useEffect(() => {
+    if (!bridge() || !id) return;
+    let active = true;
+    setStatus("");
+    send("syncStatus", id)
+      .then((value) => {
+        if (active && (value === "shared" || value === "manual")) setStatus(value);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [id]);
+  if (!status || !club) return null;
+  return (
+    <section className="panel mt-4 space-y-2 p-5" aria-live="polite">
+      <h2 className="font-bold">ווידג׳טים במסך הנעילה</h2>
+      {status === "shared" ? (
+        <p>
+          הקבוצה לשיתוף היא <strong>{club.name_he}</strong>. כדי לעקוב אחרי הבחירה שלך כאן, בחרו
+          ״מהאפליקציה״ בעריכת הווידג׳ט.
+        </p>
+      ) : (
+        <p>
+          האייפון לא נתן גישה לאחסון המשותף. בעריכת כל ווידג׳ט בחרו <strong>{club.name_he}</strong>{" "}
+          באופן ידני.
+        </p>
+      )}
+      <p className="text-sm text-muted-foreground">
+        לשורה אחת, לחצו לחיצה ארוכה על מסך הנעילה, בחרו בהתאמה אישית והקישו על התאריך מעל השעון.
+      </p>
+    </section>
+  );
+}
 export function NativeFan({ club }: { club?: Club | null }) {
   return bridge() && club ? <Feed key={club.id} club={club} /> : null;
 }
@@ -116,7 +153,9 @@ function Feed({ club }: { club: Club }) {
   useEffect(() => {
     if (ready && info.data && matches.data) {
       const entries = timeline({ club, ...info.data, matches: matches.data });
-      void send("widgets", id, { entries }).catch(() => setFailed(true));
+      void send("widgets", id, { entries })
+        .then(() => setFailed(false))
+        .catch(() => setFailed(true));
     }
   }, [ready, club, info.data, matches.data, info.dataUpdatedAt]);
   const game = matches.data?.find((m) => (active ? m.id === active : m.status === "live"));

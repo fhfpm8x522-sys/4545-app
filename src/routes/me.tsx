@@ -1,3 +1,4 @@
+import { WidgetSyncStatus } from "@/components/native-fan";
 import {PushDevice} from "@/components/push-device";
 import {MyPublicPhotos} from '@/components/my-public-photos';
 import {userError} from '@/lib/user-errors.mjs';
@@ -62,6 +63,7 @@ function MePage() {
       {picking && <div className="mt-3 grid grid-cols-2 gap-2">{clubs?.map((c) => <button key={c.id} onClick={() => changeClub(c.id)} className="rounded-xl border border-border p-3 text-right text-sm">{c.name_he}</button>)}<p className="col-span-2 text-xs text-muted-foreground">לאחר ההחלפה תוכל להחליף שוב רק בעוד 30 יום.</p></div>}
     </section>
 
+    <WidgetSyncStatus club={profile.club} />
     <section className="panel mt-4 p-5"><h2 className="mb-3 font-bold">התראות</h2>{user && <PushDevice userId={user.id} enabled={prefs["push_enabled"] ?? false} busy={savingPrefs} reconnect={()=>setNotification("push_enabled",true)} />}<Toggle label="התראות Push" checked={prefs["push_enabled"] ?? false} onChange={(v) => setNotification("push_enabled", v)} /><Toggle label="חדשות חשובות" checked={prefs["important_news"] ?? true} onChange={(v) => setNotification("important_news", v)} /><Toggle label="הודעות רשמיות" checked={prefs["official_news"] ?? true} onChange={(v) => setNotification("official_news", v)} /><Toggle label="פתיחת משחק" checked={prefs["match_alerts"] ?? true} onChange={(v) => setNotification("match_alerts", v)} /><Toggle label="סיום משחק" checked={prefs["full_time"] ?? true} onChange={(v) => setNotification("full_time", v)} /><Toggle label="שערים" checked={prefs["goals"] ?? true} onChange={(v) => setNotification("goals", v)} /><Toggle label="בדיקות והחלטות VAR" checked={prefs["var_alerts"] ?? true} onChange={(v) => setNotification("var_alerts", v)} /><Toggle label="פרסום הרכבים" checked={prefs["lineups"] ?? true} onChange={(v) => setNotification("lineups", v)} /></section>
     {user && <><Link to="/offline" className="mt-4 block text-sm text-club underline">📶 נתונים אחרונים למצב לא מקוון</Link><QuietHours userId={user.id} prefs={prefs} /><ExportPersonalData user={user} /></>}
     {user&&<MyPublicPhotos userId={user.id}/>}
