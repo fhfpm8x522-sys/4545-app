@@ -1,3 +1,4 @@
+import {stadiumName} from '@/lib/venues';
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import type { Match } from "@/lib/app-types";
@@ -64,7 +65,7 @@ export function NextMatchCard({ match }: { match: Match }) {
       <div className="mt-4 flex items-center justify-between gap-3 border-t border-border/60 pt-3 text-xs text-muted-foreground">
         <span className="min-w-0 truncate">
           {kickoff.toLocaleDateString("he-IL", { weekday: "short", day: "numeric", month: "long" })}
-          {match.stadium ? ` · ${match.stadium}` : ""}
+          {match.stadium ? ` · ${stadiumName(match.stadium)}` : ""}
         </span>
         {(state === "upcoming" || state === "matchday") && !countdown.done && (
           <span className="shrink-0 font-semibold tabular-nums text-foreground">

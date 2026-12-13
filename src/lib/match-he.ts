@@ -35,6 +35,12 @@ export function statLabel(raw: string) {
 }
 const teams: Record<string, string> = {
   "h beer sheva": "הפועל באר שבע",
+  netanya: "מכבי נתניה",
+  "az alkmaar": "אלקמאר",
+  besiktas: "בשיקטאש",
+  juventus: "יובנטוס",
+  "ofi crete": "אופי כרתים",
+  "royale union sg": "אוניון סן־ז׳ילואז",
   sakhnin: "בני סכנין",
   "bnei sakhnin": "בני סכנין",
   "beitar jerusalem": "בית״ר ירושלים",
@@ -70,6 +76,8 @@ const actions: Record<string, string> = {
   "yellow card": "כרטיס צהוב",
   "red card": "כרטיס אדום",
   "goal disallowed": "שער שנפסל",
+  "shot on goal": "בעיטה למסגרת",
+  "shot off goal": "בעיטה מחוץ למסגרת",
   "shot on target": "בעיטה למסגרת",
   "shot off target": "בעיטה מחוץ למסגרת",
   "throw in": "זריקת חוץ",
@@ -86,14 +94,24 @@ export function report(r: any) {
   const t = String(r.text ?? r.comment ?? r.commentary ?? r.description ?? "")
     .trim()
     .toLowerCase()
-    .replace(/[.']/g, "");
+    .replace(/[.']/g, "")
+    .replace(/gsoal/g, "goal");
   if (/^[^a-z]*[א-ת][^a-z]*$/.test(t)) return t;
+  if (t === "2nd half start") return "המחצית השנייה יצאה לדרך";
   if (t === "half time") return "שריקת הסיום של המחצית הראשונה";
   if (t === "full time") return "שריקת הסיום של המשחק";
   for (const [key, label] of Object.entries(actions))
     if (t === key || t.endsWith(" " + key)) {
       const club = teams[t.slice(0, -key.length).trim()];
-      return club ? club + " · " + label : label;
+      if (!club) return label;
+      if (key === "goal") return "שער ל" + club + "!";
+      if (key === "dangerous attack") return club + " יוצאת להתקפה מסוכנת.";
+      if (key === "attack") return club + " יוצאת להתקפה.";
+      if (key === "in possession") return "הכדור ברגלי שחקני " + club + ".";
+      if (key === "corner") return "קרן לזכות " + club + ".";
+      if (key === "substitution") return "חילוף בשורות " + club + ".";
+      if (key.startsWith("shot ")) return label + " של " + club + ".";
+      return club + " · " + label;
     }
   return "";
 }
