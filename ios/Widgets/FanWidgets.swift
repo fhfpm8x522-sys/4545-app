@@ -39,7 +39,7 @@ struct FanView: View {
             card
         }
     }
-    private var card: some View {
+    @ViewBuilder private var card: some View {
         let small = family == .accessoryRectangular
         VStack(spacing: small ? 2 : 6) {
             if !small { Text(entry.club).font(.headline).lineLimit(1) }
