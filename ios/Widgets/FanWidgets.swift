@@ -93,7 +93,9 @@ struct LiveScore: Widget {
             HStack {
                 Text(context.attributes.home).frame(maxWidth: .infinity)
                 VStack {
-                    Text(context.state.score).font(.title.bold())
+                    if let kickoff = context.state.kickoff, !context.isStale, kickoff > Date() {
+                        Text(timerInterval: Date()...kickoff, countsDown: true).monospacedDigit().font(.title2.bold()).multilineTextAlignment(.center)
+                    } else { Text(context.state.score).font(.title.bold()) }
                     Text(context.isStale ? "ממתין לעדכון" : context.state.phase).font(.caption)
                 }
                 Text(context.attributes.away).frame(maxWidth: .infinity)

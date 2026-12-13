@@ -5,6 +5,7 @@ import WidgetKit
 private struct FeedMessage: Decodable {
     let action: String
     let clubID: String?
+    let games: [MatchAttributes]?
     let entries: [FanEntry]?
     let match: MatchAttributes?
     let state: MatchAttributes.ContentState?
@@ -23,6 +24,10 @@ final class FanBridge: NSObject, WKScriptMessageHandlerWithReply {
         let decoder = JSONDecoder()
         decoder.dateDecodingStrategy = .millisecondsSince1970
         guard let feed = try? decoder.decode(FeedMessage.self, from: Data(json.utf8)) else { replyHandler(nil, "Invalid feed"); return }
+        if feed.action == "capabilities" {
+            if #available(iOS 26.0, *) { replyHandler("schedule", nil) } else { replyHandler("foreground", nil) }
+            return
+        }
         if feed.action == "syncStatus" {
             replyHandler(FanEntry.store == nil ? "manual" : "shared", nil)
             return
@@ -43,7 +48,9 @@ final class FanBridge: NSObject, WKScriptMessageHandlerWithReply {
                     guard let id = feed.clubID, store.string(forKey: key) == id else {
                         replyHandler(nil, "Club changed"); return
                     }
-                    if let entries = feed.entries, feed.action == "widgets", entries.count <= 32 {
+                    if feed.action == "plan", let games = feed.games {
+                        if #available(iOS 26.0, *) { try await MatchFeed.plan(games) }
+                    } else if let entries = feed.entries, feed.action == "widgets", entries.count <= 32 {
                         if let shared = FanEntry.store {
                             let previous = shared.data(forKey: "fan.timeline").flatMap { try? JSONDecoder().decode([FanEntry].self, from: $0) }
                             let last = previous?.first
@@ -55,7 +62,7 @@ final class FanBridge: NSObject, WKScriptMessageHandlerWithReply {
                             }
                         }
                     } else if feed.action == "stop" {
-                        for item in Activity<MatchAttributes>.activities {
+                        for item in Activity<MatchAttributes>.activities where item.attributes.matchID == MatchFeed.currentID {
                             await item.end(nil, dismissalPolicy: .immediate)
                         }
                     } else if let match = feed.match, let state = feed.state {
@@ -70,7 +77,7 @@ final class FanBridge: NSObject, WKScriptMessageHandlerWithReply {
                         }
                     }
                 }
-                replyHandler(Activity<MatchAttributes>.activities.first?.attributes.matchID ?? "", nil)
+                replyHandler(MatchFeed.currentID, nil)
             } catch { replyHandler(nil, "Update failed") }
         }
     }

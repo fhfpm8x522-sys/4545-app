@@ -45,12 +45,14 @@ struct FanEntry: Codable, TimelineEntry {
 
 struct MatchAttributes: ActivityAttributes {
     let matchID: String
+    var start: Date? = nil
     let home: String
     let away: String
     struct ContentState: Codable, Hashable {
         let homeScore: Int
         let awayScore: Int
         let phase: String
-        var score: String { "\(homeScore) – \(awayScore)" }
+        var kickoff: Date? = nil
+        var score: String { if let kickoff { return kickoff.formatted(date:.omitted,time:.shortened) }; return "\(homeScore) – \(awayScore)" }
     }
 }

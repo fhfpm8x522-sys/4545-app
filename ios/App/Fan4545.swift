@@ -27,6 +27,7 @@ final class ClubController: UIViewController, WKNavigationDelegate, WKUIDelegate
         browser.configuration.userContentController.addScriptMessageHandler(FanBridge(), contentWorld: .page, name: "fan4545")
         #endif
         browser.configuration.userContentController.addScriptMessageHandler(FanLogin(), contentWorld: .page, name: "fanLogin")
+        browser.configuration.userContentController.addScriptMessageHandler(MatchCalendar(), contentWorld: .page, name: "matchCalendar")
         browser.navigationDelegate = self
         browser.uiDelegate = self
         browser.allowsBackForwardNavigationGestures = true
