@@ -1,3 +1,4 @@
+import {publicClientKey} from "../src/lib/runtime-utils.mjs";
 import {createHash} from 'node:crypto';
 import fs from 'node:fs';
 const base=process.env.PAGES_BASE_PATH || '/4545-app/';
@@ -9,3 +10,10 @@ fs.writeFileSync('dist-pages/offline-assets.json',JSON.stringify(fs.readdirSync(
 
 const offlineVersion=createHash('sha256').update(fs.readFileSync('dist-pages/offline-assets.json')).update(fs.readFileSync('dist-pages/service-worker.js')).digest('hex').slice(0,12);
 fs.writeFileSync('dist-pages/service-worker.js',fs.readFileSync('dist-pages/service-worker.js','utf8').replace('4545-public-shell-v1','4545-public-shell-'+offlineVersion));
+
+// WidgetKit reads the same anonymous data as the public website.
+const clientKey = process.env.VITE_SUPABASE_PUBLISHABLE_KEY || process.env.VITE_SUPABASE_ANON_KEY;
+if (clientKey) {
+  const {standings} = JSON.parse(fs.readFileSync('src/lib/league-rankings.json','utf8'));
+  fs.writeFileSync('dist-pages/widget-config.json', JSON.stringify({key:publicClientKey(clientKey),standings}));
+}

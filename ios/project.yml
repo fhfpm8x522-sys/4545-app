@@ -54,6 +54,7 @@ targets:
     sources:
       - Widgets/Shared.swift
       - Widgets/FanWidgets.swift
+      - Widgets/PublicFeed.swift
     info:
       path: Generated/Widgets.plist
       properties:

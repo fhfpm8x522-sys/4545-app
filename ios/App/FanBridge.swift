@@ -22,15 +22,15 @@ final class FanBridge: NSObject, WKScriptMessageHandlerWithReply {
         }
         let decoder = JSONDecoder()
         decoder.dateDecodingStrategy = .millisecondsSince1970
-        guard let feed = try? decoder.decode(FeedMessage.self, from: Data(json.utf8)),
-              let store = FanEntry.store else { replyHandler(nil, "Unavailable"); return }
+        guard let feed = try? decoder.decode(FeedMessage.self, from: Data(json.utf8)) else { replyHandler(nil, "Invalid feed"); return }
+        let store = FanEntry.store ?? .standard
         Task { @MainActor in
             do {
                 let key = "fan.club"
                 if feed.action == "clear" || feed.action == "select" {
                     if feed.action == "clear" || store.string(forKey: key) != feed.clubID {
                         store.set(feed.clubID, forKey: key)
-                        try FanEntry.publish([])
+                        if FanEntry.store != nil { try FanEntry.publish([]) }
                         for item in Activity<MatchAttributes>.activities {
                             await item.end(nil, dismissalPolicy: .immediate)
                         }
@@ -40,7 +40,7 @@ final class FanBridge: NSObject, WKScriptMessageHandlerWithReply {
                         replyHandler(nil, "Club changed"); return
                     }
                     if let entries = feed.entries, feed.action == "widgets", entries.count <= 32 {
-                        try FanEntry.publish(entries)
+                        if FanEntry.store != nil { try FanEntry.publish(entries) }
                     } else if feed.action == "stop" {
                         for item in Activity<MatchAttributes>.activities {
                             await item.end(nil, dismissalPolicy: .immediate)

@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/iphone-trial.yml','ios/trial.sh']
+    paths: ['.github/workflows/iphone-trial.yml','ios/trial.sh','ios/Widgets/**','ios/App/**','ios/project.yml']
 permissions:
   contents: read
 jobs:

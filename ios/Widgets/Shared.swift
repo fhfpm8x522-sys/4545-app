@@ -12,7 +12,8 @@ struct FanEntry: Codable, TimelineEntry {
     let kickoff: Date?
     let line: String?
 
-    static let empty = FanEntry(date: .now, club: "45:45", rank: nil, points: nil, form: [], fixture: nil, kickoff: nil, line: nil)
+    var notice: String? = nil
+    static let empty = FanEntry(date: .now, club: "45:45", rank: nil, points: nil, form: [], fixture: nil, kickoff: nil, line: nil, notice: "יש לבחור קבוצה")
     static var store: UserDefaults? {
         let group = "group.il.co.fan4545.app"
         guard

@@ -2,23 +2,6 @@ import ActivityKit
 import SwiftUI
 import WidgetKit
 
-struct FanProvider: TimelineProvider {
-    func placeholder(in context: Context) -> FanEntry { .empty }
-    var entries: [FanEntry] {
-        guard let data = FanEntry.store?.data(forKey: "fan.timeline"),
-              let items = try? JSONDecoder().decode([FanEntry].self, from: data) else { return [.empty] }
-        let now = Date()
-        let current = items.last { $0.date <= now && now.timeIntervalSince($0.date) < 86400 } ?? .empty
-        return [current] + items.filter { $0.date > now }
-    }
-    func getSnapshot(in context: Context, completion: @escaping (FanEntry) -> Void) {
-        completion(context.isPreview ? FanEntry(date: .now, club: "45:45", rank: 1, points: 30, form: ["ת","נ","נ","ת","ה"], fixture: "בית מול אורחת", kickoff: .now.addingTimeInterval(86400), line: "משפט משיר הקבוצה") : entries[0])
-    }
-    func getTimeline(in context: Context, completion: @escaping (Timeline<FanEntry>) -> Void) {
-        completion(Timeline(entries: entries, policy: .after(.now.addingTimeInterval(1800))))
-    }
-}
-
 enum FanKind: String {
     case form = "מיקום וכושר"
     case next = "המשחק הבא"
@@ -32,6 +15,9 @@ struct FanView: View {
         let small = family == .accessoryRectangular
         VStack(spacing: small ? 2 : 6) {
             if !small { Text(entry.club).font(.headline).lineLimit(1) }
+            if let notice = entry.notice {
+                Text(notice).font(.caption.bold()).multilineTextAlignment(.center)
+            } else {
             switch kind {
             case .form:
                 if let rank = entry.rank, let points = entry.points {
@@ -57,6 +43,7 @@ struct FanView: View {
             case .chant:
                 Text(entry.line ?? "אין משפט זמין").font(.caption.bold()).multilineTextAlignment(.center).lineLimit(small ? 3 : 5)
             }
+            }
         }.environment(\.layoutDirection, .rightToLeft)
          .containerBackground(.background, for: .widget)
     }
@@ -66,7 +53,7 @@ struct FanWidget: Widget {
     init() { kind = .next }
     init(kind: FanKind) { self.kind = kind }
     var body: some WidgetConfiguration {
-        StaticConfiguration(kind: "4545." + kind.rawValue, provider: FanProvider()) { entry in
+        AppIntentConfiguration(kind: "4545." + kind.rawValue, intent: ClubChoice.self, provider: FanProvider()) { entry in
             FanView(entry: entry, kind: kind)
         }.configurationDisplayName(Text(kind.rawValue))
          .supportedFamilies([.systemSmall,.systemMedium,.accessoryRectangular])
