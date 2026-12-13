@@ -2,20 +2,31 @@ import { directory } from "@/lib/venues";
 import { useSession, useProfile } from "@/lib/session";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
-import { useState } from "react";
+
 import { supabase } from "@/integrations/supabase/client";
 import { AppShell } from "@/components/app-shell";
 import { Input } from "@/components/ui/input";
 import { QueryFeedback } from "@/components/query-feedback";
 export const Route = createFileRoute("/stadiums")({
+  validateSearch: (raw: Record<string, unknown>): { abroad?: boolean; term?: string } => ({
+    ...(raw["abroad"] === true ? { abroad: true } : {}),
+    ...(typeof raw["term"] === "string" ? { term: raw["term"] } : {}),
+  }),
   head: () => ({ meta: [{ title: "אצטדיונים — 45:45" }] }),
   component: Stadiums,
 });
 function Stadiums() {
   const { user } = useSession();
   const { data: profile } = useProfile(user?.id);
-  const [local, setLocal] = useState(true);
-  const [search, setSearch] = useState("");
+  const { abroad, term: search = "" } = Route.useSearch();
+  const local = !abroad;
+  const navigate = Route.useNavigate();
+  const filter = (foreign: boolean, text: string) =>
+    void navigate({
+      search: { ...(foreign ? { abroad: true } : {}), ...(text ? { term: text } : {}) },
+      replace: true,
+      resetScroll: false,
+    });
   const q = useQuery({
     queryKey: ["stadiums"],
     queryFn: async () => {
@@ -34,8 +45,7 @@ function Stadiums() {
             aria-pressed={local === (i === 0)}
             className="rounded-xl p-3 font-bold aria-pressed:bg-club aria-pressed:text-white"
             onClick={() => {
-              setLocal(i === 0);
-              setSearch("");
+              filter(i === 1, "");
             }}
           >
             {label}
@@ -47,7 +57,7 @@ function Stadiums() {
         aria-label="חיפוש לפי קבוצה או אצטדיון"
         placeholder="חיפוש לפי קבוצה, אצטדיון או עיר…"
         value={search}
-        onChange={(e) => setSearch(e.target.value)}
+        onChange={(e) => filter(!local, e.target.value)}
       />
       <QueryFeedback loading={q.isLoading} error={q.error} retry={q.refetch} />
       <div dir="rtl" className="grid grid-cols-2 gap-3">

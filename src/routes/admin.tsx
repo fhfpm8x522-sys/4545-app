@@ -1,3 +1,4 @@
+import { BackButton } from "@/components/back-button";
 import { oneRelation } from "@/lib/runtime-utils.mjs";
 import { createFileRoute, Link, useRouterState, Outlet, useNavigate } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
@@ -79,6 +80,7 @@ function AdminLayout() {
       <div className="min-h-screen bg-background">
         <header className="sticky top-0 z-20 border-b border-border bg-background/90 backdrop-blur">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3 px-4 py-3">
+            <BackButton />
             <Link to="/" className="display-title text-2xl text-club">
               45:45
             </Link>
@@ -109,7 +111,8 @@ function AdminLayout() {
             ))}
           </nav>
         </header>
-        {(isOwner||["community.moderate","players.manage","polls.manage","matches.manage"].some(can)) && (
+        {(isOwner ||
+          ["community.moderate", "players.manage", "polls.manage", "matches.manage"].some(can)) && (
           <div className="mx-auto max-w-6xl px-4 pt-3">
             <a
               className="text-sm text-club underline"

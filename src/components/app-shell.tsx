@@ -1,3 +1,4 @@
+import {BackButton} from "@/components/back-button";
 import { NativeFan } from "./native-fan";
 import {ProviderStatus} from '@/components/provider-status';
 import { NotificationsInbox } from "@/components/notifications-inbox";
@@ -53,17 +54,17 @@ export function AppShell({
     );
   }
 
-  if (profileError) return <main className="mx-auto max-w-md p-6"><QueryFeedback error={profileError} retry={retryProfile} /><Link to="/offline" className="mt-4 block text-sm text-club underline">נתונים אחרונים שנשמרו במכשיר</Link></main>;
+  if (profileError) return <main className="mx-auto max-w-md p-6"><BackButton/><QueryFeedback error={profileError} retry={retryProfile} /><Link to="/offline" className="mt-4 block text-sm text-club underline">נתונים אחרונים שנשמרו במכשיר</Link></main>;
 
   return (
     <div className="min-h-screen bg-background pb-24">
       {showHeader && (
         <header className="sticky top-0 z-30 border-b border-border/70 bg-background/85 backdrop-blur-xl">
-          <div className="mx-auto flex h-14 max-w-2xl items-center justify-between px-4">
-            <Link to="/" aria-label="45:45">
+          <div className="mx-auto flex h-14 max-w-2xl items-center justify-between gap-1 px-2">
+            <BackButton/><Link to="/" className="shrink-0" aria-label="45:45">
               <img className="size-12 rounded-xl" alt="45:45" src={import.meta.env.BASE_URL+"stadium-4545-192.png"} />
             </Link>
-            {title && <span className="text-sm font-medium text-muted-foreground">{title}</span>}
+            {title && <span className="min-w-0 flex-1 truncate text-center text-sm font-medium text-muted-foreground">{title}</span>}
             <div className="flex items-center gap-1">
               {(staff?.length ?? 0) > 0 && (
                 <Link
