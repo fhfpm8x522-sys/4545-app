@@ -2986,5 +2986,14 @@
     "provider": "cmri8zjpeehdqlb07pawp0pv3",
     "shirt": "22",
     "source": "https://www.mhaifafc.com/players"
+  },
+  {
+    "id": "dd53b56a-70c9-4fc7-b412-dba3cc74fa81",
+    "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "before": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
+    "provider": "1481090096",
+    "source": "https://www.mhaifafc.com/news/56960",
+    "hide": true,
+    "status": "שוחרר ממכבי חיפה"
   }
 ]
