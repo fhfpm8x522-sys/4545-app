@@ -283,7 +283,9 @@
     "shirt": "17",
     "source": "https://www.football.org.il/leagues/games/game/?game_id=1120631",
     "before": null,
-    "provider": null
+    "provider": null,
+    "image": "https://www.sport5.co.il/Files/7/193487.png",
+    "credit": "ערוץ הספורט"
   },
   {
     "id": "01e5cfae-a989-45db-8e87-529439df3c7c",
@@ -540,7 +542,9 @@
     "new": true,
     "source": "https://www.football.org.il/players/player/?player_id=184569&season_id=28",
     "before": null,
-    "provider": null
+    "provider": null,
+    "image": "https://www.sport5.co.il/Files/9/193659.png",
+    "credit": "ערוץ הספורט"
   },
   {
     "id": "5eaa2253-0832-52d5-aec6-45c309907b5e",
@@ -551,7 +555,9 @@
     "shirt": "23",
     "source": "https://www.football.org.il/leagues/games/game/?game_id=1120648",
     "before": null,
-    "provider": null
+    "provider": null,
+    "image": "https://www.sport5.co.il/Files/1/193651.png",
+    "credit": "ערוץ הספורט"
   },
   {
     "id": "8dca6841-adbe-52a0-8301-b4cd65473b59",
@@ -570,7 +576,9 @@
     "shirt": "26",
     "source": "https://www.football.org.il/leagues/games/game/?game_id=1120647",
     "before": "465e85fe-46f9-42c8-97ff-352348525687",
-    "provider": "cmri8zmq3eic3lb07g4azutdu"
+    "provider": "cmri8zmq3eic3lb07g4azutdu",
+    "image": "https://www.sport5.co.il/Files/5/193465.png",
+    "credit": "ערוץ הספורט"
   },
   {
     "id": "0bb73986-b2fb-41c2-8fcb-f4274a30867c",
@@ -741,7 +749,9 @@
     "source": "https://www.maccabi-tlv.co.il/2026/09/%D7%A2%D7%96%D7%95-%D7%9E%D7%A6%D7%98%D7%A8%D7%A3-%D7%9C%D7%91%D7%99%D7%AA%D7%A8-%D7%99-%D7%9D-%D7%91%D7%94%D7%A9%D7%90%D7%9C%D7%94/",
     "label": "אורי עזו",
     "before": "93af4c26-d4c4-4196-885c-be07000e23c5",
-    "provider": "cmri8zk7gehmolb072riynsoj"
+    "provider": "cmri8zk7gehmolb072riynsoj",
+    "image": "https://www.sport5.co.il/Files/9/193519.png",
+    "credit": "ערוץ הספורט"
   },
   {
     "id": "fe01675b-5f68-5a13-83e6-c5debb74d5a5",
@@ -957,7 +967,9 @@
     "new": true,
     "source": "https://www.football.org.il/leagues/games/game/?game_id=1120640",
     "before": null,
-    "provider": null
+    "provider": null,
+    "image": "https://www.sport5.co.il/Files/7/184847.png",
+    "credit": "ערוץ הספורט"
   },
   {
     "id": "e532962b-1b24-40ac-8bed-428ef8ebca5f",
@@ -1871,7 +1883,9 @@
     "shirt": "1",
     "source": "https://www.football.org.il/leagues/games/game/?game_id=1120645",
     "before": null,
-    "provider": null
+    "provider": null,
+    "image": "https://www.sport5.co.il/Files/8/193768.png",
+    "credit": "ערוץ הספורט"
   },
   {
     "id": "e1d085a7-c30a-562d-989b-8732fcccccc8",
@@ -2357,7 +2371,9 @@
     "shirt": "16",
     "before": "e763481d-41ec-4396-9111-ca8296f4dd80",
     "provider": "cmsfl185t7ou1ny0771emp90m",
-    "pos": "Midfielders"
+    "pos": "Midfielders",
+    "image": "https://www.sport5.co.il/Files/8/193728.png",
+    "credit": "ערוץ הספורט"
   },
   {
     "id": "a5ead40c-dddd-40da-b0ff-d9afb5b80634",
@@ -2500,7 +2516,9 @@
     "shirt": "22",
     "source": "https://www.football.org.il/leagues/games/game/?game_id=1120649",
     "before": null,
-    "provider": null
+    "provider": null,
+    "image": "https://www.sport5.co.il/Files/9/155729.png",
+    "credit": "ערוץ הספורט"
   },
   {
     "id": "25848b6a-e04f-443e-95c8-22819750442c",
@@ -2622,7 +2640,9 @@
     "shirt": "5",
     "source": "https://www.football.org.il/leagues/games/game/?game_id=1120651",
     "before": null,
-    "provider": null
+    "provider": null,
+    "image": "https://www.sport5.co.il/Files/4/193674.png",
+    "credit": "ערוץ הספורט"
   },
   {
     "id": "ab1186de-17f8-54f1-bcf9-5cd317c41a01",
@@ -2633,7 +2653,9 @@
     "shirt": "6",
     "source": "https://www.football.org.il/leagues/games/game/?game_id=1120651",
     "before": null,
-    "provider": null
+    "provider": null,
+    "image": "https://www.sport5.co.il/Files/1/193691.png",
+    "credit": "ערוץ הספורט"
   },
   {
     "id": "51940a48-ac36-50a1-bd68-e27c6e8f5275",
