@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "source": "https://www.sport5.co.il/liga.aspx?folderid=44",
   "rows": [
     {
@@ -234,6 +234,13 @@
       "id": "e85243ac-c784-4f1b-b961-a028e76e38b6"
     },
     {
+      "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+      "metric": "goals",
+      "name": "פורסון אמנקווה",
+      "value": 3,
+      "id": "426c9c4c-4274-4668-97df-7048c4209b4a"
+    },
+    {
       "club": "b281c622-5ddc-444c-a8d3-7ab4546106a9",
       "metric": "goals",
       "name": "פדרו ברזאו",
@@ -383,13 +390,6 @@
     {
       "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
       "metric": "goals",
-      "name": "פורסון אמנקווה",
-      "value": 2,
-      "id": "426c9c4c-4274-4668-97df-7048c4209b4a"
-    },
-    {
-      "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
-      "metric": "goals",
       "name": "ניב יהושע",
       "value": 2,
       "id": "c83b7158-2acb-4f15-ab09-9f81ac60cf7c"
@@ -456,6 +456,20 @@
       "name": "איסק רודריגז דה לימה",
       "value": 2,
       "id": "e5e04104-31a4-43d7-a6ae-dc8c356cb169"
+    },
+    {
+      "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+      "metric": "goals",
+      "name": "דוד אסנקה",
+      "value": 2,
+      "id": "1d05768d-9cfc-4a0c-a564-a58545385ef6"
+    },
+    {
+      "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+      "metric": "goals",
+      "name": "משה סמל",
+      "value": 2,
+      "id": "9ca33a4a-5585-40fa-99b7-4fb60399f364"
     },
     {
       "club": "f701485c-8049-4c07-9c60-48027d8c401c",
@@ -766,13 +780,6 @@
       "id": "ab4bc46b-d08c-42cd-af21-6a62a86f62fd"
     },
     {
-      "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
-      "metric": "goals",
-      "name": "דוד אסנקה",
-      "value": 1,
-      "id": "1d05768d-9cfc-4a0c-a564-a58545385ef6"
-    },
-    {
       "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
       "metric": "goals",
       "name": "יעד גונן",
@@ -799,13 +806,6 @@
       "name": "רופאט עבדולזאדה",
       "value": 1,
       "id": "d6e49203-1a25-4007-81ad-9af6e9d468aa"
-    },
-    {
-      "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
-      "metric": "goals",
-      "name": "משה סמל",
-      "value": 1,
-      "id": "9ca33a4a-5585-40fa-99b7-4fb60399f364"
     },
     {
       "club": "c817a1a6-5647-4354-95ee-36f789b8833e",
@@ -890,6 +890,13 @@
       "name": "שי אליאס",
       "value": 1,
       "id": "4544994c-3639-47ee-b2c8-72e9259cef1b"
+    },
+    {
+      "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+      "metric": "goals",
+      "name": "סרג׳ן מיאילוביץ׳",
+      "value": 1,
+      "id": "d954785b-fd27-4f42-a8a9-9e0036ba0773"
     },
     {
       "club": "465e85fe-46f9-42c8-97ff-352348525687",
@@ -1235,18 +1242,32 @@
       "id": "046f5cfa-3047-4a0c-8b80-a31ec963619c"
     },
     {
+      "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+      "metric": "assists",
+      "name": "דוד אסנקה",
+      "value": 2,
+      "id": "1d05768d-9cfc-4a0c-a564-a58545385ef6"
+    },
+    {
+      "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
+      "metric": "assists",
+      "name": "לואן קמפוס",
+      "value": 2,
+      "id": "acf843a7-ae5e-45c5-bdc9-29d5b7cba48f"
+    },
+    {
+      "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
+      "metric": "assists",
+      "name": "אמיר גנאח",
+      "value": 2,
+      "id": "820a7cac-ccbf-4ed9-8ec4-516a461e8256"
+    },
+    {
       "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
       "metric": "assists",
       "name": "שי סבח",
       "value": 1,
       "id": "fc7c9097-e323-4a3e-8ae2-6f3e1f64dd72"
-    },
-    {
-      "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
-      "metric": "assists",
-      "name": "דוד אסנקה",
-      "value": 1,
-      "id": "1d05768d-9cfc-4a0c-a564-a58545385ef6"
     },
     {
       "club": "29e1abfb-c7b2-4091-a20f-2a9045c533b4",
@@ -1310,13 +1331,6 @@
       "name": "סמואל סילבה",
       "value": 1,
       "id": "3f9bd2ba-47c9-4aec-991a-7ee6f9a5c7eb"
-    },
-    {
-      "club": "e763481d-41ec-4396-9111-ca8296f4dd80",
-      "metric": "assists",
-      "name": "לואן קמפוס",
-      "value": 1,
-      "id": "acf843a7-ae5e-45c5-bdc9-29d5b7cba48f"
     },
     {
       "club": "7a2fe302-fbf0-4c00-85a5-82c424623333",
@@ -1457,13 +1471,6 @@
       "name": "רוי קורין",
       "value": 1,
       "id": "1a83bc15-6b54-48b8-815e-a76ad997ea45"
-    },
-    {
-      "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
-      "metric": "assists",
-      "name": "אמיר גנאח",
-      "value": 1,
-      "id": "820a7cac-ccbf-4ed9-8ec4-516a461e8256"
     },
     {
       "club": "1436cc0a-1b86-4b9d-805d-2cd20bbf1724",
@@ -1700,17 +1707,17 @@
   "games": {
     "93af4c26-d4c4-4196-885c-be07000e23c5": 14,
     "1f4811a6-f927-4ffe-9bb7-d02b614d00b4": 15,
-    "1436cc0a-1b86-4b9d-805d-2cd20bbf1724": 14,
+    "1436cc0a-1b86-4b9d-805d-2cd20bbf1724": 15,
     "712e0f21-4f06-4566-b33a-022e3f0baef1": 15,
     "b281c622-5ddc-444c-a8d3-7ab4546106a9": 14,
     "465e85fe-46f9-42c8-97ff-352348525687": 15,
     "db5c5421-dd2d-40d2-b085-d45eda6ff113": 15,
     "29e1abfb-c7b2-4091-a20f-2a9045c533b4": 15,
     "c817a1a6-5647-4354-95ee-36f789b8833e": 15,
+    "e763481d-41ec-4396-9111-ca8296f4dd80": 15,
     "7a2fe302-fbf0-4c00-85a5-82c424623333": 15,
     "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c": 15,
     "f701485c-8049-4c07-9c60-48027d8c401c": 15,
-    "e763481d-41ec-4396-9111-ca8296f4dd80": 14,
     "5348e7f0-dde3-445f-bcdf-b0a37514d7c2": 15
   },
   "standings": {
@@ -1741,11 +1748,11 @@
       "points": 29,
       "wins": 9,
       "draws": 2,
-      "losses": 3,
-      "played": 14,
-      "goals_for": 27,
-      "goals_against": 18,
-      "goal_difference": 9
+      "losses": 4,
+      "played": 15,
+      "goals_for": 28,
+      "goals_against": 21,
+      "goal_difference": 7
     },
     "712e0f21-4f06-4566-b33a-022e3f0baef1": {
       "position": 4,
@@ -1813,8 +1820,19 @@
       "goals_against": 29,
       "goal_difference": -7
     },
-    "7a2fe302-fbf0-4c00-85a5-82c424623333": {
+    "e763481d-41ec-4396-9111-ca8296f4dd80": {
       "position": 10,
+      "points": 13,
+      "wins": 4,
+      "draws": 1,
+      "losses": 10,
+      "played": 15,
+      "goals_for": 12,
+      "goals_against": 26,
+      "goal_difference": -14
+    },
+    "7a2fe302-fbf0-4c00-85a5-82c424623333": {
+      "position": 11,
       "points": 12,
       "wins": 3,
       "draws": 3,
@@ -1825,7 +1843,7 @@
       "goal_difference": -9
     },
     "ef47d1f4-f3de-4d7a-bcf5-77c2a2b4500c": {
-      "position": 11,
+      "position": 12,
       "points": 12,
       "wins": 3,
       "draws": 3,
@@ -1836,7 +1854,7 @@
       "goal_difference": -13
     },
     "f701485c-8049-4c07-9c60-48027d8c401c": {
-      "position": 12,
+      "position": 13,
       "points": 11,
       "wins": 2,
       "draws": 5,
@@ -1845,17 +1863,6 @@
       "goals_for": 18,
       "goals_against": 29,
       "goal_difference": -11
-    },
-    "e763481d-41ec-4396-9111-ca8296f4dd80": {
-      "position": 13,
-      "points": 10,
-      "wins": 3,
-      "draws": 1,
-      "losses": 10,
-      "played": 14,
-      "goals_for": 9,
-      "goals_against": 25,
-      "goal_difference": -16
     },
     "5348e7f0-dde3-445f-bcdf-b0a37514d7c2": {
       "position": 14,
