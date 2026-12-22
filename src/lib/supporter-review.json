@@ -762,7 +762,9 @@
     "shirt": "80",
     "source": "https://www.football.org.il/leagues/games/game/?game_id=1120647",
     "before": null,
-    "provider": null
+    "provider": null,
+    "image": "https://www.beitarfc.co.il/wp-content/uploads/2026/09/27-%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA-%D7%A9%D7%97%D7%A7%D7%A0%D7%99%D7%9D-%D7%9E%D7%92%D7%9F-103-549x1024.png",
+    "credit": "בית״ר ירושלים"
   },
   {
     "id": "0b93ec6d-61d0-47fb-a67d-319731fc1fec",
